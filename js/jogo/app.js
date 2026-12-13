@@ -3,6 +3,7 @@
 // #/licao/<missao> e #/missao/<missao> (tela focada). #/mapa e #/antes, de versões antigas, abrem o início.
 import { t, tx, L, setLang, getLang } from './i18n.js';
 import { h, s, anunciar, limpar, retrato, rico, retorno } from './ui.js';
+import { cenaPorto } from './cena.js';
 import { mascoteAnimado, retratoVivo } from './mascote.js';
 import { abrirFoco, fecharFoco } from './foco.js';
 import { xpTotal, nivelAtual, sequencia, liberada, proxima, feita } from './jornada.js';
@@ -119,44 +120,6 @@ function statusMissao(id) {
   return { classe: 'nova', texto: t('nova'), icone: '▶' };
 }
 
-// Cena viva: o cais de Porto Austral com as quatro paradas do MVP (casa, cofre, farol e loja) e um anel na próxima
-const PARADAS = {
-  '01': 'M-11 2h22v12h-22zM-14 3l14-12 14 12M-3 14v-7h6v7', // casa: o orçamento do mês
-  '02': 'M-12 -6h24v18h-24zM-12 0h24M0 3v4M-6 -6v-4a6 6 0 0 1 12 0v4', // cofre: metas e reserva
-  '03': 'M-4 14l2-22h4l2 22zM-7 14h14M-6 -8h12M0 -12v-2M-14 -12l6 3M14 -12l-6 3', // farol: o tempo e os juros
-  '04': 'M-12 -2h24v16h-24zM-14 -2l3-8h22l3 8M-5 14v-8h10v8M-12 -2q4 4 8 0q4 4 8 0q4 4 8 0', // loja: crédito
-};
-function mapaIlustrado() {
-  const st = E.estado();
-  const pos = [[96, 132], [262, 92], [430, 124], [598, 84]];
-  const svg = s('svg', { viewBox: '0 0 700 236', class: 'mapa-ilustrado', 'aria-hidden': 'true' });
-  svg.append(
-    s('path', { class: 'onda', d: 'M0 196C60 186 120 206 180 196S300 186 360 196S480 206 540 196S640 186 700 196V236H0Z', fill: '#CFE3EE' }),
-    s('path', { class: 'onda onda-2', d: 'M0 212C70 204 130 220 200 212S330 204 400 212S530 220 600 212S670 206 700 210V236H0Z', fill: '#9FC2D9', opacity: 0.7 }),
-    s('path', { d: 'M20 186h660', stroke: '#14324A', 'stroke-width': 1.4, opacity: 0.35 }),
-    ...[60, 150, 240, 330, 420, 510, 600].map(x => s('path', { d: `M${x} 186v18`, stroke: '#14324A', 'stroke-width': 3, opacity: 0.3 })),
-    ...[[40, 54], [150, 34], [360, 44], [520, 30], [660, 52]].map(([x, y], k) => s('path', { class: `gaivota gaivota-${k % 3}`, d: `M${x - 9} ${y}q5-6 9 0q4-6 9 0`, fill: 'none', stroke: '#14324A', 'stroke-width': 1.6, 'stroke-linecap': 'round', opacity: 0.55 })),
-    s('path', { d: `M30 186C70 170 80 160 ${pos[0][0]} ${pos[0][1]}S200 110 ${pos[1][0]} ${pos[1][1]}S380 150 ${pos[2][0]} ${pos[2][1]}S540 100 ${pos[3][0]} ${pos[3][1]}S680 70 690 50`, fill: 'none', stroke: '#C47F1C', 'stroke-width': 3, 'stroke-dasharray': '2 7', 'stroke-linecap': 'round' }));
-  C.mundos.forEach((m, k) => {
-    const feitos = m.missoes.filter(id => st.missoes[id]?.concluida).length;
-    const completo = feitos === m.missoes.length;
-    const [x, y] = pos[k];
-    const g = s('g', { transform: `translate(${x} ${y})` });
-    g.append(s('circle', { r: 30, fill: completo ? '#2F6690' : '#FBFDFE', stroke: '#14324A', 'stroke-width': 1.6 }),
-      s('path', { d: PARADAS[m.numero] || 'M-8 0h16', fill: 'none', stroke: completo ? '#FBFDFE' : '#14324A', 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }),
-      s('text', { y: 50, 'text-anchor': 'middle', class: 'mapa-rot' }, `${m.numero} · ${m.nome}`),
-      s('text', { y: 66, 'text-anchor': 'middle', class: 'mapa-sub' }, `${feitos}/${m.missoes.length}`));
-    svg.append(g);
-  });
-  // "você está aqui": anel pulsando na parada da próxima missão
-  const prox = C.mundos.findIndex(m => m.missoes.some(id => !st.missoes[id]?.concluida));
-  if (prox >= 0) {
-    const [fx, fy] = pos[prox];
-    svg.append(s('circle', { class: 'aqui', cx: fx, cy: fy, r: 36, fill: 'none', stroke: '#C47F1C', 'stroke-width': 3 }));
-  }
-  return svg;
-}
-
 const minutos = def => 6 + def.etapas.length * 4 + 4; // lição curta + etapas + caso novo
 
 function telaInicio() {
@@ -201,12 +164,12 @@ function telaInicio() {
       h('a', { class: 'btn alt', href: '#/revisao' }, L('Revisão', 'Review')),
       cursoCompleto(C) && def ? h('a', { class: 'btn alt', href: '#/certificado' }, L('Certificado', 'Certificate')) : null));
 
-  const aveCena = mascoteAnimado({ tamanho: 'cena', chegar: true });
-  if (primeiraVez) setTimeout(() => aveCena.falar(2200), 900);
+  const feitosMundo = m => m.missoes.filter(x => st.missoes[x]?.concluida).length;
+  const { svg: cenaSvg } = cenaPorto(C.mundos, feitosMundo, primeiraVez);
+  const nFeitos = C.mundos.filter(m => feitosMundo(m) === m.missoes.length).length;
   const cena = h('figure', { class: 'cena-reserva' },
-    h('div', { class: 'cena-ave' }, h('div', { class: 'cena-galho', 'aria-hidden': 'true' }), aveCena.el),
-    mapaIlustrado(),
-    h('figcaption', {}, h('b', {}, 'Porto Austral'), ' · ', L(`${C.mundos.filter(m => m.missoes.every(x => st.missoes[x]?.concluida)).length} de 14 mundos concluídos`, `${C.mundos.filter(m => m.missoes.every(x => st.missoes[x]?.concluida)).length} of 14 worlds completed`)));
+    h('div', { class: 'cena-moldura' }, cenaSvg),
+    h('figcaption', {}, h('b', {}, 'Porto Austral'), ' · ', L(`${nFeitos} de 14 mundos concluídos`, `${nFeitos} of 14 worlds completed`)));
 
   const jogaveis = Object.fromEntries(C.mundos.map(m => [m.numero, m]));
   const futuros = Object.fromEntries((C.futuros || []).map(m => [m.numero, m]));

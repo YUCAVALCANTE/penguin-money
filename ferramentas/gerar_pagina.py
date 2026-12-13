@@ -9,7 +9,7 @@ Uso:
   python3 ferramentas/gerar_pagina.py             # regrava as duas páginas
   python3 ferramentas/gerar_pagina.py --conferir  # falha se alguma estiver desatualizada (CI)
 """
-import html, json, os, sys
+import html, json, os, re, sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
@@ -47,28 +47,16 @@ def P(par, tag="span", cls="", attrs=""):
     return T(par[0], par[1], tag, cls, attrs)
 
 
-# ---------- símbolos SVG (iguais ao desenho de js/jogo/mascote.js, sem as partes animadas) ----------
-PINGUIM = '''<symbol id="pinguim" viewBox="130 90 228 256">
-      <g stroke="#14324A" stroke-width="1.8" stroke-linejoin="round">
-        <ellipse cx="244" cy="338" rx="72" ry="7" fill="#14324A" opacity=".12" stroke="none"/>
-        <path d="M196 330c6-10 26-10 32 0c-8 6-24 6-32 0Z" fill="#E8A33D"/><path d="M260 330c6-10 26-10 32 0c-8 6-24 6-32 0Z" fill="#E8A33D"/>
-        <path d="M313 196C342 220 352 258 341 282C333 274 321 254 310 238Z" fill="#1E3A54"/>
-        <path d="M175 196C146 220 136 258 147 282C155 274 167 254 178 238Z" fill="#1E3A54"/>
-        <path d="M244 98C302 98 324 162 324 230C324 294 292 332 244 332C196 332 164 294 164 230C164 162 186 98 244 98Z" fill="#1E3A54"/>
-        <path d="M244 150C283 150 300 200 300 246C300 294 278 322 244 322C210 322 188 294 188 246C188 200 205 150 244 150Z" fill="#F4F8FA"/>
-        <path d="M222 260q22 10 44 0M226 282q18 8 36 0" fill="none" stroke="#C9DCE6" stroke-width="2" stroke-linecap="round"/>
-        <path d="M244 188C214 188 194 170 196 146C198 124 218 116 232 126C238 130 242 135 244 139C246 135 250 130 256 126C270 116 290 124 292 146C294 170 274 188 244 188Z" fill="#F4F8FA"/>
-        <ellipse cx="214" cy="170" rx="8" ry="4.6" fill="#F2A7A0" stroke="none" opacity=".55"/><ellipse cx="274" cy="170" rx="8" ry="4.6" fill="#F2A7A0" stroke="none" opacity=".55"/>
-        <circle cx="229" cy="150" r="7.2" fill="#14324A" stroke="none"/><circle cx="231.4" cy="147.4" r="2.3" fill="#fff" stroke="none"/>
-        <circle cx="261" cy="150" r="7.2" fill="#14324A" stroke="none"/><circle cx="263.4" cy="147.4" r="2.3" fill="#fff" stroke="none"/>
-        <path d="M236 166L252 166L244 181Z" fill="#C47F1C"/><path d="M232 161Q244 157 256 161L244 175Z" fill="#E8A33D"/>
-        <path d="M268 204L280 242L294 236L282 202Z" fill="#C47F1C"/>
-        <path d="M195 190C226 203 262 203 293 190L297 206C262 219 226 219 191 206Z" fill="#E8A33D"/>
-        <path d="M213 199l3 12M231 202l2 12M251 202l-1 12M270 199l-2 12" fill="none" stroke="#C47F1C" stroke-width="1.4" stroke-linecap="round"/>
-      </g>
-    </symbol>'''
+# ---------- símbolos SVG: o desenho do Penguin vem de js/jogo/pinguim.js (a mesma fonte do Penguin animado) ----------
+with open(os.path.join(RAIZ, "js", "jogo", "pinguim.js"), encoding="utf-8") as _f:
+    _FONTE_P = _f.read()
+GRADIENTES = re.search(r"export const GRADIENTES = `(.*?)`;", _FONTE_P, re.S).group(1)
+CORPO_P = re.search(r"export const PINGUIM = `(.*?)`;", _FONTE_P, re.S).group(1)
+PINGUIM = f'''<clipPath id="pg-recorte"><circle cx="60" cy="60" r="55"/></clipPath>
+    <g id="pinguim-corpo">{CORPO_P}</g>
+    <symbol id="pinguim" viewBox="124 80 240 262"><use href="#pinguim-corpo"/></symbol>'''
 
-RETRATOS = '''<symbol id="retrato-penguin" viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="#DCEAF3" stroke="#2F6690" stroke-width="2"/><svg x="10" y="8" width="100" height="108" viewBox="164 86 162 175"><use href="#pinguim" x="130" y="90" width="228" height="256"/></svg></symbol>
+RETRATOS = '''<symbol id="retrato-penguin" viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="#DCEAF3" stroke="#2F6690" stroke-width="2"/><g clip-path="url(#pg-recorte)"><circle cx="60" cy="96" r="44" fill="#FFFFFF" opacity=".55"/><svg x="4" y="8" width="112" height="112" viewBox="168 84 152 152"><use href="#pinguim-corpo"/></svg></g></symbol>
     <symbol id="retrato-nara" viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="#FCEBCF" stroke="#E8A33D" stroke-width="2"/><g fill="none" stroke="#8C5A0B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M30 50L60 32L90 50Z"/><path d="M36 54v26M52 54v26M68 54v26M84 54v26"/><path d="M28 86h64"/></g><circle cx="60" cy="44" r="4" fill="#8C5A0B"/></symbol>
     <symbol id="retrato-teo" viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="#DDF0E6" stroke="#2E7D5B" stroke-width="2"/><g fill="none" stroke="#24634A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M30 34h60M30 34c0 30 12 52 30 52s30-22 30-52"/><path d="M42 34c0 24 6 44 18 52M78 34c0 24-6 44-18 52M60 34v52"/><path d="M33 52h54M38 68h44"/></g></symbol>'''
 
@@ -76,6 +64,7 @@ RETRATOS = '''<symbol id="retrato-penguin" viewBox="0 0 120 120"><circle cx="60"
 def simbolos():
     return f'''<svg class="simbolos" width="0" height="0" aria-hidden="true" focusable="false">
   <defs>
+    {GRADIENTES}
     {PINGUIM}
     {RETRATOS}
   </defs>
@@ -150,7 +139,7 @@ def pagina_jogo():
     return f'''<!doctype html>
 <html lang="pt-BR">
 <head>
-{cabeca_comum(TIT_JOGO, DESC_JOGO, JOGO, CSP_JOGO, "jogo.css?v=1")}
+{cabeca_comum(TIT_JOGO, DESC_JOGO, JOGO, CSP_JOGO, "jogo.css?v=2")}
 <script type="application/ld+json">
 {json_ld(JOGO, "PT4H")}
 </script>

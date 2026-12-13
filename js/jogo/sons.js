@@ -13,29 +13,33 @@ function audio() {
   return ctx;
 }
 
-// notas: [frequência em Hz, início em s, duração em s]
-function tocar(notas, { tipo = 'sine', volume = 0.07 } = {}) {
+// Timbre de gelo: cada nota é um sino curto (fundamental + parcial agudo inarmônico que some mais rápido),
+// como bater de leve num bloco de gelo ou num copo gelado. notas: [frequência em Hz, início em s, duração em s]
+function tocar(notas, { tipo = 'sine', volume = 0.07, brilho = 0.35 } = {}) {
   const a = audio();
   if (!a) return;
   const t0 = a.currentTime + 0.01;
   for (const [freq, ini, dur] of notas) {
-    const o = a.createOscillator(), g = a.createGain();
-    o.type = tipo;
-    o.frequency.setValueAtTime(freq, t0 + ini);
-    g.gain.setValueAtTime(0.0001, t0 + ini);
-    g.gain.exponentialRampToValueAtTime(volume, t0 + ini + 0.015);
-    g.gain.exponentialRampToValueAtTime(0.0001, t0 + ini + dur);
-    o.connect(g).connect(a.destination);
-    o.start(t0 + ini);
-    o.stop(t0 + ini + dur + 0.02);
+    for (const [mult, vol, d, forma] of [[1, volume, dur, tipo], [2.76, volume * brilho, dur * 0.45, 'sine'], [5.4, volume * brilho * 0.4, dur * 0.25, 'sine']]) {
+      if (!vol) continue;
+      const o = a.createOscillator(), g = a.createGain();
+      o.type = forma;
+      o.frequency.setValueAtTime(freq * mult, t0 + ini);
+      g.gain.setValueAtTime(0.0001, t0 + ini);
+      g.gain.exponentialRampToValueAtTime(vol, t0 + ini + 0.006);
+      g.gain.exponentialRampToValueAtTime(0.0001, t0 + ini + d);
+      o.connect(g).connect(a.destination);
+      o.start(t0 + ini);
+      o.stop(t0 + ini + d + 0.02);
+    }
   }
 }
 
 export const som = {
-  acerto: () => tocar([[660, 0, 0.12], [880, 0.09, 0.18]]),
-  erro: () => tocar([[330, 0, 0.14], [262, 0.1, 0.2]], { tipo: 'triangle', volume: 0.05 }),
-  moeda: () => tocar([[1320, 0, 0.06], [1760, 0.05, 0.12]], { tipo: 'square', volume: 0.025 }),
-  meta: () => tocar([[523, 0, 0.1], [659, 0.08, 0.1], [784, 0.16, 0.2]]),
-  vitoria: () => tocar([[523, 0, 0.12], [659, 0.1, 0.12], [784, 0.2, 0.12], [1047, 0.3, 0.35]]),
-  conquista: () => tocar([[784, 0, 0.1], [988, 0.08, 0.1], [1175, 0.16, 0.1], [1568, 0.24, 0.3]], { volume: 0.06 }),
+  acerto: () => tocar([[1046, 0, 0.35], [1568, 0.08, 0.5]]),
+  erro: () => tocar([[392, 0, 0.22], [311, 0.09, 0.3]], { tipo: 'triangle', volume: 0.045, brilho: 0.1 }),
+  moeda: () => tocar([[1760, 0, 0.18], [2349, 0.05, 0.3]], { volume: 0.04 }),
+  meta: () => tocar([[784, 0, 0.3], [988, 0.08, 0.3], [1175, 0.16, 0.5]]),
+  vitoria: () => tocar([[784, 0, 0.35], [988, 0.1, 0.35], [1175, 0.2, 0.35], [1568, 0.3, 0.8], [2093, 0.42, 0.7]], { volume: 0.06 }),
+  conquista: () => tocar([[1175, 0, 0.3], [1480, 0.08, 0.3], [1760, 0.16, 0.3], [2349, 0.24, 0.8]], { volume: 0.05 }),
 };
