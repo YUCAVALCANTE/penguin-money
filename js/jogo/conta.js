@@ -194,7 +194,8 @@ export function botaoConta() {
   const nome = nomeUsuario();
   const rot = U ? L(`Conta de ${nome}`, `${nome}'s account`) : L('Entrar', 'Sign in');
   return h('button', { class: `botao-icone conta-btn${U ? ' dentro' : ''}`, type: 'button', 'aria-label': rot, title: rot, onclick: () => abrirConta() },
-    U ? h('span', { class: 'inicial', 'aria-hidden': 'true' }, (nome.trim()[0] || '?').toUpperCase()) : L('Entrar', 'Sign in'));
+    U ? h('span', { class: 'inicial', 'aria-hidden': 'true' }, (nome.trim()[0] || '?').toUpperCase())
+      : [h('span', { class: 'ico-topo ico-conta', 'aria-hidden': 'true' }), h('span', { class: 'rot-topo' }, L('Entrar', 'Sign in'))]);
 }
 
 export function abrirConta() {

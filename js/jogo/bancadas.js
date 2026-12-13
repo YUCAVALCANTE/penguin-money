@@ -119,7 +119,7 @@ function classificar(def, ctx) {
     const nome = `${id}-${i}`;
     const fb = h('p', { class: 'cl-fb', 'aria-live': 'polite' });
     const fs = h('fieldset', { class: 'cl-item' },
-      h('legend', {}, rico(it.texto, 'span'), it.valor != null ? h('span', { class: 'cl-valor' }, ` · ${$(it.valor)}`) : null),
+      h('legend', {}, rico(it.texto, 'span'), it.valor != null ? h('span', { class: 'cl-valor' }, $(it.valor)) : null),
       h('div', { class: 'cl-opcoes' }, def.categorias.map(c => h('label', { class: 'cl-op' },
         h('input', { type: 'radio', name: nome, value: c.id }), h('span', {}, tx(c.texto))))),
       fb);
@@ -144,7 +144,7 @@ function classificar(def, ctx) {
     } else {
       const msg = vazias ? L(`${certas} de ${total} certas; faltam ${vazias} sem resposta.`, `${certas} of ${total} correct; ${vazias} still unanswered.`)
         : L(`${certas} de ${total} certas. As marcadas em vermelho têm uma explicação embaixo.`, `${certas} of ${total} correct. The ones marked in red have an explanation underneath.`);
-      limpar(ret).append(h('p', {}, msg));
+      limpar(ret).append(h('p', { class: 'cl-aviso' }, msg));
       ctx.aoErro?.(`classificar:${certas}/${total}`);
     }
   } }, t('conferir'));

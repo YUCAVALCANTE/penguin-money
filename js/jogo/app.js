@@ -59,10 +59,12 @@ function montarTopo() {
     h('a', { class: 'voltar-cf', href: '/code-fauna/', 'aria-label': L('Voltar para a Code Fauna', 'Back to Code Fauna') }, h('span', { 'aria-hidden': 'true' }, '<'), h('span', { class: 'vt', 'aria-hidden': 'true' }, ' Code Fauna')),
     h('a', { class: 'marca', href: '#/' }, retrato('penguin', 'marca-icone'), h('span', {}, 'Penguin', h('b', {}, '.money'))),
     h('nav', { class: 'menu', 'aria-label': L('Jogo', 'Game') },
-      h('a', { href: '#/' }, L('Início', 'Home')), h('a', { href: '#/diario' }, t('diario')), h('a', { href: '#/revisao' }, L('Revisão', 'Review'))),
+      [['#/', 'inicio', L('Início', 'Home')], ['#/diario', 'caderno', t('diario')], ['#/revisao', 'revisao', L('Revisão', 'Review')]]
+        .map(([href, ico, rot]) => h('a', { href }, h('span', { class: `ico-menu ico-${ico}`, 'aria-hidden': 'true' }), h('span', {}, rot)))),
     h('div', { class: 'controles' },
       botaoConta(),
-      h('button', { class: 'botao-icone', type: 'button', onclick: abrirAjustes }, t('ajustes')),
+      h('button', { class: 'botao-icone btn-ajustes', type: 'button', 'aria-label': t('ajustes'), title: t('ajustes'), onclick: abrirAjustes },
+        h('span', { class: 'ico-topo ico-ajustes', 'aria-hidden': 'true' }), h('span', { class: 'rot-topo' }, t('ajustes'))),
       h('div', { class: 'idioma', role: 'group', 'aria-label': 'Idioma / Language' },
         ['pt', 'en'].map(l => h('button', { type: 'button', 'aria-pressed': String(getLang() === l), onclick: () => trocarIdioma(l) }, l.toUpperCase()))))));
   marcarMenu();

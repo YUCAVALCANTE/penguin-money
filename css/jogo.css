@@ -653,3 +653,57 @@ details[open] > summary::before { transform: rotate(90deg); }
 .tabela-rola { overflow-x: auto; max-width: 100%; }
 .calibracao table { width: 100%; }
 .calibracao progress { width: 100%; min-width: 48px; }
+
+/* =========== Auditoria de UI/UX (13/12): sensação de app no celular =========== */
+/* ícones do topo e da barra de abas (máscaras SVG; a cor vem do texto) */
+.ico-topo, .ico-menu { display: none; width: 22px; height: 22px; background: currentColor; -webkit-mask: var(--ico) center / contain no-repeat; mask: var(--ico) center / contain no-repeat; flex: none; }
+.ico-conta { --ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='8' r='4'/%3E%3Cpath d='M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6'/%3E%3C/svg%3E"); }
+.ico-ajustes { --ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M4 7h10M18 7h2M4 17h4M12 17h8'/%3E%3Ccircle cx='16' cy='7' r='2.5'/%3E%3Ccircle cx='10' cy='17' r='2.5'/%3E%3C/svg%3E"); }
+.ico-inicio { --ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linejoin='round'%3E%3Cpath d='M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z'/%3E%3C/svg%3E"); }
+.ico-caderno { --ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M5 3h12a2 2 0 0 1 2 2v16H7a2 2 0 0 1-2-2z'/%3E%3Cpath d='M5 19a2 2 0 0 1 2-2h12M9 8h6M9 12h4'/%3E%3C/svg%3E"); }
+.ico-revisao { --ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 12a8 8 0 1 1-2.3-5.7'/%3E%3Cpath d='M20 4v4h-4'/%3E%3Cpath d='M12 8v4l3 2'/%3E%3C/svg%3E"); }
+.menu a { display: inline-flex; align-items: center; gap: 6px; }
+
+/* classificar: cartão com nome e valor na mesma linha (sem legenda cortando a borda) */
+.cl-item { padding: 12px 14px 10px; }
+.cl-item legend { float: left; width: 100%; padding: 0; margin: 0 0 8px; display: flex; justify-content: space-between; align-items: baseline; gap: 10px; font-weight: 700; }
+.cl-item legend + * { clear: both; }
+.cl-valor { white-space: nowrap; font-weight: 500; }
+.cl-opcoes { gap: 8px; }
+.cl-op { flex: 1 1 120px; justify-content: center; min-height: 44px; }
+.bancada-classificar .acoes .btn { background: var(--verde); color: #fff; border-color: var(--verde); }
+.bancada-classificar .acoes .btn:hover { background: var(--verde-esc); }
+.cl-aviso { background: var(--ocre-claro); border-left: 4px solid var(--ocre); border-radius: 8px; padding: 10px 14px; color: var(--grafite); }
+
+@media (max-width: 640px) {
+  /* topo numa linha só: < · marca · ícones de conta e ajustes · idioma (sem backdrop-filter: ele prenderia a barra de abas fixa dentro do topo) */
+  .topo { backdrop-filter: none; -webkit-backdrop-filter: none; }
+  .topo-linha { flex-wrap: nowrap; gap: 8px; min-height: 56px; }
+  .marca { font-size: 1.12rem; gap: 6px; min-width: 0; }
+  .marca > span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .marca-icone { width: 30px; height: 30px; }
+  .controles { gap: 6px; }
+  .ico-topo { display: block; }
+  .rot-topo { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .controles .botao-icone { width: 40px; height: 40px; min-height: 40px; padding: 0; display: inline-grid; place-items: center; }
+  .idioma button { padding: 8px 8px; min-height: 40px; }
+  /* abas fixas embaixo, como num app */
+  .menu { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; margin: 0; width: auto; order: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; background: rgba(251, 253, 254, .97); border-top: 1px solid var(--linha-forte); padding: 4px 6px calc(4px + env(safe-area-inset-bottom)); box-shadow: 0 -8px 20px -16px rgba(20, 50, 74, .5); overflow: visible; }
+  .menu a { flex-direction: column; gap: 2px; font-size: .78rem; padding: 6px 4px; border-radius: 10px; min-height: 52px; justify-content: center; }
+  .ico-menu { display: block; }
+  body:not(.em-foco) { padding-bottom: calc(68px + env(safe-area-inset-bottom)); }
+  /* início: o cartão da jornada (com o Penguin falando e o botão) vem antes da cena do porto */
+  .inicio-topo .painel-jornada { order: -1; }
+  .painel-jornada { padding: 16px; }
+  /* fala do Penguin na lição: retrato pequeno em cima, texto com a largura toda */
+  .licao-ideia .fala { grid-template-columns: 1fr; gap: 8px; }
+  .licao-ideia .fala .retrato { width: 44px; height: 44px; }
+  .calibracao table { font-size: .88rem; }
+  .calibracao th, .calibracao td { padding-left: 6px; padding-right: 6px; }
+}
+@media (max-width: 480px) {
+  /* no celular a marca fica só no retrato: o nome continua para leitores de tela */
+  .marca > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .calibracao th { white-space: normal; font-size: .8rem; }
+  .calibracao progress { min-width: 32px; }
+}
