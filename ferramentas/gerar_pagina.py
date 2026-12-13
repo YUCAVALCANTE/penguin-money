@@ -18,10 +18,10 @@ from conteudo import ATOS, CICLO, PERSONAGENS, NIVEIS, FRONTEIRAS, REFERENCIAS  
 RAIZ = os.path.dirname(AQUI)
 JOGO = "https://yucavalcante.com/penguin-money/"
 EMENTA = JOGO + "ementa/"
-CSP_JOGO = ("default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; "
-            "connect-src 'self' https://mssudkzjvzbbdnlwnxso.supabase.co; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'")
-CSP_EMENTA = ("default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; "
-              "connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'")
+CSP_JOGO = ("default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https://*.goatcounter.com; font-src 'self'; "
+            "connect-src 'self' https://mssudkzjvzbbdnlwnxso.supabase.co https://*.goatcounter.com; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'")
+CSP_EMENTA = ("default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https://*.goatcounter.com; font-src 'self'; "
+              "connect-src 'self' https://*.goatcounter.com; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'")
 
 TIT_JOGO = "Curso de educação financeira grátis, jogando · Penguin.money"
 DESC_JOGO = ("Educação financeira grátis e do zero, jogando: monte o orçamento, planeje metas, veja os juros "
@@ -155,6 +155,7 @@ def pagina_jogo():
 {json_ld(JOGO, "PT4H")}
 </script>
 <link rel="modulepreload" href="js/jogo/app.js">
+<script src="/code-fauna/js/medicao.js" defer></script>
 </head>
 <body>
 <a class="pular" href="#app">Pular para o conteúdo / Skip to content</a>
@@ -244,6 +245,7 @@ def pagina_ementa():
 <script type="application/ld+json">
 {json_ld(EMENTA, "PT30H")}
 </script>
+<script src="/code-fauna/js/medicao.js" defer></script>
 </head>
 <body>
 <a class="pular" href="#principal" data-pt="Pular para o conteúdo" data-en="Skip to content">Pular para o conteúdo</a>
