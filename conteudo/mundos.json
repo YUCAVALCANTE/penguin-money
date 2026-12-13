@@ -1,0 +1,219 @@
+{
+ "versao": 1,
+ "mundos": [
+  {
+   "numero": "01",
+   "nome": "Budget",
+   "tema": {
+    "pt": "Renda, despesas e orçamento",
+    "en": "Income, expenses and budget"
+   },
+   "resumo": {
+    "pt": "Entender para onde o dinheiro vai e montar um orçamento que fecha o mês com reserva.",
+    "en": "Understand where the money goes and build a budget that closes the month with savings."
+   },
+   "missoes": [
+    "o-primeiro-salario",
+    "o-mes-que-fecha"
+   ]
+  },
+  {
+   "numero": "02",
+   "nome": "Goals",
+   "tema": {
+    "pt": "Metas e reserva",
+    "en": "Goals and savings"
+   },
+   "resumo": {
+    "pt": "Transformar desejos em metas com prazo e proteger as metas com uma reserva de emergência.",
+    "en": "Turn wishes into goals with deadlines and protect them with an emergency fund."
+   },
+   "missoes": [
+    "meta-com-data",
+    "o-imprevisto"
+   ]
+  },
+  {
+   "numero": "03",
+   "nome": "Interest",
+   "tema": {
+    "pt": "Juros simples e compostos",
+    "en": "Simple and compound interest"
+   },
+   "resumo": {
+    "pt": "Ver os juros compostos acelerarem e usar o tempo a seu favor, sem cair em promessas de golpe.",
+    "en": "Watch compound interest speed up and use time in your favour, without falling for scam promises."
+   },
+   "missoes": [
+    "juros-sobre-juros",
+    "o-tempo-trabalha"
+   ]
+  },
+  {
+   "numero": "04",
+   "nome": "Credit",
+   "tema": {
+    "pt": "Crédito, CET e endividamento",
+    "en": "Credit, APR and debt"
+   },
+   "resumo": {
+    "pt": "Comparar ofertas pelo custo total e pelo CET, dentro do orçamento, e escapar da bola de neve do rotativo.",
+    "en": "Compare offers by total cost and APR, within the budget, and escape the revolving-credit snowball."
+   },
+   "missoes": [
+    "duas-ofertas",
+    "o-minimo-do-cartao"
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "no": {
+    "pt": "Ato I",
+    "en": "Act I"
+   },
+   "nome": "Discover",
+   "sub": {
+    "pt": "Descobrir · o dinheiro do mês",
+    "en": "Discover · the month's money"
+   },
+   "mundos": [
+    "01",
+    "02",
+    "03",
+    "04"
+   ]
+  },
+  {
+   "no": {
+    "pt": "Ato II",
+    "en": "Act II"
+   },
+   "nome": "Foundations",
+   "sub": {
+    "pt": "Fundamentos · proteger o que foi construído",
+    "en": "Foundations · protect what you've built"
+   },
+   "mundos": [
+    "05",
+    "06",
+    "07",
+    "08"
+   ]
+  },
+  {
+   "no": {
+    "pt": "Ato III",
+    "en": "Act III"
+   },
+   "nome": "Investigate",
+   "sub": {
+    "pt": "Investigar · regras, riscos e países",
+    "en": "Investigate · rules, risks and countries"
+   },
+   "mundos": [
+    "09",
+    "10",
+    "11",
+    "12"
+   ]
+  },
+  {
+   "no": {
+    "pt": "Ato IV",
+    "en": "Act IV"
+   },
+   "nome": "Deliver",
+   "sub": {
+    "pt": "Entregar · o plano de vida",
+    "en": "Deliver · the life plan"
+   },
+   "mundos": [
+    "13",
+    "14"
+   ]
+  }
+ ],
+ "futuros": [
+  {
+   "numero": "05",
+   "nome": "Inflation",
+   "tema": {
+    "pt": "Poder de compra e taxas reais",
+    "en": "Purchasing power and real rates"
+   }
+  },
+  {
+   "numero": "06",
+   "nome": "Debt",
+   "tema": {
+    "pt": "Renegociação e prioridades",
+    "en": "Renegotiation and priorities"
+   }
+  },
+  {
+   "numero": "07",
+   "nome": "Protection",
+   "tema": {
+    "pt": "Seguros, golpes e direitos",
+    "en": "Insurance, scams and rights"
+   }
+  },
+  {
+   "numero": "08",
+   "nome": "Saving",
+   "tema": {
+    "pt": "Poupança e liquidez",
+    "en": "Savings and liquidity"
+   }
+  },
+  {
+   "numero": "09",
+   "nome": "Investment",
+   "tema": {
+    "pt": "Risco, retorno e diversificação",
+    "en": "Risk, return and diversification"
+   }
+  },
+  {
+   "numero": "10",
+   "nome": "Brazil",
+   "tema": {
+    "pt": "Selic, CDI, títulos, FGTS e previdência",
+    "en": "Selic, CDI, bonds, FGTS and pension"
+   }
+  },
+  {
+   "numero": "11",
+   "nome": "Global",
+   "tema": {
+    "pt": "Instrumentos, moedas e regras internacionais",
+    "en": "Instruments, currencies and international rules"
+   }
+  },
+  {
+   "numero": "12",
+   "nome": "Tax",
+   "tema": {
+    "pt": "Tributação e vigência",
+    "en": "Taxes and validity"
+   }
+  },
+  {
+   "numero": "13",
+   "nome": "Retirement",
+   "tema": {
+    "pt": "Planejamento previdenciário",
+    "en": "Retirement planning"
+   }
+  },
+  {
+   "numero": "14",
+   "nome": "Decisions",
+   "tema": {
+    "pt": "Comportamento, cenários e projeto final",
+    "en": "Behaviour, scenarios and final project"
+   }
+  }
+ ]
+}

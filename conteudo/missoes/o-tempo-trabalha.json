@@ -1,0 +1,608 @@
+{
+ "id": "o-tempo-trabalha",
+ "mundo": "03",
+ "quem": "nara",
+ "titulo": {
+  "pt": "O tempo trabalha",
+  "en": "Time does the work"
+ },
+ "seo": {
+  "slug": "comecar-a-guardar-cedo-aportes-mensais",
+  "titulo": {
+   "pt": "Por que começar a guardar cedo: aportes mensais e juros compostos",
+   "en": "Why start saving early: monthly deposits and compound interest"
+  },
+  "descricao": {
+   "pt": "Compare quem começa a guardar cedo com quem começa tarde, simule aportes mensais e aprenda a desconfiar de rendimento garantido alto demais. Aula grátis de educação financeira.",
+   "en": "Compare starting to save early with starting late, simulate monthly deposits and learn to distrust guaranteed returns that are too high. Free personal finance lesson."
+  }
+ },
+ "abertura": {
+  "pt": "Téo acha que guardar dinheiro é coisa para quando ganhar mais: “daqui a uns dez anos eu começo”. Penguin, que acabou de descobrir os juros compostos, propõe uma aposta: **quem chega com mais aos 60?**",
+  "en": "Téo thinks saving is for when he earns more: “I'll start in ten years or so”. Penguin, who has just discovered compound interest, proposes a bet: **who reaches 60 with more?**"
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Na vida real, quase ninguém guarda uma vez só: guarda um pouco **todo mês** (um aporte). Cada aporte começa a render juros compostos a partir do dia em que entra. Por isso, **o tempo pesa tanto quanto o valor**.",
+    "en": "In real life, almost no one saves just once: they save a little **every month** (a deposit). Each deposit starts earning compound interest from the day it goes in. That's why **time weighs as much as the amount**."
+   },
+   {
+    "pt": "Taxa também importa, mas desconfie: rendimento muito acima do normal, ainda mais com **“garantia” e sem risco**, é o sinal clássico de golpe. Retorno maior sempre vem com risco maior.",
+    "en": "The rate matters too, but be suspicious: returns far above normal, especially **“guaranteed” and risk-free**, are the classic sign of a scam. Higher returns always come with higher risk."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Aporte",
+     "en": "Deposit"
+    },
+    "def": {
+     "pt": "Cada valor que você coloca para render, de tempos em tempos.",
+     "en": "Each amount you put in to grow, from time to time."
+    },
+    "dia": {
+     "pt": "₳ 100 todo dia 5.",
+     "en": "₳ 100 every 5th."
+    },
+    "porto": {
+     "pt": "O que Penguin manda para a Cooperativa todo mês.",
+     "en": "What Penguin sends to the Cooperative each month."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Rentabilidade",
+     "en": "Return"
+    },
+    "def": {
+     "pt": "Quanto um dinheiro rendeu num período, em porcentagem.",
+     "en": "How much money grew over a period, as a percentage."
+    },
+    "dia": {
+     "pt": "Rendeu 6% no ano.",
+     "en": "It returned 6% this year."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Risco",
+     "en": "Risk"
+    },
+    "def": {
+     "pt": "A chance de o resultado ser diferente do esperado, inclusive de perder dinheiro.",
+     "en": "The chance the result differs from what's expected, including losing money."
+    },
+    "dia": {
+     "pt": "Quanto maior a promessa de retorno, maior o risco escondido.",
+     "en": "The bigger the promised return, the bigger the hidden risk."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Penguin guarda ₳ 100 por mês durante 12 meses, rendendo 1% ao mês.",
+    "en": "Penguin saves ₳ 100 a month for 12 months, earning 1% a month."
+   },
+   "passos": [
+    {
+     "pt": "Depositado: 12 × 100 = **₳ 1.200**.",
+     "en": "Deposited: 12 × 100 = **₳ 1,200**."
+    },
+    {
+     "pt": "Saldo no fim: **₳ 1.268**. Os ₳ 68 a mais são juros, e cada aporte rendeu por um tempo diferente.",
+     "en": "Balance at the end: **₳ 1,268**. The extra ₳ 68 is interest, and each deposit grew for a different length of time."
+    }
+   ],
+   "bancada": {
+    "tipo": "juros",
+    "unidade": "mes",
+    "taxa": 0.01,
+    "periodos": 12,
+    "principal": 0,
+    "aporte": 100,
+    "controles": [],
+    "mostrarDepositado": true,
+    "series": [
+     {
+      "nome": {
+       "pt": "Saldo com juros",
+       "en": "Balance with interest"
+      },
+      "tipo": "composto"
+     }
+    ]
+   },
+   "conclusao": {
+    "pt": "Em 1 ano os juros são pequenos. Em 10, 20, 30 anos, viram a maior parte do saldo.",
+    "en": "In 1 year the interest is small. In 10, 20, 30 years, it becomes most of the balance."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "O que é um aporte?",
+    "en": "What is a deposit?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Cada valor que você coloca para render",
+      "en": "Each amount you put in to grow"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso.",
+      "en": "Right."
+     }
+    },
+    {
+     "texto": {
+      "pt": "O juro que o banco paga",
+      "en": "The interest the bank pays"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Juro é o que o dinheiro rende; aporte é o que você coloca.",
+      "en": "Interest is what money earns; a deposit is what you put in."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Uma taxa para sacar o dinheiro",
+      "en": "A fee to withdraw money"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Não: aporte é dinheiro que entra, não que sai.",
+      "en": "No: a deposit is money going in, not out."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "penguin",
+   "pergunta": [
+    {
+     "pt": "A aposta: eu começo aos 20 e guardo **₳ 1.200 por ano** até os 60. O Téo começa aos 30 e guarda os mesmos ₳ 1.200 por ano até os 60. Eu deposito ₳ 12.000 a mais que ele.",
+     "en": "The bet: I start at 20 and save **₳ 1,200 a year** until 60. Téo starts at 30 and saves the same ₳ 1,200 a year until 60. I deposit ₳ 12,000 more than him."
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "A 6% ao ano, aos 60 Penguin terá a mais que Téo uns…",
+     "en": "At 6% a year, by 60 Penguin will have more than Téo by about…"
+    },
+    "opcoes": [
+     {
+      "pt": "₳ 12 mil (o que depositou a mais)",
+      "en": "₳ 12k (what was deposited extra)"
+     },
+     {
+      "pt": "₳ 30 mil",
+      "en": "₳ 30k"
+     },
+     {
+      "pt": "₳ 90 mil",
+      "en": "₳ 90k"
+     }
+    ],
+    "certa": 2,
+    "explica": {
+     "pt": "₳ 185.714 contra ₳ 94.870: uns ₳ 90 mil a mais, por ₳ 12 mil depositados a mais. Os primeiros aportes ficaram 40 anos rendendo.",
+     "en": "₳ 185,714 against ₳ 94,870: about ₳ 90k more, for ₳ 12k extra deposited. The first deposits grew for 40 years."
+    }
+   },
+   "bancada": {
+    "tipo": "juros",
+    "titulo": {
+     "pt": "A aposta de Penguin e Téo",
+     "en": "Penguin and Téo's bet"
+    },
+    "taxa": 0.06,
+    "periodos": 40,
+    "principal": 0,
+    "aporte": 1200,
+    "controles": [
+     "taxa"
+    ],
+    "limites": {
+     "taxa": [
+      0.02,
+      0.1
+     ]
+    },
+    "series": [
+     {
+      "nome": {
+       "pt": "Penguin (começa aos 20)",
+       "en": "Penguin (starts at 20)"
+      },
+      "tipo": "composto"
+     },
+     {
+      "nome": {
+       "pt": "Téo (começa aos 30)",
+       "en": "Téo (starts at 30)"
+      },
+      "tipo": "composto",
+      "inicio": 10
+     }
+    ],
+    "instrucao": {
+     "pt": "O eixo de baixo são os anos a partir dos 20. Se quiser, mude a taxa e veja a distância entre as linhas.",
+     "en": "The bottom axis is years from age 20. If you like, change the rate and watch the gap between the lines."
+    }
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Por que os 10 anos a mais valem tanto?",
+     "en": "Why are the extra 10 years worth so much?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Porque Penguin depositou mais por ano",
+       "en": "Because Penguin deposited more each year"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Os dois depositam ₳ 1.200 por ano. A diferença é o tempo.",
+       "en": "Both deposit ₳ 1,200 a year. The difference is time."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Porque o dinheiro dos primeiros anos fica mais tempo rendendo juros sobre juros",
+       "en": "Because the early years' money spends longer earning interest on interest"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. O primeiro aporte de Penguin rendeu 40 anos; o primeiro de Téo, 30.",
+       "en": "Right. Penguin's first deposit grew for 40 years; Téo's first, for 30."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Porque a taxa de Penguin é maior",
+       "en": "Because Penguin's rate is higher"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "A taxa é a mesma para os dois no laboratório.",
+       "en": "The rate is the same for both in the lab."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Compare quanto cada um depositou com quanto cada um tem no fim.",
+     "en": "Compare how much each deposited with how much each has at the end."
+    },
+    {
+     "pt": "Quanto tempo o primeiro aporte de cada um ficou rendendo?",
+     "en": "How long did each one's first deposit grow?"
+    },
+    {
+     "pt": "Exemplo resolvido: Penguin depositou ₳ 48 mil e terminou com ₳ 185.714; Téo depositou ₳ 36 mil e terminou com ₳ 94.870.",
+     "en": "Worked example: Penguin deposited ₳ 48k and ended with ₳ 185,714; Téo deposited ₳ 36k and ended with ₳ 94,870."
+    }
+   ],
+   "regra": {
+    "pt": "Começar cedo vale mais que guardar muito depois: os primeiros aportes rendem por mais tempo.",
+    "en": "Starting early beats saving a lot later: the first deposits grow for longer."
+   }
+  },
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Meta de Penguin para daqui a **10 anos**: ter **₳ 20.000**, rendendo **0,8% ao mês**.",
+     "en": "Penguin's goal for **10 years** from now: **₳ 20,000**, earning **0.8% a month**."
+    }
+   ],
+   "bancada": {
+    "tipo": "juros",
+    "titulo": {
+     "pt": "Aporte mensal para ₳ 20 mil",
+     "en": "Monthly deposit for ₳ 20k"
+    },
+    "unidade": "mes",
+    "taxa": 0.008,
+    "periodos": 120,
+    "principal": 0,
+    "aporte": 50,
+    "controles": [
+     "aporte"
+    ],
+    "limites": {
+     "aporte": [
+      0,
+      400,
+      10
+     ]
+    },
+    "mostrarDepositado": true,
+    "series": [
+     {
+      "nome": {
+       "pt": "Saldo com juros",
+       "en": "Balance with interest"
+      },
+      "tipo": "composto"
+     }
+    ],
+    "instrucao": {
+     "pt": "Ajuste o depósito mensal até o saldo final passar de **₳ 20.000**.",
+     "en": "Adjust the monthly deposit until the final balance passes **₳ 20,000**."
+    },
+    "meta": {
+     "condicoes": [
+      {
+       "stat": "final",
+       "op": ">=",
+       "valor": 20000
+      }
+     ]
+    },
+    "solucao": {
+     "aporte": 100
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Dos ₳ 20 mil, quanto Penguin depositou do próprio bolso?",
+     "en": "Of the ₳ 20k, how much did Penguin deposit out of pocket?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "₳ 20.000",
+       "en": "₳ 20,000"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Olhe a linha “Depositado” no painel: os juros fizeram uma parte.",
+       "en": "Look at the “Deposited” line in the panel: interest did part of it."
+      }
+     },
+     {
+      "texto": {
+       "pt": "₳ 12.000",
+       "en": "₳ 12,000"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "₳ 100 × 120 meses = ₳ 12.000. Os outros ₳ 8 mil são juros.",
+       "en": "₳ 100 × 120 months = ₳ 12,000. The other ₳ 8k is interest."
+      }
+     },
+     {
+      "texto": {
+       "pt": "₳ 1.200",
+       "en": "₳ 1,200"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Isso é um ano só. São 120 meses.",
+       "en": "That's just one year. It's 120 months."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Arraste a faixa do depósito e observe o saldo final.",
+     "en": "Drag the deposit slider and watch the final balance."
+    },
+    {
+     "pt": "Sem juros, ₳ 20.000 ÷ 120 meses daria ₳ 167 por mês. Com juros, precisa de menos.",
+     "en": "Without interest, ₳ 20,000 ÷ 120 months would be ₳ 167 a month. With interest, you need less."
+    },
+    {
+     "pt": "Exemplo resolvido: ₳ 100 por mês chegam a ₳ 20.022 em 10 anos; ₳ 12.000 depositados e ₳ 8.022 de juros.",
+     "en": "Worked example: ₳ 100 a month reaches ₳ 20,022 in 10 years; ₳ 12,000 deposited and ₳ 8,022 of interest."
+    }
+   ],
+   "regra": {
+    "pt": "Com tempo e aportes regulares, os juros fazem uma parte grande do caminho.",
+    "en": "With time and regular deposits, interest covers a big part of the way."
+   }
+  },
+  {
+   "quem": "teo",
+   "pergunta": [
+    {
+     "pt": "Olha esse anúncio no mural do cais: **“Rendimento garantido de 10% ao mês! Sem risco nenhum! Traga um amigo e ganhe bônus.”** Com isso eu recupero os dez anos perdidos!",
+     "en": "Look at this ad on the dock noticeboard: **“Guaranteed 10% a month! Zero risk! Bring a friend and get a bonus.”** With this I can make up for the ten lost years!"
+    }
+   ],
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "O que Penguin responde?",
+     "en": "What does Penguin say?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Ótimo negócio: pela regra do 72, dobra em uns 7 meses",
+       "en": "Great deal: by the rule of 72, it doubles in about 7 months"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "A conta está certa, e é justamente por isso que é suspeito: nenhuma aplicação séria promete isso com garantia.",
+       "en": "The maths is right, and that's exactly why it's suspicious: no serious investment promises that with a guarantee."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Desconfiar: retorno altíssimo, “garantido”, “sem risco” e bônus por indicar são sinais clássicos de golpe (pirâmide)",
+       "en": "Be suspicious: sky-high, “guaranteed”, “risk-free” returns and referral bonuses are classic scam signs (a pyramid)"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. Retorno alto sempre vem com risco alto; promessa de garantia junto é sinal de golpe. Antes de qualquer aplicação, confira se a instituição é autorizada.",
+       "en": "Right. High returns always come with high risk; a guarantee on top is a scam sign. Before any investment, check the institution is authorised."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Colocar só a metade da reserva, para testar",
+       "en": "Put in just half the fund, to test it"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Golpes costumam pagar no começo para atrair mais dinheiro. Testar com a reserva é arriscar a proteção.",
+       "en": "Scams often pay out at first to attract more money. Testing with the fund risks your protection."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "10% ao mês é quanto ao ano, com juros compostos?",
+     "en": "What's 10% a month per year, with compound interest?"
+    },
+    {
+     "pt": "Retorno alto e “sem risco” combinam?",
+     "en": "Do high returns and “zero risk” go together?"
+    },
+    {
+     "pt": "Exemplo resolvido: 10% ao mês dá mais de 200% ao ano. Garantia + sem risco + bônus por indicação = sinal de pirâmide.",
+     "en": "Worked example: 10% a month is over 200% a year. Guarantee + no risk + referral bonus = pyramid sign."
+    }
+   ],
+   "regra": {
+    "pt": "Retorno alto vem com risco alto. Promessa de ganho alto “garantido” é sinal de golpe.",
+    "en": "High returns come with high risk. A promise of high “guaranteed” returns is a scam sign."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "nara",
+  "pergunta": [
+   {
+    "pt": "Dois planos com o **mesmo total depositado** (₳ 36.000), rendendo o mesmo: **A**, ₳ 300 por mês durante os próximos 10 anos; **B**, nada nos primeiros 5 anos e ₳ 600 por mês nos 5 anos seguintes.",
+    "en": "Two plans with the **same total deposited** (₳ 36,000), earning the same: **A**, ₳ 300 a month for the next 10 years; **B**, nothing for the first 5 years and ₳ 600 a month for the following 5."
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "pergunta": {
+    "pt": "Daqui a 10 anos, qual plano termina com mais?",
+    "en": "In 10 years, which plan ends with more?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "A",
+      "en": "A"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso. No plano A, metade do dinheiro já estava rendendo enquanto o B nem tinha começado.",
+      "en": "Right. In plan A, half the money was already growing while B hadn't even started."
+     }
+    },
+    {
+     "texto": {
+      "pt": "B",
+      "en": "B"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Depósitos maiores, mas por menos tempo: rendem menos juros.",
+      "en": "Bigger deposits, but for less time: they earn less interest."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Empatam, porque o total depositado é igual",
+      "en": "They tie, because the total deposited is the same"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Com juros, quando o dinheiro entra importa tanto quanto quanto entra.",
+      "en": "With interest, when money goes in matters as much as how much."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "Os dois depositam ₳ 36 mil. O que muda?",
+    "en": "Both deposit ₳ 36k. What changes?"
+   },
+   {
+    "pt": "Em qual plano o dinheiro fica mais tempo rendendo?",
+    "en": "In which plan does the money grow for longer?"
+   },
+   {
+    "pt": "Exemplo resolvido: no A, os primeiros aportes rendem quase 10 anos; no B, o primeiro aporte rende só 5. A termina com mais.",
+    "en": "Worked example: in A, the first deposits grow for almost 10 years; in B, the first deposit grows for only 5. A ends with more."
+   }
+  ],
+  "regra": {
+   "pt": "Mesmo total, mais cedo rende mais.",
+   "en": "Same total, earlier earns more."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "teo",
+   "pergunta": {
+    "pt": "Qual destes é sinal de golpe?",
+    "en": "Which of these is a scam sign?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Rendimento alto com garantia e sem risco",
+       "en": "High returns with a guarantee and no risk"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: retorno alto sempre traz risco.",
+       "en": "Right: high returns always carry risk."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Uma instituição autorizada mostrando as taxas e os riscos",
+       "en": "An authorised institution showing its rates and risks"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Mostrar taxas e riscos é o que se espera de uma instituição séria.",
+       "en": "Showing rates and risks is what you'd expect from a serious institution."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Rendimento baixo para a reserva de emergência",
+       "en": "Low returns on the emergency fund"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Para a reserva, rendimento modesto e segurança é o normal.",
+       "en": "For the fund, modest returns and safety are normal."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Aportes regulares + tempo: cada aporte rende juros compostos desde o dia em que entra, por isso começar cedo pesa tanto quanto o valor. Mesmo total, mais cedo rende mais. Retorno alto vem com risco alto; rendimento alto “garantido” e sem risco é sinal de golpe.",
+  "en": "Regular deposits + time: each deposit earns compound interest from the day it goes in, so starting early weighs as much as the amount. Same total, earlier earns more. High returns come with high risk; high “guaranteed”, risk-free returns are a scam sign."
+ }
+}

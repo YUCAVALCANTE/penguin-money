@@ -1,0 +1,631 @@
+{
+ "id": "o-primeiro-salario",
+ "mundo": "01",
+ "quem": "penguin",
+ "titulo": {
+  "pt": "O primeiro salário",
+  "en": "The first paycheck"
+ },
+ "seo": {
+  "slug": "renda-e-despesas-fixas-e-variaveis",
+  "titulo": {
+   "pt": "Renda, despesas fixas e variáveis: aula grátis de educação financeira",
+   "en": "Income, fixed and variable expenses: free money lesson"
+  },
+  "descricao": {
+   "pt": "Entenda renda líquida, despesa fixa e variável, necessidade e desejo, e calcule quanto sobra no fim do mês. Aula grátis de educação financeira, do zero, com exercícios.",
+   "en": "Understand take-home pay, fixed and variable expenses, needs and wants, and work out what's left at month end. Free personal finance lesson, from zero, with exercises."
+  }
+ },
+ "abertura": {
+  "pt": "Penguin acaba de chegar a Porto Austral e conseguiu o primeiro emprego: mergulhador assistente no estaleiro do cais. O primeiro salário caiu na conta hoje. Antes de gastar, Penguin quer entender **para onde o dinheiro vai** num mês normal.",
+  "en": "Penguin has just arrived in Porto Austral and landed a first job: assistant diver at the dockyard. The first paycheck landed in the account today. Before spending, Penguin wants to understand **where the money goes** in a normal month."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Todo mês tem dois lados: o que **entra** (a renda) e o que **sai** (as despesas). Organizar o dinheiro começa por enxergar os dois, com números de verdade, não de cabeça.",
+    "en": "Every month has two sides: what comes **in** (income) and what goes **out** (expenses). Organising money starts with seeing both, with real numbers, not guesses."
+   },
+   {
+    "pt": "Algumas despesas têm o mesmo valor todo mês (**fixas**, como o aluguel). Outras mudam conforme o uso (**variáveis**, como o mercado e a conta de luz). As variáveis são as mais fáceis de ajustar quando o mês aperta.",
+    "en": "Some expenses cost the same every month (**fixed**, like rent). Others change with use (**variable**, like groceries and the electricity bill). Variable ones are the easiest to adjust when money is tight."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Renda líquida",
+     "en": "Take-home pay"
+    },
+    "def": {
+     "pt": "O que cai de fato na conta, depois dos descontos do salário.",
+     "en": "What actually lands in your account, after deductions from your pay."
+    },
+    "dia": {
+     "pt": "Salário de ₳ 2.300 com ₳ 200 de descontos: a renda líquida é ₳ 2.100.",
+     "en": "A ₳ 2,300 salary with ₳ 200 in deductions: take-home pay is ₳ 2,100."
+    },
+    "porto": {
+     "pt": "É com a renda líquida de Penguin que o mês precisa fechar.",
+     "en": "Penguin's month has to close on take-home pay."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Despesa fixa",
+     "en": "Fixed expense"
+    },
+    "def": {
+     "pt": "Gasto que se repete todo mês com o mesmo valor.",
+     "en": "A cost that repeats every month at the same amount."
+    },
+    "dia": {
+     "pt": "Aluguel, mensalidade, plano do celular.",
+     "en": "Rent, a monthly fee, a phone plan."
+    },
+    "porto": {
+     "pt": "O quarto que Penguin aluga no cais: ₳ 650 todo mês.",
+     "en": "The room Penguin rents by the dock: ₳ 650 every month."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Despesa variável",
+     "en": "Variable expense"
+    },
+    "def": {
+     "pt": "Gasto que muda de valor de um mês para outro, conforme o uso.",
+     "en": "A cost that changes from month to month, depending on use."
+    },
+    "dia": {
+     "pt": "Mercado, conta de luz, lanches na rua.",
+     "en": "Groceries, the electricity bill, snacks out."
+    },
+    "porto": {
+     "pt": "O mercado de Penguin: uns ₳ 420, mas varia.",
+     "en": "Penguin's groceries: about ₳ 420, but it varies."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Téo, que divide o andar com Penguin, recebe ₳ 2.000 líquidos. Paga ₳ 700 de aluguel e ₳ 30 de streaming (fixas), e gasta uns ₳ 450 no mercado e ₳ 90 de luz (variáveis).",
+    "en": "Téo, who shares the floor with Penguin, takes home ₳ 2,000. He pays ₳ 700 rent and ₳ 30 for streaming (fixed), and spends about ₳ 450 on groceries and ₳ 90 on electricity (variable)."
+   },
+   "passos": [
+    {
+     "pt": "Fixas: 700 + 30 = **₳ 730**. Variáveis: 450 + 90 = **₳ 540**.",
+     "en": "Fixed: 700 + 30 = **₳ 730**. Variable: 450 + 90 = **₳ 540**."
+    },
+    {
+     "pt": "Total que sai: 730 + 540 = ₳ 1.270. Sobra: 2.000 − 1.270 = **₳ 730**.",
+     "en": "Total going out: 730 + 540 = ₳ 1,270. Left over: 2,000 − 1,270 = **₳ 730**."
+    }
+   ],
+   "conclusao": {
+    "pt": "Sobra = renda líquida − todas as despesas. Só dá para planejar o que sobra depois de somar tudo.",
+    "en": "Left over = take-home pay − all expenses. You can only plan what's left after adding everything up."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "A conta de luz de Penguin é uma despesa…",
+    "en": "Penguin's electricity bill is a…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Fixa, porque chega todo mês",
+      "en": "Fixed expense, because it comes every month"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Ela chega todo mês, mas o valor muda com o uso. Fixa é a que tem o **mesmo valor**.",
+      "en": "It comes every month, but the amount changes with use. Fixed means the **same amount**."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Variável, porque o valor muda conforme o uso",
+      "en": "Variable expense, because the amount changes with use"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: mais banho quente, conta maior.",
+      "en": "Right: more hot showers, bigger bill."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "penguin",
+   "pergunta": [
+    {
+     "pt": "Anotei tudo o que paguei no mês passado. Me ajuda a separar o que é **fixo** e o que é **variável**?",
+     "en": "I wrote down everything I paid last month. Can you help me sort what's **fixed** and what's **variable**?"
+    }
+   ],
+   "bancada": {
+    "tipo": "classificar",
+    "titulo": {
+     "pt": "As contas de Penguin",
+     "en": "Penguin's bills"
+    },
+    "categorias": [
+     {
+      "id": "fixa",
+      "texto": {
+       "pt": "Fixa",
+       "en": "Fixed"
+      }
+     },
+     {
+      "id": "variavel",
+      "texto": {
+       "pt": "Variável",
+       "en": "Variable"
+      }
+     }
+    ],
+    "somar": true,
+    "itens": [
+     {
+      "texto": {
+       "pt": "Aluguel do quarto no cais",
+       "en": "Rent for the room by the dock"
+      },
+      "certa": "fixa",
+      "valor": 650
+     },
+     {
+      "texto": {
+       "pt": "Mercado",
+       "en": "Groceries"
+      },
+      "certa": "variavel",
+      "valor": 420,
+      "fb": {
+       "pt": "O mercado muda conforme o que você compra no mês.",
+       "en": "Groceries change with what you buy that month."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Passe mensal do barco",
+       "en": "Monthly ferry pass"
+      },
+      "certa": "fixa",
+      "valor": 120,
+      "fb": {
+       "pt": "O passe mensal custa o mesmo todo mês, use muito ou pouco.",
+       "en": "The monthly pass costs the same every month, however much you use it."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Luz e gás",
+       "en": "Electricity and gas"
+      },
+      "certa": "variavel",
+      "valor": 85,
+      "fb": {
+       "pt": "Chega todo mês, mas o valor depende do uso.",
+       "en": "It comes every month, but the amount depends on use."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Plano do celular",
+       "en": "Phone plan"
+      },
+      "certa": "fixa",
+      "valor": 50
+     },
+     {
+      "texto": {
+       "pt": "Lanches na rua",
+       "en": "Snacks out"
+      },
+      "certa": "variavel",
+      "valor": 140,
+      "fb": {
+       "pt": "Cada semana é diferente: depende de quantas vezes você compra.",
+       "en": "Every week is different: it depends on how often you buy."
+      }
+     }
+    ],
+    "instrucao": {
+     "pt": "Marque cada conta como fixa ou variável e confira.",
+     "en": "Mark each bill as fixed or variable, then check."
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Se um mês apertar, que grupo Penguin consegue ajustar mais rápido?",
+     "en": "If a month gets tight, which group can Penguin adjust fastest?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "As fixas: são as maiores",
+       "en": "The fixed ones: they're the biggest"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Mudar aluguel ou plano leva tempo (contrato, mudança). Elas pesam, mas mudam devagar.",
+       "en": "Changing rent or a plan takes time (contracts, moving). They weigh a lot, but change slowly."
+      }
+     },
+     {
+      "texto": {
+       "pt": "As variáveis: dependem das escolhas do mês",
+       "en": "The variable ones: they depend on the month's choices"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. Comprar menos lanche ou economizar luz já muda a conta deste mês.",
+       "en": "Right. Buying fewer snacks or saving electricity changes this month's bill."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Fixa: mesmo valor todo mês. Variável: muda com o uso.",
+     "en": "Fixed: same amount every month. Variable: changes with use."
+    },
+    {
+     "pt": "Pergunte para cada conta: se eu usar menos este mês, ela fica mais barata?",
+     "en": "Ask of each bill: if I use less this month, does it get cheaper?"
+    },
+    {
+     "pt": "Exemplo resolvido: fixas = aluguel, passe e celular (₳ 820). Variáveis = mercado, luz e gás, lanches (₳ 645).",
+     "en": "Worked example: fixed = rent, ferry pass and phone (₳ 820). Variable = groceries, electricity and gas, snacks (₳ 645)."
+    }
+   ],
+   "regra": {
+    "pt": "Fixas mudam devagar; variáveis respondem às escolhas do mês.",
+    "en": "Fixed costs change slowly; variable costs respond to the month's choices."
+   }
+  },
+  {
+   "quem": "teo",
+   "pergunta": [
+    {
+     "pt": "Outro jeito de olhar as mesmas compras: o que é **necessidade** (mantém a vida e o trabalho de pé) e o que é **desejo** (é escolha, dá para adiar)? Os dois cabem na vida, mas necessidade vem primeiro.",
+     "en": "Another way to look at the same spending: what's a **need** (keeps life and work going) and what's a **want** (a choice, can wait)? Both fit in life, but needs come first."
+    }
+   ],
+   "bancada": {
+    "tipo": "classificar",
+    "titulo": {
+     "pt": "Necessidade ou desejo?",
+     "en": "Need or want?"
+    },
+    "categorias": [
+     {
+      "id": "necessidade",
+      "texto": {
+       "pt": "Necessidade",
+       "en": "Need"
+      }
+     },
+     {
+      "id": "desejo",
+      "texto": {
+       "pt": "Desejo",
+       "en": "Want"
+      }
+     }
+    ],
+    "itens": [
+     {
+      "texto": {
+       "pt": "Mercado básico da semana",
+       "en": "The week's basic groceries"
+      },
+      "certa": "necessidade"
+     },
+     {
+      "texto": {
+       "pt": "Passe do barco para ir ao trabalho",
+       "en": "Ferry pass to get to work"
+      },
+      "certa": "necessidade",
+      "fb": {
+       "pt": "Sem o passe, Penguin não chega ao trabalho: é necessidade.",
+       "en": "Without the pass, Penguin can't get to work: it's a need."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Jantar fora toda sexta",
+       "en": "Dinner out every Friday"
+      },
+      "certa": "desejo",
+      "fb": {
+       "pt": "É gostoso e pode caber, mas dá para escolher fazer menos vezes.",
+       "en": "It's nice and may fit, but you can choose to do it less often."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Fone de ouvido novo (o antigo funciona)",
+       "en": "New headphones (the old ones work)"
+      },
+      "certa": "desejo",
+      "fb": {
+       "pt": "Se o antigo funciona, o novo é escolha.",
+       "en": "If the old ones work, the new ones are a choice."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Remédio de uso contínuo",
+       "en": "Ongoing prescription medicine"
+      },
+      "certa": "necessidade",
+      "fb": {
+       "pt": "Saúde vem antes de qualquer desejo.",
+       "en": "Health comes before any want."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Três serviços de streaming",
+       "en": "Three streaming services"
+      },
+      "certa": "desejo",
+      "fb": {
+       "pt": "Lazer é importante, mas três ao mesmo tempo é escolha.",
+       "en": "Leisure matters, but three at once is a choice."
+      }
+     }
+    ],
+    "instrucao": {
+     "pt": "Separe necessidades e desejos e confira.",
+     "en": "Sort needs and wants, then check."
+    }
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "Pergunte: se eu ficar sem isso um mês, a vida ou o trabalho param?",
+     "en": "Ask: if I go without this for a month, do life or work stop?"
+    },
+    {
+     "pt": "Desejo não é proibido. É o que dá para adiar ou reduzir quando falta dinheiro.",
+     "en": "A want isn't forbidden. It's what you can postpone or cut when money is short."
+    },
+    {
+     "pt": "Exemplo resolvido: necessidades = mercado, passe e remédio. Desejos = jantar toda sexta, fone novo e os três streamings.",
+     "en": "Worked example: needs = groceries, ferry pass and medicine. Wants = dinner every Friday, new headphones and the three streaming services."
+    }
+   ],
+   "concluir": {
+    "pt": "Repare: uma conta pode ser variável e necessidade ao mesmo tempo, como o mercado. São dois jeitos diferentes de olhar.",
+    "en": "Notice: a bill can be variable and a need at the same time, like groceries. They're two different ways of looking."
+   },
+   "regra": {
+    "pt": "Necessidade mantém a vida e o trabalho de pé; desejo é escolha. Os dois cabem, mas a necessidade vem primeiro.",
+    "en": "A need keeps life and work going; a want is a choice. Both fit, but needs come first."
+   }
+  },
+  {
+   "quem": "penguin",
+   "pergunta": [
+    {
+     "pt": "Agora a conta que importa. Minha renda líquida é **₳ 2.100**. As fixas somam ₳ 820 e as variáveis ₳ 645.",
+     "en": "Now the sum that matters. My take-home pay is **₳ 2,100**. Fixed costs add up to ₳ 820 and variable ones to ₳ 645."
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "No fim do mês, sobra para Penguin…",
+     "en": "At month end, Penguin has left…"
+    },
+    "opcoes": [
+     {
+      "pt": "uns ₳ 1.000",
+      "en": "about ₳ 1,000"
+     },
+     {
+      "pt": "uns ₳ 600",
+      "en": "about ₳ 600"
+     },
+     {
+      "pt": "nada, falta dinheiro",
+      "en": "nothing, money runs short"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "2.100 − 820 − 645 = 635. Dá para guardar algo, mas menos do que parece quando se olha só o salário.",
+     "en": "2,100 − 820 − 645 = 635. There's room to save something, but less than it seems when you look only at the paycheck."
+    }
+   },
+   "resposta": {
+    "tipo": "numero",
+    "pergunta": {
+     "pt": "Quantos austrais sobram no fim do mês?",
+     "en": "How many australs are left at month end?"
+    },
+    "valor": 635,
+    "tol": 0.5,
+    "unidade": {
+     "pt": "₳",
+     "en": "₳"
+    },
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 1280,
+      "fb": {
+       "pt": "Você tirou só as despesas fixas. Faltou tirar as variáveis.",
+       "en": "You only took off the fixed expenses. The variable ones are missing."
+      }
+     },
+     {
+      "valor": 1455,
+      "fb": {
+       "pt": "Você tirou só as variáveis. Faltou tirar as fixas.",
+       "en": "You only took off the variable expenses. The fixed ones are missing."
+      }
+     },
+     {
+      "valor": 1465,
+      "fb": {
+       "pt": "Esse é o total das despesas. A pergunta é quanto sobra da renda.",
+       "en": "That's total expenses. The question is how much of the income is left."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Sobra = renda líquida − todas as despesas.",
+     "en": "Left over = take-home pay − all expenses."
+    },
+    {
+     "pt": "Some primeiro as despesas: 820 + 645.",
+     "en": "Add the expenses first: 820 + 645."
+    },
+    {
+     "pt": "Exemplo resolvido: 820 + 645 = 1.465; 2.100 − 1.465 = 635.",
+     "en": "Worked example: 820 + 645 = 1,465; 2,100 − 1,465 = 635."
+    }
+   ],
+   "regra": {
+    "pt": "Sobra = renda líquida − todas as despesas, fixas e variáveis.",
+    "en": "Left over = take-home pay − all expenses, fixed and variable."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "teo",
+  "pergunta": [
+   {
+    "pt": "Eu trabalho por conta própria consertando redes de pesca. Nos últimos três meses recebi **₳ 1.800**, **₳ 2.600** e **₳ 1.500**. Quero assumir um aluguel fixo novo.",
+    "en": "I'm self-employed, mending fishing nets. Over the last three months I earned **₳ 1,800**, **₳ 2,600** and **₳ 1,500**. I want to take on a new fixed rent."
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "pergunta": {
+    "pt": "Que renda Téo deve usar para decidir quanto de despesa **fixa** consegue assumir?",
+    "en": "Which income should Téo use to decide how much **fixed** expense he can take on?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "A do melhor mês, ₳ 2.600",
+      "en": "The best month's, ₳ 2,600"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Se vier um mês fraco, a despesa fixa continua lá, e falta dinheiro.",
+      "en": "If a weak month comes, the fixed cost is still there, and money runs short."
+     }
+    },
+    {
+     "texto": {
+      "pt": "A média, uns ₳ 1.970",
+      "en": "The average, about ₳ 1,970"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "A média esconde os meses fracos. Num mês de ₳ 1.500, o plano estoura.",
+      "en": "The average hides the weak months. In a ₳ 1,500 month, the plan breaks."
+     }
+    },
+    {
+     "texto": {
+      "pt": "A de um mês fraco, perto de ₳ 1.500",
+      "en": "A weak month's, around ₳ 1,500"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso. Despesa fixa se planeja pela renda que quase sempre vem; o que passar disso é bônus para metas e reserva.",
+      "en": "Right. Fixed costs are planned on the income that almost always comes; anything above that is a bonus for goals and savings."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "Despesa fixa vem todo mês, até nos meses ruins.",
+    "en": "A fixed cost comes every month, even in bad months."
+   },
+   {
+    "pt": "Qual renda Téo tem quase certeza de receber?",
+    "en": "Which income is Téo almost sure to get?"
+   },
+   {
+    "pt": "Exemplo resolvido: planejar fixas pelos ₳ 1.500. Nos meses de ₳ 2.600, os ₳ 1.100 a mais vão para reserva e metas.",
+    "en": "Worked example: plan fixed costs on ₳ 1,500. In ₳ 2,600 months, the extra ₳ 1,100 goes to savings and goals."
+   }
+  ],
+  "regra": {
+   "pt": "Com renda que varia, despesas fixas cabem na renda de um mês fraco.",
+   "en": "When income varies, fixed costs must fit a weak month's income."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "penguin",
+   "pergunta": {
+    "pt": "Qual destas é uma despesa fixa?",
+    "en": "Which of these is a fixed expense?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "A conta de água",
+       "en": "The water bill"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Ela muda com o consumo: é variável.",
+       "en": "It changes with use: it's variable."
+      }
+     },
+     {
+      "texto": {
+       "pt": "A mensalidade do curso de inglês",
+       "en": "The monthly fee for an English course"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Mesmo valor todo mês: fixa.",
+       "en": "Same amount every month: fixed."
+      }
+     },
+     {
+      "texto": {
+       "pt": "O mercado do mês",
+       "en": "The month's groceries"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Muda conforme as compras: variável.",
+       "en": "It changes with what you buy: variable."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Renda líquida é o que cai na conta. Despesas fixas têm o mesmo valor todo mês; variáveis mudam com o uso e são as mais fáceis de ajustar. Necessidade mantém a vida de pé; desejo é escolha. Sobra = renda líquida − todas as despesas. Com renda que varia, as fixas cabem num mês fraco.",
+  "en": "Take-home pay is what lands in the account. Fixed expenses cost the same every month; variable ones change with use and are the easiest to adjust. A need keeps life going; a want is a choice. Left over = take-home pay − all expenses. When income varies, fixed costs fit a weak month."
+ }
+}

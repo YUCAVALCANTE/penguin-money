@@ -1,0 +1,682 @@
+{
+ "id": "o-mes-que-fecha",
+ "mundo": "01",
+ "quem": "nara",
+ "titulo": {
+  "pt": "O mês que fecha",
+  "en": "A month that adds up"
+ },
+ "seo": {
+  "slug": "como-fazer-um-orcamento-pessoal",
+  "titulo": {
+   "pt": "Como fazer um orçamento pessoal (regra 50/30/20): aula grátis",
+   "en": "How to make a personal budget (50/30/20 rule): free lesson"
+  },
+  "descricao": {
+   "pt": "Monte um orçamento mensal num simulador, use a regra 50/30/20 como ponto de partida, ache os vazamentos e aprenda a pagar-se primeiro. Educação financeira grátis, do zero.",
+   "en": "Build a monthly budget in a simulator, use the 50/30/20 rule as a starting point, find the leaks and learn to pay yourself first. Free personal finance, from zero."
+  }
+ },
+ "abertura": {
+  "pt": "Fim do segundo mês, e o dinheiro de Penguin acabou antes do dia do pagamento. Nara, que atende na Cooperativa do Porto, explica: **sem plano, o dinheiro some em coisas pequenas**. O plano tem nome: orçamento.",
+  "en": "End of the second month, and Penguin's money ran out before payday. Nara, who works at the Harbour Cooperative, explains: **without a plan, money vanishes into small things**. The plan has a name: a budget."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "**Orçamento** é decidir, antes do mês começar, para onde vai cada austral. Não é cortar tudo: é dar um destino ao dinheiro, inclusive ao lazer e à reserva.",
+    "en": "A **budget** is deciding, before the month starts, where each austral goes. It isn't cutting everything: it's giving money a job, including fun and savings."
+   },
+   {
+    "pt": "Um ponto de partida famoso é a **regra 50/30/20**: até 50% da renda em necessidades, até 30% em desejos e pelo menos 20% guardados. Com renda menor, as necessidades costumam pesar mais, e tudo bem: o importante é o mês fechar e a reserva começar, nem que seja com pouco. E guarde **assim que o dinheiro entra** (pague-se primeiro), não com o que sobrar no fim.",
+    "en": "A well-known starting point is the **50/30/20 rule**: up to 50% of income on needs, up to 30% on wants and at least 20% saved. On a lower income, needs usually weigh more, and that's fine: what matters is that the month closes and savings start, even small. And save **as soon as money comes in** (pay yourself first), not with what's left at the end."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Orçamento",
+     "en": "Budget"
+    },
+    "def": {
+     "pt": "Plano que dá um destino a cada parte da renda do mês.",
+     "en": "A plan that gives every part of the month's income a job."
+    },
+    "dia": {
+     "pt": "Antes do mês: tanto para casa, tanto para lazer, tanto para guardar.",
+     "en": "Before the month: this much for home, this much for fun, this much to save."
+    },
+    "porto": {
+     "pt": "A planilha que Nara mostra a Penguin na Cooperativa.",
+     "en": "The sheet Nara shows Penguin at the Cooperative."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Regra 50/30/20",
+     "en": "50/30/20 rule"
+    },
+    "def": {
+     "pt": "Referência: 50% necessidades, 30% desejos, 20% reserva. Ponto de partida, não lei.",
+     "en": "A guide: 50% needs, 30% wants, 20% savings. A starting point, not a law."
+    },
+    "dia": {
+     "pt": "Renda de ₳ 2.000: ₳ 1.000, ₳ 600 e ₳ 400.",
+     "en": "₳ 2,000 income: ₳ 1,000, ₳ 600 and ₳ 400."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Vazamento",
+     "en": "Money leak"
+    },
+    "def": {
+     "pt": "Gasto pequeno e repetido que, somado, pesa muito no mês.",
+     "en": "A small, repeated cost that adds up to a lot over the month."
+    },
+    "dia": {
+     "pt": "Um café todo dia, taxas de entrega, assinaturas esquecidas.",
+     "en": "A coffee every day, delivery fees, forgotten subscriptions."
+    },
+    "porto": {
+     "pt": "Os lanches de Penguin no caminho do estaleiro.",
+     "en": "Penguin's snacks on the way to the dockyard."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Pagar-se primeiro",
+     "en": "Pay yourself first"
+    },
+    "def": {
+     "pt": "Separar o dinheiro da reserva no dia em que a renda entra, antes de gastar.",
+     "en": "Moving savings aside the day income arrives, before spending."
+    },
+    "dia": {
+     "pt": "Salário caiu: ₳ 200 vão logo para a poupança.",
+     "en": "Paycheck in: ₳ 200 goes straight to savings."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Téo recebeu ₳ 2.000 neste mês e quer ver como ficaria a regra 50/30/20.",
+    "en": "Téo earned ₳ 2,000 this month and wants to see what the 50/30/20 rule would look like."
+   },
+   "passos": [
+    {
+     "pt": "50% de 2.000 = **₳ 1.000** para necessidades (casa, mercado, transporte).",
+     "en": "50% of 2,000 = **₳ 1,000** for needs (home, groceries, transport)."
+    },
+    {
+     "pt": "30% = **₳ 600** para desejos. 20% = **₳ 400** guardados no dia em que o dinheiro entra.",
+     "en": "30% = **₳ 600** for wants. 20% = **₳ 400** saved the day the money arrives."
+    }
+   ],
+   "conclusao": {
+    "pt": "Se as necessidades de Téo passarem de ₳ 1.000, ele ajusta os desejos ou começa guardando menos que 20%. A regra orienta; o orçamento é dele.",
+    "en": "If Téo's needs go over ₳ 1,000, he trims wants or starts saving less than 20%. The rule guides; the budget is his."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Para que serve um orçamento?",
+    "en": "What is a budget for?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Para proibir todo gasto com lazer",
+      "en": "To ban all spending on fun"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Lazer pode e deve caber no orçamento. A ideia é escolher quanto.",
+      "en": "Fun can and should fit in a budget. The idea is to choose how much."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Para dar um destino ao dinheiro antes de gastar",
+      "en": "To give money a job before spending it"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: decidir antes, em vez de descobrir no fim do mês.",
+      "en": "Right: decide first, instead of finding out at month end."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Para anotar os gastos depois que o mês acabou",
+      "en": "To note down spending after the month is over"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Anotar ajuda, mas orçamento é plano: vem antes.",
+      "en": "Tracking helps, but a budget is a plan: it comes first."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Este é o seu mês, Penguin, do jeito que você gastou. As contas fixas não mudam este mês. Quero que você **separe ₳ 210 para a reserva** (10% da renda) e o mês ainda feche.",
+     "en": "This is your month, Penguin, the way you spent it. The fixed bills can't change this month. I want you to **set aside ₳ 210 for savings** (10% of income) and still have the month close."
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "De onde é mais fácil tirar esses ₳ 210?",
+     "en": "Where is it easiest to find that ₳ 210?"
+    },
+    "opcoes": [
+     {
+      "pt": "Do aluguel",
+      "en": "From rent"
+     },
+     {
+      "pt": "Dos desejos: lanches, lazer, streaming",
+      "en": "From wants: snacks, fun, streaming"
+     },
+     {
+      "pt": "Do mercado, cortando pela metade",
+      "en": "From groceries, cutting them in half"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "O aluguel é fixo e o mercado é necessidade. Os desejos são variáveis e escolhidos: é ali que o ajuste é mais rápido e menos doloroso.",
+     "en": "Rent is fixed and groceries are a need. Wants are variable and chosen: that's where adjusting is fastest and least painful."
+    }
+   },
+   "bancada": {
+    "tipo": "orcamento",
+    "titulo": {
+     "pt": "Orçamento de Penguin · renda líquida ₳ 2.100",
+     "en": "Penguin's budget · take-home pay ₳ 2,100"
+    },
+    "renda": 2100,
+    "categorias": [
+     {
+      "id": "aluguel",
+      "texto": {
+       "pt": "Aluguel do quarto",
+       "en": "Room rent"
+      },
+      "tipo": "necessidade",
+      "valor": 650,
+      "fixa": true
+     },
+     {
+      "id": "passe",
+      "texto": {
+       "pt": "Passe do barco",
+       "en": "Ferry pass"
+      },
+      "tipo": "necessidade",
+      "valor": 120,
+      "fixa": true
+     },
+     {
+      "id": "celular",
+      "texto": {
+       "pt": "Plano do celular",
+       "en": "Phone plan"
+      },
+      "tipo": "necessidade",
+      "valor": 50,
+      "fixa": true
+     },
+     {
+      "id": "luz",
+      "texto": {
+       "pt": "Luz e gás",
+       "en": "Electricity and gas"
+      },
+      "tipo": "necessidade",
+      "valor": 85,
+      "fixa": true
+     },
+     {
+      "id": "mercado",
+      "texto": {
+       "pt": "Mercado",
+       "en": "Groceries"
+      },
+      "tipo": "necessidade",
+      "valor": 420,
+      "min": 340,
+      "max": 600,
+      "passo": 10
+     },
+     {
+      "id": "lanches",
+      "texto": {
+       "pt": "Lanches na rua",
+       "en": "Snacks out"
+      },
+      "tipo": "desejo",
+      "valor": 340,
+      "min": 0,
+      "max": 450,
+      "passo": 10
+     },
+     {
+      "id": "lazer",
+      "texto": {
+       "pt": "Lazer e passeios",
+       "en": "Fun and outings"
+      },
+      "tipo": "desejo",
+      "valor": 350,
+      "min": 0,
+      "max": 500,
+      "passo": 10
+     },
+     {
+      "id": "streaming",
+      "texto": {
+       "pt": "Streaming",
+       "en": "Streaming"
+      },
+      "tipo": "desejo",
+      "valor": 60,
+      "min": 0,
+      "max": 90,
+      "passo": 30
+     },
+     {
+      "id": "reserva",
+      "texto": {
+       "pt": "Reserva (guardar)",
+       "en": "Savings (put aside)"
+      },
+      "tipo": "reserva",
+      "valor": 0,
+      "min": 0,
+      "max": 600,
+      "passo": 10
+     }
+    ],
+    "instrucao": {
+     "pt": "Mova as faixas (ou use as setas do teclado) até a reserva chegar a ₳ 210 sem o mês ficar no vermelho.",
+     "en": "Move the sliders (or use the arrow keys) until savings reach ₳ 210 without the month going into the red."
+    },
+    "meta": {
+     "condicoes": [
+      {
+       "stat": "reserva",
+       "op": ">=",
+       "valor": 210
+      },
+      {
+       "stat": "saldo",
+       "op": ">=",
+       "valor": 0
+      }
+     ]
+    },
+    "solucao": {
+     "reserva": 210,
+     "lanches": 200,
+     "lazer": 250
+    }
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "Comece subindo a reserva para ₳ 210 e veja quanto falta na linha da sobra.",
+     "en": "Start by raising savings to ₳ 210 and see how much is missing on the left-over line."
+    },
+    {
+     "pt": "Agora baixe os desejos (lanches e lazer) até a sobra voltar a ficar positiva.",
+     "en": "Now lower the wants (snacks and fun) until the left-over line is positive again."
+    },
+    {
+     "pt": "Exemplo resolvido: reserva ₳ 210, lanches ₳ 200 e lazer ₳ 250. Sobram ₳ 55 e o mês fecha.",
+     "en": "Worked example: savings ₳ 210, snacks ₳ 200 and fun ₳ 250. ₳ 55 is left and the month closes."
+    }
+   ],
+   "concluir": {
+    "pt": "O mês fechou com reserva. Repare que o lazer continuou lá, só menor.",
+    "en": "The month closed with savings. Notice that fun is still there, just smaller."
+   },
+   "regra": {
+    "pt": "Primeiro a reserva, depois os desejos se ajustam ao que sobra.",
+    "en": "Savings first; then wants adjust to what's left."
+   }
+  },
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Os vazamentos são traiçoeiros porque cada um parece pequeno. Penguin compra um café de **₳ 9** em cada um dos **22 dias** de trabalho do mês.",
+     "en": "Leaks are sneaky because each one looks small. Penguin buys a **₳ 9** coffee on each of the **22 working days** of the month."
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Em um ano, esse café custa uns…",
+     "en": "Over a year, that coffee costs about…"
+    },
+    "opcoes": [
+     {
+      "pt": "₳ 200",
+      "en": "₳ 200"
+     },
+     {
+      "pt": "₳ 1.000",
+      "en": "₳ 1,000"
+     },
+     {
+      "pt": "₳ 2.400",
+      "en": "₳ 2,400"
+     }
+    ],
+    "certa": 2,
+    "explica": {
+     "pt": "9 × 22 = 198 por mês; × 12 = 2.376 por ano. Pequeno por dia, grande no ano.",
+     "en": "9 × 22 = 198 a month; × 12 = 2,376 a year. Small per day, big per year."
+    }
+   },
+   "resposta": {
+    "tipo": "numero",
+    "pergunta": {
+     "pt": "Quanto Penguin gasta com o café em 12 meses?",
+     "en": "How much does Penguin spend on coffee over 12 months?"
+    },
+    "valor": 2376,
+    "tol": 0.5,
+    "unidade": {
+     "pt": "₳",
+     "en": "₳"
+    },
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 198,
+      "fb": {
+       "pt": "Esse é o gasto de um mês. Falta multiplicar por 12.",
+       "en": "That's one month's spending. Multiply by 12."
+      }
+     },
+     {
+      "valor": 108,
+      "fb": {
+       "pt": "Você fez 9 × 12. Faltou contar os 22 dias de cada mês.",
+       "en": "You did 9 × 12. You left out the 22 days of each month."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Primeiro o mês: preço × dias.",
+     "en": "First the month: price × days."
+    },
+    {
+     "pt": "Depois o ano: valor do mês × 12.",
+     "en": "Then the year: the month's amount × 12."
+    },
+    {
+     "pt": "Exemplo resolvido: 9 × 22 = 198; 198 × 12 = 2.376.",
+     "en": "Worked example: 9 × 22 = 198; 198 × 12 = 2,376."
+    }
+   ],
+   "concluir": {
+    "pt": "Não quer dizer que o café é proibido. Quer dizer que vale **escolher** esse gasto sabendo o tamanho dele.",
+    "en": "It doesn't mean coffee is forbidden. It means it's worth **choosing** that cost knowing its size."
+   },
+   "regra": {
+    "pt": "Gasto pequeno repetido vira gasto grande: multiplique pelo mês e pelo ano antes de decidir.",
+    "en": "A small cost repeated becomes a big one: multiply by the month and the year before deciding."
+   }
+  },
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Olhe o orçamento novo pela régua 50/30/20.",
+     "en": "Look at the new budget against the 50/30/20 guide."
+    }
+   ],
+   "dados": {
+    "legenda": {
+     "pt": "Orçamento ajustado de Penguin (renda ₳ 2.100)",
+     "en": "Penguin's adjusted budget (income ₳ 2,100)"
+    },
+    "colunas": [
+     {
+      "pt": "grupo",
+      "en": "group"
+     },
+     {
+      "pt": "valor",
+      "en": "amount"
+     },
+     {
+      "pt": "% da renda",
+      "en": "% of income"
+     },
+     {
+      "pt": "referência",
+      "en": "guide"
+     }
+    ],
+    "linhas": [
+     [
+      {
+       "pt": "Necessidades",
+       "en": "Needs"
+      },
+      "₳ 1.325",
+      "63%",
+      "50%"
+     ],
+     [
+      {
+       "pt": "Desejos",
+       "en": "Wants"
+      },
+      "₳ 510",
+      "24%",
+      "30%"
+     ],
+     [
+      {
+       "pt": "Reserva",
+       "en": "Savings"
+      },
+      "₳ 210",
+      "10%",
+      "20%"
+     ],
+     [
+      {
+       "pt": "Sobra",
+       "en": "Left over"
+      },
+      "₳ 55",
+      "3%",
+      "—"
+     ]
+    ]
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "As necessidades passam de 50%. O que isso quer dizer?",
+     "en": "Needs are over 50%. What does that mean?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Que Penguin errou e precisa trocar de quarto já",
+       "en": "That Penguin got it wrong and must move rooms right away"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Pode ser um objetivo no futuro, mas não é obrigatório agora: o mês fecha e a reserva começou.",
+       "en": "It could be a future goal, but it isn't required now: the month closes and savings have started."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Que a regra é ponto de partida: com renda menor as necessidades pesam mais; o importante é fechar o mês e aumentar a reserva aos poucos",
+       "en": "That the rule is a starting point: on a lower income needs weigh more; what matters is closing the month and growing savings bit by bit"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. Com o tempo, cada aumento de renda pode ir em parte para a reserva, até chegar perto dos 20%.",
+       "en": "Right. Over time, part of each pay rise can go to savings, until it gets close to 20%."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Que é melhor parar de guardar até as necessidades caírem",
+       "en": "That it's better to stop saving until needs come down"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Parar de guardar deixa Penguin sem proteção para imprevistos. Guardar pouco é melhor que nada.",
+       "en": "Stopping saving leaves Penguin unprotected against surprises. Saving a little beats nothing."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "A regra 50/30/20 é uma referência, não uma prova.",
+     "en": "The 50/30/20 rule is a guide, not a test."
+    },
+    {
+     "pt": "O mês fecha? A reserva existe? Então o orçamento funciona.",
+     "en": "Does the month close? Do savings exist? Then the budget works."
+    },
+    {
+     "pt": "Exemplo resolvido: 63% de necessidades é comum em renda inicial. O plano é manter o mês fechado e subir a reserva a cada aumento.",
+     "en": "Worked example: 63% on needs is common on a starting income. The plan is to keep the month closed and raise savings with each rise."
+    }
+   ],
+   "regra": {
+    "pt": "A 50/30/20 orienta; o orçamento bom é o que fecha o mês e faz a reserva crescer.",
+    "en": "50/30/20 guides; a good budget is one that closes the month and grows savings."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "teo",
+  "pergunta": [
+   {
+    "pt": "Num mês bom recebi **₳ 3.000**. Gastei ₳ 1.500 em necessidades fixas, ₳ 400 em mercado e transporte e **₳ 900 em desejos**. Sobraram só ₳ 200, e eu queria guardar **20%** da renda.",
+    "en": "In a good month I earned **₳ 3,000**. I spent ₳ 1,500 on fixed needs, ₳ 400 on groceries and transport and **₳ 900 on wants**. Only ₳ 200 was left, and I wanted to save **20%** of income."
+   }
+  ],
+  "resposta": {
+   "tipo": "numero",
+   "pergunta": {
+    "pt": "Quantos austrais Téo precisa cortar dos desejos para guardar 20%?",
+    "en": "How many australs does Téo need to cut from wants to save 20%?"
+   },
+   "valor": 400,
+   "tol": 0.5,
+   "unidade": {
+    "pt": "₳",
+    "en": "₳"
+   },
+   "casas": 0,
+   "erros": [
+    {
+     "valor": 600,
+     "fb": {
+      "pt": "₳ 600 é o valor dos 20%. Mas Téo já tem ₳ 200 sobrando: falta cortar a diferença.",
+      "en": "₳ 600 is the 20%. But Téo already has ₳ 200 left: he only needs to cut the difference."
+     }
+    },
+    {
+     "valor": 500,
+     "fb": {
+      "pt": "₳ 500 seria o novo valor dos desejos. A pergunta é quanto cortar.",
+      "en": "₳ 500 would be the new amount for wants. The question is how much to cut."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "20% de 3.000 é quanto?",
+    "en": "What's 20% of 3,000?"
+   },
+   {
+    "pt": "Téo já tem ₳ 200 de sobra. Quanto falta para chegar aos 20%?",
+    "en": "Téo already has ₳ 200 left. How much more is needed to reach 20%?"
+   },
+   {
+    "pt": "Exemplo resolvido: 20% de 3.000 = 600. Já sobram 200, então faltam 400: os desejos caem de ₳ 900 para ₳ 500.",
+    "en": "Worked example: 20% of 3,000 = 600. 200 is already left, so 400 is missing: wants drop from ₳ 900 to ₳ 500."
+   }
+  ],
+  "regra": {
+   "pt": "Para guardar mais: defina o valor da reserva e ajuste os desejos para caber.",
+   "en": "To save more: set the savings amount and adjust wants to fit."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "nara",
+   "pergunta": {
+    "pt": "O que é “pagar-se primeiro”?",
+    "en": "What does “pay yourself first” mean?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Separar a reserva no dia em que o dinheiro entra",
+       "en": "Moving savings aside the day the money comes in"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: guardar antes de gastar, não com o que sobrar.",
+       "en": "Right: save before spending, not with what's left."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Gastar primeiro com o que você gosta",
+       "en": "Spending first on what you like"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "É o contrário: a reserva vem antes dos desejos.",
+       "en": "It's the opposite: savings come before wants."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Guardar o que sobrar no fim do mês",
+       "en": "Saving whatever is left at month end"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "No fim do mês quase nunca sobra. Por isso a reserva vem primeiro.",
+       "en": "At month end there's almost never anything left. That's why savings come first."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Orçamento é dar um destino a cada austral antes do mês começar. A regra 50/30/20 (necessidades, desejos, reserva) é ponto de partida. Pague-se primeiro: a reserva sai no dia em que a renda entra, e os desejos se ajustam ao resto. Vazamentos: multiplique o gasto pequeno pelo mês e pelo ano.",
+  "en": "A budget gives every austral a job before the month starts. The 50/30/20 rule (needs, wants, savings) is a starting point. Pay yourself first: savings go aside the day income arrives, and wants adjust to the rest. Leaks: multiply the small cost by the month and the year."
+ }
+}

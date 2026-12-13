@@ -1,0 +1,488 @@
+{
+ "id": "meta-com-data",
+ "mundo": "02",
+ "quem": "penguin",
+ "titulo": {
+  "pt": "Meta com data",
+  "en": "A goal with a date"
+ },
+ "seo": {
+  "slug": "como-definir-metas-financeiras",
+  "titulo": {
+   "pt": "Como definir metas financeiras com prazo: aula grátis",
+   "en": "How to set financial goals with a deadline: free lesson"
+  },
+  "descricao": {
+   "pt": "Transforme um sonho em meta financeira com valor, prazo e quanto guardar por mês. Simule no gráfico quantos meses faltam. Educação financeira grátis, do zero.",
+   "en": "Turn a dream into a financial goal with an amount, a deadline and how much to save each month. Simulate on the chart how many months are left. Free personal finance, from zero."
+  }
+ },
+ "abertura": {
+  "pt": "No estaleiro, os mergulhadores com **certificado profissional** ganham mais e escolhem os turnos. O curso custa **₳ 1.800**. Penguin quer muito, mas “um dia eu faço” nunca chega. Hora de transformar o sonho em meta.",
+  "en": "At the dockyard, divers with a **professional certificate** earn more and pick their shifts. The course costs **₳ 1,800**. Penguin really wants it, but “someday” never comes. Time to turn the dream into a goal."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Um desejo vira **meta** quando tem três peças: **quanto** custa, **até quando** (o prazo) e **quanto guardar por mês**. Com duas delas, a conta dá a terceira.",
+    "en": "A wish becomes a **goal** when it has three pieces: **how much** it costs, **by when** (the deadline) and **how much to save each month**. With two of them, the maths gives the third."
+   },
+   {
+    "pt": "A conta básica é uma divisão: valor que falta ÷ meses = quanto guardar por mês. Se o resultado não cabe no orçamento, mexa numa das peças: estique o prazo, baixe o valor ou ajuste outro gasto.",
+    "en": "The basic calculation is a division: amount still needed ÷ months = how much to save each month. If the result doesn't fit the budget, change one piece: extend the deadline, lower the amount or adjust another cost."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Meta financeira",
+     "en": "Financial goal"
+    },
+    "def": {
+     "pt": "Objetivo com valor, prazo e plano de quanto guardar.",
+     "en": "An objective with an amount, a deadline and a plan for how much to save."
+    },
+    "dia": {
+     "pt": "“₳ 1.200 para a bicicleta até dezembro, guardando ₳ 150 por mês.”",
+     "en": "“₳ 1,200 for the bike by December, saving ₳ 150 a month.”"
+    },
+    "porto": {
+     "pt": "O curso de mergulho de Penguin: ₳ 1.800.",
+     "en": "Penguin's diving course: ₳ 1,800."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Prazo",
+     "en": "Deadline"
+    },
+    "def": {
+     "pt": "Quantos meses até a data em que você quer a meta pronta.",
+     "en": "How many months until the date you want the goal reached."
+    },
+    "dia": {
+     "pt": "Daqui a 8 meses.",
+     "en": "8 months from now."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Aporte mensal",
+     "en": "Monthly contribution"
+    },
+    "def": {
+     "pt": "Quanto você guarda para a meta todo mês.",
+     "en": "How much you put aside for the goal every month."
+    },
+    "dia": {
+     "pt": "₳ 150 todo dia 5, assim que o salário cai.",
+     "en": "₳ 150 every 5th, as soon as pay arrives."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Téo quer uma bicicleta de ₳ 1.200 em 8 meses.",
+    "en": "Téo wants a ₳ 1,200 bike in 8 months."
+   },
+   "passos": [
+    {
+     "pt": "Quanto por mês: 1.200 ÷ 8 = **₳ 150**.",
+     "en": "How much a month: 1,200 ÷ 8 = **₳ 150**."
+    },
+    {
+     "pt": "No gráfico, cada coluna é um mês guardado. A linha tracejada é a meta.",
+     "en": "On the chart, each column is a month saved. The dashed line is the goal."
+    }
+   ],
+   "bancada": {
+    "tipo": "meta",
+    "modo": "prazo",
+    "titulo": {
+     "pt": "Meta da bicicleta",
+     "en": "Bike goal"
+    },
+    "alvo": 1200,
+    "porMes": {
+     "min": 50,
+     "max": 300,
+     "passo": 10,
+     "valor": 150
+    },
+    "limite": 24
+   },
+   "conclusao": {
+    "pt": "Mexa na faixa: guardando mais, o prazo encolhe; guardando menos, estica.",
+    "en": "Move the slider: save more and the deadline shrinks; save less and it stretches."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Uma meta de ₳ 900 em 6 meses pede guardar quanto por mês?",
+    "en": "A ₳ 900 goal in 6 months means saving how much a month?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "₳ 90",
+      "en": "₳ 90"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Isso daria 10 meses. Divida 900 por 6.",
+      "en": "That would take 10 months. Divide 900 by 6."
+     }
+    },
+    {
+     "texto": {
+      "pt": "₳ 150",
+      "en": "₳ 150"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "900 ÷ 6 = 150.",
+      "en": "900 ÷ 6 = 150."
+     }
+    },
+    {
+     "texto": {
+      "pt": "₳ 600",
+      "en": "₳ 600"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Isso é muito mais do que precisa. Divida 900 por 6.",
+      "en": "That's far more than needed. Divide 900 by 6."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "penguin",
+   "pergunta": [
+    {
+     "pt": "Comecei guardando **₳ 100 por mês** para o curso de ₳ 1.800.",
+     "en": "I started saving **₳ 100 a month** for the ₳ 1,800 course."
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Guardando ₳ 100 por mês, Penguin chega aos ₳ 1.800 em…",
+     "en": "Saving ₳ 100 a month, Penguin reaches ₳ 1,800 in…"
+    },
+    "opcoes": [
+     {
+      "pt": "9 meses",
+      "en": "9 months"
+     },
+     {
+      "pt": "18 meses",
+      "en": "18 months"
+     },
+     {
+      "pt": "12 meses",
+      "en": "12 months"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "1.800 ÷ 100 = 18 meses: um ano e meio. Muita gente chuta bem menos.",
+     "en": "1,800 ÷ 100 = 18 months: a year and a half. Many people guess far less."
+    }
+   },
+   "bancada": {
+    "tipo": "meta",
+    "modo": "prazo",
+    "titulo": {
+     "pt": "Meta do curso de mergulho",
+     "en": "Diving course goal"
+    },
+    "alvo": 1800,
+    "porMes": {
+     "min": 50,
+     "max": 400,
+     "passo": 10,
+     "valor": 100
+    },
+    "limite": 24,
+    "instrucao": {
+     "pt": "Veja quantos meses leva com ₳ 100 e depois ajuste o aporte para chegar em **até 9 meses**.",
+     "en": "See how many months it takes at ₳ 100, then adjust the contribution to get there in **9 months or less**."
+    },
+    "meta": {
+     "condicoes": [
+      {
+       "stat": "meses",
+       "op": "<=",
+       "valor": 9
+      }
+     ]
+    },
+    "solucao": {
+     "porMes": 200
+    }
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "Arraste a faixa “Guardar por mês” para a direita e observe o número de meses.",
+     "en": "Drag the “Save each month” slider to the right and watch the number of months."
+    },
+    {
+     "pt": "Para 9 meses: 1.800 ÷ 9 = ?",
+     "en": "For 9 months: 1,800 ÷ 9 = ?"
+    },
+    {
+     "pt": "Exemplo resolvido: ₳ 200 por mês × 9 meses = ₳ 1.800.",
+     "en": "Worked example: ₳ 200 a month × 9 months = ₳ 1,800."
+    }
+   ],
+   "concluir": {
+    "pt": "Dobrar o aporte cortou o prazo pela metade: de 18 para 9 meses.",
+    "en": "Doubling the contribution halved the deadline: from 18 to 9 months."
+   },
+   "regra": {
+    "pt": "Por mês = valor da meta ÷ meses. Quem mexe no aporte mexe no prazo.",
+    "en": "Per month = goal amount ÷ months. Change the contribution and you change the deadline."
+   }
+  },
+  {
+   "quem": "penguin",
+   "pergunta": [
+    {
+     "pt": "Esqueci de contar: eu já tinha **₳ 450** guardados de gorjetas. Então faltam menos. Se eu guardar **₳ 150 por mês**…",
+     "en": "I forgot: I already had **₳ 450** saved from tips. So less is missing. If I save **₳ 150 a month**…"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "pergunta": {
+     "pt": "Em quantos meses Penguin completa os ₳ 1.800?",
+     "en": "In how many months does Penguin reach ₳ 1,800?"
+    },
+    "valor": 9,
+    "tol": 0,
+    "unidade": {
+     "pt": "meses",
+     "en": "months"
+    },
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 12,
+      "fb": {
+       "pt": "Você dividiu 1.800 por 150, mas Penguin já tem ₳ 450. Divida só o que falta.",
+       "en": "You divided 1,800 by 150, but Penguin already has ₳ 450. Divide only what's missing."
+      }
+     },
+     {
+      "valor": 3,
+      "fb": {
+       "pt": "Você dividiu 450 por 150. A conta é com o que **falta**: 1.800 − 450.",
+       "en": "You divided 450 by 150. Use what's **missing**: 1,800 − 450."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Quanto falta? 1.800 − 450.",
+     "en": "How much is missing? 1,800 − 450."
+    },
+    {
+     "pt": "Agora divida o que falta pelo aporte mensal.",
+     "en": "Now divide what's missing by the monthly contribution."
+    },
+    {
+     "pt": "Exemplo resolvido: faltam 1.350; 1.350 ÷ 150 = 9 meses.",
+     "en": "Worked example: 1,350 is missing; 1,350 ÷ 150 = 9 months."
+    }
+   ],
+   "regra": {
+    "pt": "Conte o que você já tem: meses = (meta − já guardado) ÷ aporte.",
+    "en": "Count what you already have: months = (goal − already saved) ÷ contribution."
+   }
+  },
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Más notícias: o curso só tem turma daqui a **6 meses**, e depois só no ano que vem. Faltam ₳ 1.350. Para chegar em 6 meses, Penguin teria que guardar ₳ 225 por mês, mas a sobra do orçamento é **₳ 210**.",
+     "en": "Bad news: the course only has a class in **6 months**, and then not until next year. ₳ 1,350 is missing. To get there in 6 months, Penguin would need to save ₳ 225 a month, but the budget's room is **₳ 210**."
+    }
+   ],
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "O que faz mais sentido?",
+     "en": "What makes most sense?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Pagar o curso no cartão agora e ver depois",
+       "en": "Put the course on the card now and figure it out later"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Isso troca uma meta por uma dívida com juros. Primeiro vale tentar mexer nas peças da meta.",
+       "en": "That swaps a goal for a debt with interest. First it's worth trying to move the goal's pieces."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Mexer numa das peças: achar ₳ 15 por mês nos desejos (ou um trabalho extra), ou esperar a turma seguinte",
+       "en": "Move one of the pieces: find ₳ 15 a month in wants (or extra work), or wait for the next class"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. ₳ 15 por mês é um lanche a menos por semana. Se não der, esticar o prazo também é um plano.",
+       "en": "Right. ₳ 15 a month is one fewer snack a week. If that doesn't work, extending the deadline is also a plan."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Desistir do curso, porque a conta não fecha",
+       "en": "Give up on the course, because the numbers don't work"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "A diferença é pequena (₳ 15 por mês). Meta se ajusta, não precisa ser abandonada.",
+       "en": "The gap is small (₳ 15 a month). Goals can be adjusted, not abandoned."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Quanto falta por mês? 225 − 210.",
+     "en": "How much is missing per month? 225 − 210."
+    },
+    {
+     "pt": "As três peças da meta: valor, prazo, aporte. Qual dá para mexer?",
+     "en": "The goal's three pieces: amount, deadline, contribution. Which can move?"
+    },
+    {
+     "pt": "Exemplo resolvido: faltam ₳ 15 por mês. Um lanche a menos por semana resolve; ou a turma do ano que vem, guardando com folga.",
+     "en": "Worked example: ₳ 15 a month is missing. One fewer snack a week fixes it; or next year's class, saving comfortably."
+    }
+   ],
+   "regra": {
+    "pt": "Se a meta não cabe, ajuste uma peça (valor, prazo ou aporte) antes de pensar em dívida.",
+    "en": "If a goal doesn't fit, adjust a piece (amount, deadline or contribution) before thinking about debt."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "teo",
+  "pergunta": [
+   {
+    "pt": "Quero um notebook de **₳ 3.000** daqui a **10 meses**, para organizar os pedidos de conserto. Já tenho **₳ 600** guardados.",
+    "en": "I want a **₳ 3,000** laptop in **10 months**, to organise repair orders. I already have **₳ 600** saved."
+   }
+  ],
+  "resposta": {
+   "tipo": "numero",
+   "pergunta": {
+    "pt": "Quanto Téo precisa guardar por mês?",
+    "en": "How much does Téo need to save each month?"
+   },
+   "valor": 240,
+   "tol": 0.5,
+   "unidade": {
+    "pt": "₳",
+    "en": "₳"
+   },
+   "casas": 0,
+   "erros": [
+    {
+     "valor": 300,
+     "fb": {
+      "pt": "Você dividiu 3.000 por 10. Desconte os ₳ 600 que Téo já tem.",
+      "en": "You divided 3,000 by 10. Take off the ₳ 600 Téo already has."
+     }
+    },
+    {
+     "valor": 2400,
+     "fb": {
+      "pt": "Esse é o total que falta. Agora divida pelos 10 meses.",
+      "en": "That's the total missing. Now divide by the 10 months."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "Quanto falta? 3.000 − 600.",
+    "en": "How much is missing? 3,000 − 600."
+   },
+   {
+    "pt": "Divida o que falta pelo número de meses.",
+    "en": "Divide what's missing by the number of months."
+   },
+   {
+    "pt": "Exemplo resolvido: faltam 2.400; 2.400 ÷ 10 = ₳ 240 por mês.",
+    "en": "Worked example: 2,400 is missing; 2,400 ÷ 10 = ₳ 240 a month."
+   }
+  ],
+  "regra": {
+   "pt": "Aporte = (meta − já guardado) ÷ meses.",
+   "en": "Contribution = (goal − already saved) ÷ months."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "penguin",
+   "pergunta": {
+    "pt": "Qual destas é uma meta financeira completa?",
+    "en": "Which of these is a complete financial goal?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "“Quero ter mais dinheiro”",
+       "en": "“I want more money”"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Falta valor, prazo e aporte.",
+       "en": "It's missing an amount, a deadline and a contribution."
+      }
+     },
+     {
+      "texto": {
+       "pt": "“₳ 1.200 para a bicicleta em 8 meses, guardando ₳ 150 por mês”",
+       "en": "“₳ 1,200 for the bike in 8 months, saving ₳ 150 a month”"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Tem as três peças.",
+       "en": "It has all three pieces."
+      }
+     },
+     {
+      "texto": {
+       "pt": "“Vou economizar quando sobrar”",
+       "en": "“I'll save when there's something left”"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Sem valor nem prazo, e esperando sobrar: quase nunca acontece.",
+       "en": "No amount, no deadline, and waiting for leftovers: it almost never happens."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Meta tem três peças: valor, prazo e aporte mensal. Aporte = (meta − já guardado) ÷ meses. Se a meta não cabe no orçamento, mexa numa peça (valor, prazo ou aporte) antes de pensar em dívida.",
+  "en": "A goal has three pieces: amount, deadline and monthly contribution. Contribution = (goal − already saved) ÷ months. If the goal doesn't fit the budget, move a piece (amount, deadline or contribution) before thinking about debt."
+ }
+}
