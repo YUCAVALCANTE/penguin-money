@@ -14,7 +14,7 @@ const base = process.argv[2] || 'http://localhost:8765/';
     const q = await b.newPage({ viewport: { width: t, height: t } });
     // maskable: fundo cheio e ícone com margem de segurança de 10%
     const html = mascara
-      ? `<body style="margin:0;background:#2F6690"><img src="${base}img/icone.svg" style="width:80%;height:80%;margin:10%;display:block"></body>`
+      ? `<body style="margin:0;background:#0B2238"><img src="${base}img/icone.svg" style="width:80%;height:80%;margin:10%;display:block"></body>`
       : `<body style="margin:0;background:transparent"><img src="${base}img/icone.svg" style="width:100%;height:100%;display:block"></body>`;
     await q.setContent(html);
     await q.waitForTimeout(150);

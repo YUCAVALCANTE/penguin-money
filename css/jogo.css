@@ -452,15 +452,15 @@ dialog hr { border: 0; border-top: 1px solid var(--linha); margin: 14px 0; }
 .mascote-grande { width: min(100%, 300px); height: auto; }
 .mascote-medio { width: 150px; height: auto; }
 .mascote-mini { width: 64px; height: auto; flex: none; }
-.m-ave { transform-origin: 244px 334px; animation: m-inclina 9s ease-in-out infinite; }
-.m-corpo { transform-origin: 244px 322px; animation: m-respira 3.4s ease-in-out infinite; }
-.m-ponta { transform-origin: 274px 204px; animation: m-cauda 2.8s ease-in-out infinite; }
-.m-olho { transform-origin: 245px 150px; animation: m-pisca 5.2s infinite; }
-.m-asa { transform-origin: 312px 200px; }
-.m-asa-e { transform-origin: 176px 200px; }
-.m-bico-baixo { transform-origin: 244px 166px; }
+.m-ave { transform-origin: 244px 336px; animation: m-inclina 9s ease-in-out infinite; }
+.m-corpo { transform-origin: 244px 326px; animation: m-respira 3.4s ease-in-out infinite; }
+.m-ponta { transform-origin: 278px 222px; animation: m-cauda 2.8s ease-in-out infinite; }
+.m-olho { transform-origin: 244px 172px; animation: m-pisca 5.2s infinite; }
+.m-asa { transform-origin: 314px 208px; }
+.m-asa-e { transform-origin: 174px 208px; }
+.m-bico-baixo { transform-origin: 244px 191px; }
 .m-pupila { transition: transform .25s ease-out; }
-.m-sombra { transform-origin: 244px 338px; }
+.m-sombra { transform-origin: 244px 339px; }
 .m-bochecha { transition: opacity .3s; }
 @keyframes m-respira { 0%, 100% { transform: scale(1, 1); } 50% { transform: scale(1.012, 1.028); } }
 @keyframes m-cauda { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(-4deg); } }
@@ -707,3 +707,183 @@ details[open] > summary::before { transform: rotate(90deg); }
   .calibracao th { white-space: normal; font-size: .8rem; }
   .calibracao progress { min-width: 32px; }
 }
+
+/* =========================================================================================
+   Identidade de gelo de Porto Austral (13/12)
+   Noite polar no topo e na cena (aurora, estrelas, geleiras), gelo claro no resto:
+   cartões como blocos de gelo com neve em cima, botões como cubos de gelo, mundos como cubos numerados.
+   Âmbar só no cachecol do Penguin, nas moedas e nos destaques. Sem movimento quando o sistema pede.
+   ========================================================================================= */
+:root {
+  --polar: #0B2238; --polar-2: #1C4A72; --polar-3: #24557E;
+  --aurora-1: #6FE3C1; --aurora-2: #7CC6F2; --aurora-3: #B9A6FF;
+  --gelo-1: #FFFFFF; --gelo-2: #F2F8FC; --gelo-3: #DCEDF6; --gelo-borda: #C4DCEA; --gelo-borda-forte: #9FC2D9;
+  --ambar-claro: #F2B54E;
+  --sombra: 0 1px 0 rgba(255, 255, 255, .9) inset, 0 2px 0 rgba(159, 194, 217, .35), 0 20px 40px -30px rgba(11, 34, 56, .6);
+  --flocos: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240' fill='none' stroke='%239FC2D9' stroke-width='1.2' stroke-linecap='round' opacity='.45'%3E%3Cg transform='translate(40 52)'%3E%3Cpath d='M0-7V7M-6-3.5L6 3.5M-6 3.5L6-3.5'/%3E%3C/g%3E%3Cg transform='translate(172 30) scale(.7)'%3E%3Cpath d='M0-7V7M-6-3.5L6 3.5M-6 3.5L6-3.5'/%3E%3C/g%3E%3Cg transform='translate(120 150) scale(1.1)'%3E%3Cpath d='M0-7V7M-6-3.5L6 3.5M-6 3.5L6-3.5M-2-5L0-3L2-5M-2 5L0 3L2 5'/%3E%3C/g%3E%3Cg transform='translate(212 200) scale(.6)'%3E%3Cpath d='M0-7V7M-6-3.5L6 3.5M-6 3.5L6-3.5'/%3E%3C/g%3E%3Cg transform='translate(28 206) scale(.8)'%3E%3Cpath d='M0-7V7M-6-3.5L6 3.5M-6 3.5L6-3.5'/%3E%3C/g%3E%3C/svg%3E");
+  --neve-topo: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='16' viewBox='0 0 120 16'%3E%3Cpath d='M0 8Q10 0 22 6T44 5T68 7T92 4T120 8V16H0Z' fill='%23fff'/%3E%3Cpath d='M0 8Q10 0 22 6T44 5T68 7T92 4T120 8' fill='none' stroke='%23C4DCEA' stroke-width='1.2'/%3E%3C/svg%3E");
+}
+::selection { background: #CDEBFA; color: var(--polar); }
+body {
+  background-color: #EEF6FA;
+  background-image: var(--flocos), linear-gradient(180deg, #D3E8F3 0, #E8F3F9 380px, #F4F9FC 900px);
+  background-size: 240px 240px, 100% 100%; background-position: 0 0, 0 0; background-attachment: fixed, fixed;
+}
+body::before { background: radial-gradient(900px 420px at 80% -80px, rgba(124, 198, 242, .28), rgba(124, 198, 242, 0) 70%), radial-gradient(700px 360px at 0% -60px, rgba(111, 227, 193, .18), rgba(111, 227, 193, 0) 70%); }
+/* neve leve caindo atrás de tudo */
+body::after { content: ""; position: fixed; inset: -300px 0 0; z-index: -1; pointer-events: none; opacity: .8;
+  background-image: radial-gradient(2.2px 2.2px at 30px 40px, #fff, transparent), radial-gradient(1.6px 1.6px at 120px 160px, #fff, transparent), radial-gradient(2.6px 2.6px at 210px 90px, #fff, transparent), radial-gradient(1.8px 1.8px at 260px 240px, #fff, transparent), radial-gradient(2px 2px at 80px 260px, #fff, transparent);
+  background-size: 300px 300px; animation: neve-pagina 26s linear infinite; }
+@keyframes neve-pagina { from { transform: translateY(0); } to { transform: translateY(300px); } }
+
+h1, h2 { color: var(--polar); }
+.sobre, .kicker, .etapa-rotulo, .painel-titulo, .regra-tit, .prev-tit, .pista-rotulo, .metas-tit, .cert-codigo-rot, .fala-quem, .em-breve, .kicker-foco {
+  font-family: var(--texto); font-weight: 700; letter-spacing: .12em;
+}
+
+/* ---------- topo: noite polar com a aurora correndo na borda ---------- */
+.topo { background: linear-gradient(100deg, var(--polar) 0%, var(--polar-2) 62%, var(--polar-3) 100%); border-bottom: 0; backdrop-filter: none; box-shadow: 0 10px 30px -18px rgba(11, 34, 56, .8); }
+.topo::after { content: ""; position: absolute; left: 0; right: 0; bottom: -3px; height: 3px; background: linear-gradient(90deg, var(--aurora-1), var(--aurora-2), var(--aurora-3), var(--aurora-1)); background-size: 200% 100%; animation: aurora-borda 12s linear infinite; }
+@keyframes aurora-borda { from { background-position: 0 0; } to { background-position: 200% 0; } }
+.voltar-cf { color: #E6F2F9; border-color: rgba(255, 255, 255, .38); background: rgba(255, 255, 255, .06); font-family: var(--texto); font-weight: 700; }
+.voltar-cf:hover { background: rgba(255, 255, 255, .16); color: #fff; }
+.marca { color: #fff; }
+.marca b { color: var(--ambar-claro); }
+.marca-icone { filter: drop-shadow(0 2px 6px rgba(0, 0, 0, .3)); }
+.menu a { color: #E6F2F9; border-radius: 999px; padding: 7px 14px; }
+.menu a:hover { background: rgba(255, 255, 255, .12); color: #fff; }
+.menu a[aria-current] { background: rgba(255, 255, 255, .16); color: #fff; box-shadow: inset 0 -2px 0 var(--ambar-claro); }
+.botao-icone { background: rgba(255, 255, 255, .1); color: #fff; border-color: rgba(255, 255, 255, .34); }
+.botao-icone:hover { background: rgba(255, 255, 255, .2); }
+.conta-btn.dentro { background: var(--ambar-claro); color: var(--polar); border-color: var(--ambar-claro); }
+.idioma { border-color: rgba(255, 255, 255, .34); }
+.idioma button { background: transparent; color: #fff; font-family: var(--texto); font-weight: 700; }
+.idioma button[aria-pressed="true"] { background: #fff; color: var(--polar); }
+.topo :focus-visible { outline-color: var(--ambar-claro); }
+
+/* ---------- botões: cubos de gelo ---------- */
+.btn { border-radius: 14px; }
+.btn.primario { background: linear-gradient(180deg, #4285B8 0%, #2F6690 52%, #285C85 100%); border-color: #1F4E73; color: #fff; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .4), 0 4px 0 #173E5E; position: relative; overflow: hidden; }
+.btn.primario::after { content: ""; position: absolute; top: 0; bottom: 0; left: -40%; width: 30%; background: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, .28), rgba(255, 255, 255, 0)); transform: skewX(-20deg); transition: left .6s ease; pointer-events: none; }
+.btn.primario:hover { background: linear-gradient(180deg, #3A7AAB 0%, #285C85 60%, #224F73 100%); }
+.btn.primario:hover::after { left: 120%; }
+.btn.primario:active { transform: translateY(2px); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .4), 0 2px 0 #173E5E; }
+.btn.alt, .botao-alt { background: linear-gradient(180deg, #FFFFFF, #EEF6FA); color: var(--polar); border-color: var(--gelo-borda); box-shadow: 0 3px 0 var(--gelo-borda); }
+.btn.alt:hover { background: #fff; border-color: var(--gelo-borda-forte); }
+.btn.alt:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--gelo-borda); }
+.btn.primario:disabled { background: var(--gelo-3); border-color: var(--gelo-3); color: var(--grafite-2); box-shadow: none; }
+.btn.primario:disabled::after { display: none; }
+.chip, .cl-op { border-color: var(--gelo-borda-forte); }
+
+/* ---------- cartões: blocos de gelo com neve em cima ---------- */
+.cartao, .painel-jornada, .mundo, .revisao-cartao, .bancada-area, .caderno, .rev-item, .pagina-diario, .conq, dialog.ajustes {
+  background: linear-gradient(180deg, var(--gelo-1) 0%, var(--gelo-2) 100%); border: 1px solid var(--gelo-borda); border-radius: 20px; box-shadow: var(--sombra);
+}
+.painel-jornada, .mundo:not(.mundo-futuro), .revisao-cartao, .bancada-area { position: relative; }
+.painel-jornada::before, .mundo:not(.mundo-futuro)::before, .revisao-cartao::before, .bancada-area::before {
+  content: ""; position: absolute; left: 18px; right: 18px; top: -8px; height: 16px; background: var(--neve-topo) repeat-x; background-size: 120px 16px; pointer-events: none;
+}
+.revisao-cartao { border-left: 1px solid var(--gelo-borda); }
+.jornada-balao { background: #E6F2F9; border: 1px solid var(--gelo-borda); position: relative; }
+.jornada-balao::before { content: ""; position: absolute; left: -8px; top: 22px; width: 14px; height: 14px; background: #E6F2F9; border-left: 1px solid var(--gelo-borda); border-bottom: 1px solid var(--gelo-borda); transform: rotate(45deg); }
+.fala-balao { border-color: var(--gelo-borda); border-radius: 4px 18px 18px 18px; background: linear-gradient(180deg, #FFFFFF, #F4F9FC); }
+.inicio-ave.retrato-vivo, .retrato-vivo { background: radial-gradient(circle at 50% 80%, #FFFFFF, #CFE6F2 70%); border-color: #2F6690; box-shadow: 0 0 0 4px rgba(124, 198, 242, .25); }
+.nivel-pilula { background: var(--polar); color: #fff; }
+.barra-nivel { background: var(--gelo-3); box-shadow: inset 0 1px 2px rgba(11, 34, 56, .15); height: 14px; }
+.barra-nivel-int { background: linear-gradient(90deg, var(--aurora-1), var(--aurora-2) 55%, #2F6690); position: relative; overflow: hidden; }
+.barra-nivel-int::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, .55), rgba(255, 255, 255, 0)); transform: translateX(-100%); animation: brilho-barra 3.2s ease-in-out 1s infinite; }
+@keyframes brilho-barra { 0% { transform: translateX(-100%); } 60%, 100% { transform: translateX(100%); } }
+.btn-jornada { border-radius: 16px; min-height: 60px; font-size: 1.18rem; }
+
+/* ---------- cena de Porto Austral ---------- */
+.cena-reserva { background: linear-gradient(180deg, var(--polar), #10304D); border: 1px solid #0B2238; border-radius: 22px; padding: 0; overflow: hidden; box-shadow: 0 24px 50px -30px rgba(11, 34, 56, .85); }
+.cena-moldura { line-height: 0; flex: 1; display: flex; min-height: 0; background: radial-gradient(1.4px 1.4px at 30px 24px, rgba(255,255,255,.8), transparent), radial-gradient(1.2px 1.2px at 130px 60px, rgba(255,255,255,.7), transparent), radial-gradient(1.8px 1.8px at 210px 30px, rgba(255,255,255,.8), transparent), #0B2238; background-size: 260px 90px; background-repeat: repeat-x; }
+.cena-porto { width: 100%; height: auto; min-height: 100%; display: block; aspect-ratio: 720 / 430; }
+@media (min-width: 881px) { .cena-porto { height: 100%; } }
+.cena-reserva figcaption { color: #DCEDF6; margin: 0; padding: 10px 16px 12px; font-size: .95rem; }
+.cena-reserva figcaption b { color: #fff; }
+.cena-porto .mascote-vivo, .cena-porto .mascote-cena { width: 140px; height: 122px; }
+.cena-porto .mapa-rot { font: 700 13.5px var(--serifa); fill: var(--polar); }
+.cena-porto .mapa-sub { font: 700 11px var(--texto); fill: #3E5568; }
+.estrela { animation: estrela 3.6s ease-in-out infinite; }
+.estrela-1 { animation-delay: -1s; } .estrela-2 { animation-delay: -2.1s; animation-duration: 4.4s; } .estrela-3 { animation-delay: -.4s; animation-duration: 2.8s; }
+@keyframes estrela { 0%, 100% { opacity: .9; } 50% { opacity: .25; } }
+.aurora { transform-box: fill-box; transform-origin: center; animation: aurora 14s ease-in-out infinite; }
+.aurora-2 { animation-duration: 19s; animation-direction: reverse; }
+@keyframes aurora { 0%, 100% { transform: translateX(0) scaleY(1); opacity: .7; } 50% { transform: translateX(-24px) scaleY(1.18); opacity: .45; } }
+.onda { animation: onda 6s ease-in-out infinite; } .onda-1 { animation-duration: 8s; animation-direction: reverse; } .onda-2 { animation-duration: 7s; animation-delay: -2s; }
+.iceberg { animation: iceberg 9s ease-in-out infinite; }
+@keyframes iceberg { 0%, 100% { translate: 0 0; } 50% { translate: 0 3px; } }
+.floco { animation: floco 9s linear infinite; }
+.floco-1 { animation-duration: 12s; animation-delay: -3s; } .floco-2 { animation-duration: 10s; animation-delay: -6s; } .floco-3 { animation-duration: 14s; animation-delay: -1s; } .floco-4 { animation-duration: 11s; animation-delay: -8s; }
+@keyframes floco { from { transform: translate(0, 0); } 50% { transform: translate(12px, 230px); } to { transform: translate(-6px, 470px); } }
+.fumaca { transform-box: fill-box; transform-origin: center; animation: fumaca 3.6s ease-out infinite; }
+.fumaca-1 { animation-delay: -1.2s; } .fumaca-2 { animation-delay: -2.4s; }
+@keyframes fumaca { 0% { transform: translate(0, 0) scale(.6); opacity: .8; } 100% { transform: translate(8px, -30px) scale(1.6); opacity: 0; } }
+.farol-luz { animation: farol 3s ease-in-out infinite; }
+@keyframes farol { 0%, 100% { opacity: .2; } 50% { opacity: .65; } }
+.bandeira path:last-child { transform-box: fill-box; transform-origin: left center; animation: bandeira 1.6s ease-in-out infinite; }
+@keyframes bandeira { 0%, 100% { transform: skewY(0); } 50% { transform: skewY(-8deg) scaleX(.9); } }
+.predio-travado { opacity: .9; }
+.predio-travado path, .predio-travado rect, .predio-travado circle { fill: rgba(220, 237, 246, .28); stroke: #FFFFFF; stroke-width: 1.6; stroke-dasharray: 4 3; }
+.cena-porto .aqui { animation: aqui 2.2s ease-out infinite; }
+html.sem-movimento .floco, html.sem-movimento .fumaca { display: none; }
+@media (prefers-reduced-motion: reduce) { .floco, .fumaca, body::after { display: none; } }
+
+/* ---------- mundos: cubos de gelo numerados ---------- */
+.jornada-mapa > h2 { display: flex; align-items: center; gap: 12px; }
+.jornada-mapa > h2::after { content: ""; flex: 1; height: 10px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='10'%3E%3Cpath d='M0 5q10-6 20 0t20 0' fill='none' stroke='%239FC2D9' stroke-width='2'/%3E%3C/svg%3E") repeat-x; background-size: 40px 10px; }
+.ato-tit::before { content: ""; display: inline-block; width: 18px; height: 18px; margin-right: 8px; vertical-align: -2px; background: #2F6690; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-10 -10 20 20' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round'%3E%3Cpath d='M0-9V9M-7.8-4.5L7.8 4.5M-7.8 4.5L7.8-4.5M-2.5-6.5L0-4L2.5-6.5M-2.5 6.5L0 4L2.5 6.5'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-10 -10 20 20' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round'%3E%3Cpath d='M0-9V9M-7.8-4.5L7.8 4.5M-7.8 4.5L7.8-4.5M-2.5-6.5L0-4L2.5-6.5M-2.5 6.5L0 4L2.5 6.5'/%3E%3C/svg%3E") center / contain no-repeat; }
+.mundo-num { background: linear-gradient(145deg, #FFFFFF 0%, #D6EAF5 100%); border: 1px solid var(--gelo-borda-forte); box-shadow: inset 0 -4px 0 rgba(47, 102, 144, .16), 0 3px 0 var(--gelo-borda); color: #1F4E73; font: 600 1.1rem var(--serifa); border-radius: 14px; }
+.mundo-num.completo { background: linear-gradient(145deg, #4285B8, #1F4E73); border-color: #173E5E; color: #fff; box-shadow: inset 0 -4px 0 rgba(0, 0, 0, .18), 0 3px 0 #173E5E; }
+.mundo-futuro { background: rgba(255, 255, 255, .45); border: 1.5px dashed var(--gelo-borda-forte); box-shadow: none; }
+.mundo-futuro .mundo-num { background: rgba(255, 255, 255, .6); box-shadow: none; color: #3E5568; }
+.missao-link { border-radius: 14px; border-color: var(--gelo-borda); background: linear-gradient(180deg, #FFFFFF, #F6FAFD); transition: transform .15s ease, box-shadow .15s ease, border-color .15s; }
+.missao-link:hover { border-color: #2F6690; transform: translateY(-1px); box-shadow: 0 6px 16px -10px rgba(11, 34, 56, .5); }
+.missao-link.travada:hover { transform: none; box-shadow: none; }
+.missao-link.concluida { background: linear-gradient(180deg, #F0FAF5, #E3F3EB); border-color: rgba(46, 125, 91, .35); }
+.missao-link.atual { border: 2px solid #2F6690; box-shadow: 0 0 0 4px rgba(124, 198, 242, .3), 0 4px 0 var(--gelo-borda); }
+.no-icone { background: linear-gradient(145deg, #FFFFFF, #D6EAF5); border: 1px solid var(--gelo-borda-forte); color: #1F4E73; }
+.missao-link.concluida .no-icone, .missao-link.pulada .no-icone { background: #2E7D5B; border-color: #24634A; }
+.missao-link.atual .no-icone { background: linear-gradient(145deg, #F7C46A, #DC8C22); border-color: #B36F12; color: var(--polar); }
+.trilha-missoes::before { border-left: 3px dotted var(--gelo-borda-forte); }
+.conq { border-radius: 16px; }
+.opcao { border-radius: 14px; border-color: var(--gelo-borda-forte); }
+.opcao:hover { border-color: #2F6690; box-shadow: 0 0 0 3px rgba(124, 198, 242, .25); }
+.bancada-corpo, .tab-rolagem, .faixa, .cl-item { border-color: var(--gelo-borda); border-radius: 14px; }
+.regra { background: linear-gradient(135deg, var(--polar), var(--polar-2)); border-radius: 16px; box-shadow: 0 14px 30px -20px rgba(11, 34, 56, .8); }
+.regra .regra-tit { color: #9EEBD3; }
+
+/* ---------- tela focada ---------- */
+.foco-topo { background: linear-gradient(100deg, var(--polar), var(--polar-2) 70%, var(--polar-3)); }
+.foco-barra { background: #10304D; height: 7px; }
+.foco-barra-int { background: linear-gradient(90deg, var(--aurora-1), var(--aurora-2), var(--ambar-claro)); }
+.foco-rodape { background: linear-gradient(180deg, rgba(255, 255, 255, .97), #EEF6FA); border-top: 1px solid var(--gelo-borda); }
+.kicker-foco { background: #E6F2F9; color: #1F4E73; border: 1px solid var(--gelo-borda); }
+body.em-foco { background-image: var(--flocos), linear-gradient(180deg, #E3F0F7, #F4F9FC 600px); }
+
+/* ---------- Penguin: partes novas (gorro, olhos felizes, sobrancelhas) ---------- */
+.m-pompom { transform-origin: 244px 110px; animation: m-pompom 3.4s ease-in-out infinite; }
+@keyframes m-pompom { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(6deg); } }
+.m-asa-e { animation: m-acena 13s ease-in-out 3s infinite; }
+@keyframes m-acena { 0%, 84%, 100% { transform: rotate(0); } 87%, 93% { transform: rotate(38deg); } 90%, 96% { transform: rotate(22deg); } }
+.m-olho-feliz, .m-sobrancelha { transition: opacity .15s, transform .2s; transform-origin: 244px 156px; }
+.m-feliz .m-olho { opacity: 0; }
+.m-feliz .m-olho-feliz { opacity: 1; }
+.m-feliz .m-pompom { animation: m-pompom-pula .25s ease-in-out 4; }
+@keyframes m-pompom-pula { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(-14deg) translateY(-3px); } }
+.m-pensa .m-sobrancelha { opacity: 1; transform: rotate(-4deg) translateY(-2px); }
+.m-surpresa .m-sobrancelha { opacity: 1; transform: translateY(-6px); }
+.m-chega .m-pulo { animation-name: m-chega-gingando; }
+@keyframes m-chega-gingando { 0% { transform: translate(160px, 0) rotate(-6deg); opacity: 0; } 20% { transform: translate(120px, -6px) rotate(6deg); opacity: 1; } 40% { transform: translate(80px, 0) rotate(-6deg); } 60% { transform: translate(40px, -6px) rotate(6deg); } 80% { transform: translate(0, 0) rotate(-3deg) scale(1.04, .95); } 100% { transform: none; } }
+
+/* ---------- celular ---------- */
+@media (max-width: 640px) {
+  .menu { background: linear-gradient(180deg, rgba(255, 255, 255, .98), #EAF4FA); border-top: 1px solid var(--gelo-borda); box-shadow: 0 -10px 24px -16px rgba(11, 34, 56, .45); }
+  .menu a { color: var(--polar); border-radius: 12px; }
+  .menu a:hover { background: var(--gelo-3); color: var(--polar); }
+  .menu a[aria-current] { background: var(--gelo-3); color: #1F4E73; box-shadow: inset 0 -3px 0 #2F6690; }
+  .painel-jornada::before, .mundo:not(.mundo-futuro)::before, .revisao-cartao::before, .bancada-area::before { left: 12px; right: 12px; }
+}
+.ml-status, .rev-prog, .conq-prog, .mundo-n, .tab-dados caption, .stats dt, .termo-ex dt, .opcao-letra, .passos li, .voltar-cf { font-family: var(--texto); font-weight: 700; }
+.ml-status { font-size: .82rem; }

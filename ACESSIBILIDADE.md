@@ -54,3 +54,13 @@ node testes/acessibilidade.mjs http://localhost:8000/
 ```
 
 O CI roda essa auditoria em todo PR, e o PR só entra com zero problemas.
+
+## Identidade de gelo (13/12/2026)
+
+O jogo ganhou identidade visual própria: topo e cena em noite polar com aurora, cartões como blocos de gelo e um Penguin redesenhado (gorro com pompom, degradês, olhos felizes e sobrancelhas para as reações). O que foi conferido:
+
+- A cena de Porto Austral é decorativa (`aria-hidden`); a legenda da figura diz em texto quantos mundos foram concluídos.
+- Texto claro sobre o azul polar do topo e da cena (branco e #F2B54E) passa no contraste AA; o axe roda nas três larguras com 0 problemas.
+- Neve, aurora, estrelas, fumaça e o brilho dos botões param com "reduzir movimento" (do sistema ou dos Ajustes); a neve e a fumaça somem.
+- Os sons novos (timbre de sino de gelo) continuam desligáveis em Ajustes e nunca carregam informação que não esteja na tela.
+- 320 px sem rolagem lateral; alvos continuam com 24 px ou mais.
