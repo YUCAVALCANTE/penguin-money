@@ -1,0 +1,616 @@
+{
+ "id": "duas-ofertas",
+ "mundo": "04",
+ "quem": "nara",
+ "titulo": {
+  "pt": "Duas ofertas",
+  "en": "Two offers"
+ },
+ "seo": {
+  "slug": "custo-efetivo-total-cet-como-comparar-credito",
+  "titulo": {
+   "pt": "Custo efetivo total (CET): como comparar ofertas de crédito",
+   "en": "Total cost of credit (APR): how to compare loan offers"
+  },
+  "descricao": {
+   "pt": "Compare parcelamentos e empréstimos pelo custo total e pelo custo efetivo (CET), não pela parcela. Simule ofertas fictícias e decida dentro do orçamento. Aula grátis.",
+   "en": "Compare instalments and loans by total cost and effective cost (APR), not by the monthly payment. Simulate made-up offers and decide within a budget. Free lesson."
+  }
+ },
+ "abertura": {
+  "pt": "A geladeira do quarto de Penguin parou de vez. Uma nova custa **₳ 2.400**, e Penguin não tem esse dinheiro agora. Na vitrine das lojas do porto, as ofertas gritam: **“parcelas que cabem no seu bolso!”**",
+  "en": "The fridge in Penguin's room has died for good. A new one costs **₳ 2,400**, and Penguin doesn't have that money right now. In the harbour shop windows, the offers shout: **“payments that fit your pocket!”**"
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "**Crédito** é usar hoje um dinheiro que você só vai ter amanhã, e esse adiantamento tem preço: juros, tarifas, seguros. Parcela pequena não quer dizer barato: muitas vezes quer dizer **mais meses pagando**.",
+    "en": "**Credit** is using today money you'll only have tomorrow, and that advance has a price: interest, fees, insurance. A small payment doesn't mean cheap: often it means **more months paying**."
+   },
+   {
+    "pt": "Para comparar, some **tudo** o que vai sair do bolso (o **custo total**) e compare com o preço à vista. E olhe o **custo efetivo**, a taxa que já inclui tarifas e seguros (no Brasil se chama **CET** e precisa aparecer em toda oferta de crédito). Por fim, a parcela tem que caber no orçamento sem desmontar a reserva.",
+    "en": "To compare, add up **everything** that will leave your pocket (the **total cost**) and compare it with the cash price. And look at the **effective cost**, the rate that already includes fees and insurance (in Brazil it's called **CET**; in many countries, the APR). Finally, the payment has to fit the budget without dismantling your fund."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Crédito",
+     "en": "Credit"
+    },
+    "def": {
+     "pt": "Dinheiro emprestado que você devolve depois, com juros e às vezes tarifas.",
+     "en": "Borrowed money you pay back later, with interest and sometimes fees."
+    },
+    "dia": {
+     "pt": "Parcelar uma compra, um empréstimo, o cartão.",
+     "en": "Buying in instalments, a loan, a credit card."
+    },
+    "porto": {
+     "pt": "As ofertas da vitrine para a geladeira de Penguin.",
+     "en": "The shop-window offers for Penguin's fridge."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Custo total",
+     "en": "Total cost"
+    },
+    "def": {
+     "pt": "Tudo o que vai sair do bolso: entrada + todas as parcelas + tarifas.",
+     "en": "Everything that will leave your pocket: down payment + every instalment + fees."
+    },
+    "dia": {
+     "pt": "12 × ₳ 120 = ₳ 1.440 por algo de ₳ 1.200 à vista.",
+     "en": "12 × ₳ 120 = ₳ 1,440 for something that's ₳ 1,200 in cash."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Custo efetivo total (CET)",
+     "en": "Total effective cost (APR)"
+    },
+    "def": {
+     "pt": "A taxa de juros que inclui tarifas e seguros: mostra o custo real do crédito.",
+     "en": "The interest rate that includes fees and insurance: it shows the real cost of credit."
+    },
+    "dia": {
+     "pt": "Juros anunciados de 1,6% ao mês, mas CET de 3,4% por causa do seguro embutido.",
+     "en": "Advertised interest of 1.6% a month, but an effective cost of 3.4% because of bundled insurance."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Um celular custa ₳ 1.200 à vista ou 12 × ₳ 120.",
+    "en": "A phone costs ₳ 1,200 in cash or 12 × ₳ 120."
+   },
+   "passos": [
+    {
+     "pt": "Custo total parcelado: 12 × 120 = **₳ 1.440**.",
+     "en": "Total cost in instalments: 12 × 120 = **₳ 1,440**."
+    },
+    {
+     "pt": "A mais que à vista: 1.440 − 1.200 = **₳ 240** de juros.",
+     "en": "Above the cash price: 1,440 − 1,200 = **₳ 240** of interest."
+    }
+   ],
+   "conclusao": {
+    "pt": "A pergunta certa não é “a parcela cabe?”, e sim “quanto custa no total, e a parcela cabe?”.",
+    "en": "The right question isn't “does the payment fit?”, but “how much does it cost in total, and does the payment fit?”."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "O que mostra melhor quanto um crédito custa?",
+    "en": "What best shows how much credit costs?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "O valor da parcela",
+      "en": "The size of the payment"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Parcela pequena pode esconder muitos meses de juros.",
+      "en": "A small payment can hide many months of interest."
+     }
+    },
+    {
+     "texto": {
+      "pt": "O custo total e o custo efetivo (CET)",
+      "en": "The total cost and the effective cost (APR)"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: somam juros, tarifas e seguros.",
+      "en": "Right: they add up interest, fees and insurance."
+     }
+    },
+    {
+     "texto": {
+      "pt": "O nome da loja",
+      "en": "The shop's name"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Marca não diz custo. Faça a conta.",
+      "en": "A brand doesn't tell you the cost. Do the maths."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Duas ofertas para a mesma geladeira de ₳ 2.400. A Financeira Maré tem a parcela menor.",
+     "en": "Two offers for the same ₳ 2,400 fridge. Maré Finance has the smaller payment."
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "No total, a oferta da Maré custa…",
+     "en": "In total, the Maré offer costs…"
+    },
+    "opcoes": [
+     {
+      "pt": "menos que a da Loja Farol",
+      "en": "less than the Lighthouse Store's"
+     },
+     {
+      "pt": "igual",
+      "en": "the same"
+     },
+     {
+      "pt": "mais que a da Loja Farol",
+      "en": "more than the Lighthouse Store's"
+     }
+    ],
+    "certa": 2,
+    "explica": {
+     "pt": "Parcela menor, mas 18 meses e tarifas: ₳ 3.522 contra ₳ 2.800.",
+     "en": "A smaller payment, but 18 months and fees: ₳ 3,522 against ₳ 2,800."
+    }
+   },
+   "bancada": {
+    "tipo": "credito",
+    "titulo": {
+     "pt": "Vitrine do porto",
+     "en": "Harbour shop window"
+    },
+    "preco": 2400,
+    "item": {
+     "pt": "geladeira",
+     "en": "fridge"
+    },
+    "ofertas": [
+     {
+      "nome": {
+       "pt": "Loja Farol",
+       "en": "Lighthouse Store"
+      },
+      "slogan": {
+       "pt": "“Leve hoje, pague em 10 vezes!”",
+       "en": "“Take it today, pay in 10!”"
+      },
+      "preco": 2400,
+      "entrada": 0,
+      "parcelas": 10,
+      "valorParcela": 280,
+      "tarifas": 0
+     },
+     {
+      "nome": {
+       "pt": "Financeira Maré",
+       "en": "Maré Finance"
+      },
+      "slogan": {
+       "pt": "“A menor parcela do porto!”",
+       "en": "“The smallest payment in the harbour!”"
+      },
+      "preco": 2400,
+      "entrada": 0,
+      "parcelas": 18,
+      "valorParcela": 189,
+      "tarifas": 120
+     }
+    ],
+    "instrucao": {
+     "pt": "Calcule o custo total das duas ofertas.",
+     "en": "Work out the total cost of both offers."
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Quanto a Maré custa a mais que a Loja Farol?",
+     "en": "How much more does Maré cost than the Lighthouse Store?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "₳ 91, a diferença das parcelas",
+       "en": "₳ 91, the difference between payments"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Isso é por mês. Compare os custos totais.",
+       "en": "That's per month. Compare the total costs."
+      }
+     },
+     {
+      "texto": {
+       "pt": "₳ 722",
+       "en": "₳ 722"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "3.522 − 2.800 = 722. A parcela menor saiu bem mais cara.",
+       "en": "3,522 − 2,800 = 722. The smaller payment turned out far more expensive."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Nada: as duas cobram a geladeira de ₳ 2.400",
+       "en": "Nothing: both charge for the ₳ 2,400 fridge"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "O preço de etiqueta é o mesmo, mas o custo total não.",
+       "en": "The sticker price is the same, but the total cost isn't."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Clique em “Calcular o custo total” nas duas ofertas.",
+     "en": "Click “Work out the total cost” on both offers."
+    },
+    {
+     "pt": "Custo total = parcelas × valor + tarifas.",
+     "en": "Total cost = instalments × amount + fees."
+    },
+    {
+     "pt": "Exemplo resolvido: Farol 10 × 280 = 2.800. Maré 18 × 189 + 120 = 3.522. Diferença: 722.",
+     "en": "Worked example: Lighthouse 10 × 280 = 2,800. Maré 18 × 189 + 120 = 3,522. Difference: 722."
+    }
+   ],
+   "regra": {
+    "pt": "Parcela menor muitas vezes é mais meses pagando: compare o custo total.",
+    "en": "A smaller payment often means more months paying: compare the total cost."
+   }
+  },
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Agora dois empréstimos pessoais de ₳ 2.400 em 12 vezes. O Crédito Gaivota anuncia **juros menores**, mas tem um seguro embutido.",
+     "en": "Now two ₳ 2,400 personal loans over 12 months. Gaivota Credit advertises **lower interest**, but it has bundled insurance."
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "O Crédito Gaivota, com juros anunciados menores, é o mais barato?",
+     "en": "Is Gaivota Credit, with lower advertised interest, the cheaper one?"
+    },
+    "opcoes": [
+     {
+      "pt": "Sim: juros menores, custo menor",
+      "en": "Yes: lower interest, lower cost"
+     },
+     {
+      "pt": "Não necessariamente: tarifas e seguros também entram no custo",
+      "en": "Not necessarily: fees and insurance count in the cost too"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "Com o seguro de ₳ 240, o custo efetivo da Gaivota sobe para 3,4% ao mês, acima dos 2,2% do Banco Cais.",
+     "en": "With the ₳ 240 insurance, Gaivota's effective cost rises to 3.4% a month, above Cais Bank's 2.2%."
+    }
+   },
+   "bancada": {
+    "tipo": "credito",
+    "titulo": {
+     "pt": "Empréstimos de ₳ 2.400",
+     "en": "₳ 2,400 loans"
+    },
+    "preco": 2400,
+    "item": {
+     "pt": "valor emprestado",
+     "en": "amount borrowed"
+    },
+    "ofertas": [
+     {
+      "nome": {
+       "pt": "Banco Cais",
+       "en": "Cais Bank"
+      },
+      "preco": 2400,
+      "entrada": 0,
+      "parcelas": 12,
+      "valorParcela": 230,
+      "tarifas": 0,
+      "taxaAnuncio": 0.022
+     },
+     {
+      "nome": {
+       "pt": "Crédito Gaivota",
+       "en": "Gaivota Credit"
+      },
+      "slogan": {
+       "pt": "“Juros de apenas 1,6% ao mês!”",
+       "en": "“Interest of just 1.6% a month!”"
+      },
+      "preco": 2400,
+      "entrada": 0,
+      "parcelas": 12,
+      "valorParcela": 222,
+      "tarifas": 240,
+      "taxaAnuncio": 0.016
+     }
+    ],
+    "instrucao": {
+     "pt": "Calcule o custo total e o custo efetivo das duas.",
+     "en": "Work out the total cost and the effective cost of both."
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Por que comparar o custo efetivo (CET), e não só os juros anunciados?",
+     "en": "Why compare the effective cost (APR), not just the advertised interest?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Porque o CET inclui tarifas e seguros, e mostra o custo real",
+       "en": "Because the effective cost includes fees and insurance, and shows the real cost"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. A Gaivota anuncia 1,6%, mas custa 3,4% ao mês com o seguro.",
+       "en": "Right. Gaivota advertises 1.6%, but costs 3.4% a month with the insurance."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Porque o CET é sempre menor que os juros",
+       "en": "Because the effective cost is always lower than the interest"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "É o contrário: o CET é igual ou maior, porque soma os custos extras.",
+       "en": "It's the opposite: the effective cost is equal or higher, because it adds extra costs."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Porque os juros anunciados são proibidos",
+       "en": "Because advertised interest is forbidden"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Anunciar juros é permitido; o problema é olhar só para eles.",
+       "en": "Advertising interest is allowed; the problem is looking only at it."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Calcule as duas ofertas e olhe a linha “Custo efetivo”.",
+     "en": "Work out both offers and look at the “Effective cost” line."
+    },
+    {
+     "pt": "O seguro de ₳ 240 da Gaivota entra no custo total?",
+     "en": "Does Gaivota's ₳ 240 insurance count in the total cost?"
+    },
+    {
+     "pt": "Exemplo resolvido: Cais 12 × 230 = 2.760 (2,2% ao mês). Gaivota 12 × 222 + 240 = 2.904 (3,4% ao mês). Juros menores, crédito mais caro.",
+     "en": "Worked example: Cais 12 × 230 = 2,760 (2.2% a month). Gaivota 12 × 222 + 240 = 2,904 (3.4% a month). Lower interest, more expensive credit."
+    }
+   ],
+   "regra": {
+    "pt": "Compare crédito pelo custo efetivo total (CET), que inclui tarifas e seguros, não pelos juros anunciados.",
+    "en": "Compare credit by the total effective cost (APR), which includes fees and insurance, not by advertised interest."
+   }
+  },
+  {
+   "quem": "penguin",
+   "pergunta": [
+    {
+     "pt": "A Loja Farol é a mais barata, mas a parcela de ₳ 280 não cabe: minha sobra é **₳ 210**. Tenho **₳ 600** na reserva. E geladeira quebrada é um imprevisto…",
+     "en": "The Lighthouse Store is cheapest, but the ₳ 280 payment doesn't fit: my room is **₳ 210**. I have **₳ 600** in the fund. And a broken fridge is a surprise expense…"
+    }
+   ],
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Qual decisão fecha o orçamento com o menor custo?",
+     "en": "Which decision fits the budget at the lowest cost?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Loja Farol, 10 × ₳ 280: é a mais barata",
+       "en": "Lighthouse Store, 10 × ₳ 280: it's the cheapest"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Mais barata no total, mas ₳ 280 passa da sobra de ₳ 210: todo mês faltariam ₳ 70.",
+       "en": "Cheapest in total, but ₳ 280 is over the ₳ 210 room: ₳ 70 would be short every month."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Financeira Maré, 18 × ₳ 189: a parcela cabe",
+       "en": "Maré Finance, 18 × ₳ 189: the payment fits"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Cabe, mas custa ₳ 1.122 acima da etiqueta e prende 18 meses. Dá para fazer melhor.",
+       "en": "It fits, but costs ₳ 1,122 above the sticker price and ties up 18 months. You can do better."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Usar ₳ 600 da reserva como entrada (é um imprevisto) e parcelar o resto na Farol: 10 × ₳ 210, que cabe; depois recompor a reserva",
+       "en": "Use ₳ 600 from the fund as a down payment (it's a surprise expense) and pay the rest at the Lighthouse Store: 10 × ₳ 210, which fits; then rebuild the fund"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. A reserva fez o papel dela, a dívida ficou menor e mais barata, e a parcela cabe. Depois, a reserva volta a ser prioridade.",
+       "en": "Right. The fund did its job, the debt is smaller and cheaper, and the payment fits. Afterwards, rebuilding the fund is the priority again."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Uma boa escolha precisa de duas coisas: custo baixo e parcela que cabe.",
+     "en": "A good choice needs two things: low cost and a payment that fits."
+    },
+    {
+     "pt": "Geladeira quebrada é imprevisto. Para que serve a reserva?",
+     "en": "A broken fridge is a surprise expense. What is the fund for?"
+    },
+    {
+     "pt": "Exemplo resolvido: entrada de ₳ 600 deixa ₳ 1.800 para financiar. Na taxa da Farol, 10 × ₳ 210: cabe na sobra e custa ₳ 2.700 no total.",
+     "en": "Worked example: a ₳ 600 down payment leaves ₳ 1,800 to finance. At the Lighthouse Store's rate, 10 × ₳ 210: it fits the room and costs ₳ 2,700 in total."
+    }
+   ],
+   "regra": {
+    "pt": "Boa decisão de crédito: o menor custo total entre as opções cuja parcela cabe no orçamento.",
+    "en": "A good credit decision: the lowest total cost among the options whose payment fits the budget."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "teo",
+  "pergunta": [
+   {
+    "pt": "Vou comprar um celular: **₳ 1.500 à vista** ou **12 × ₳ 150 “sem juros”**. Parcelado sem juros é sempre bom, né?",
+    "en": "I'm buying a phone: **₳ 1,500 cash** or **12 × ₳ 150 “interest-free”**. Interest-free instalments are always good, right?"
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "pergunta": {
+    "pt": "O que Penguin responde?",
+    "en": "What does Penguin say?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Sim, é sem juros, então tanto faz",
+      "en": "Yes, it's interest-free, so it makes no difference"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "12 × 150 = 1.800. Se fosse sem juros mesmo, daria 1.500.",
+      "en": "12 × 150 = 1,800. If it were really interest-free, it would be 1,500."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Não: 12 × ₳ 150 = ₳ 1.800, ₳ 300 a mais que à vista. Os juros estão embutidos; vale pedir o preço à vista ou um desconto",
+      "en": "No: 12 × ₳ 150 = ₳ 1,800, ₳ 300 more than cash. The interest is built in; it's worth asking for the cash price or a discount"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso. “Sem juros” com preço parcelado maior que o à vista tem juros escondidos.",
+      "en": "Right. “Interest-free” with an instalment price above the cash price has hidden interest."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Não: parcelar é sempre proibido",
+      "en": "No: instalments are always forbidden"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Parcelar pode fazer sentido. O ponto é comparar o custo total com o preço à vista.",
+      "en": "Instalments can make sense. The point is comparing the total cost with the cash price."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "Some as parcelas.",
+    "en": "Add up the instalments."
+   },
+   {
+    "pt": "Compare a soma com o preço à vista.",
+    "en": "Compare the sum with the cash price."
+   },
+   {
+    "pt": "Exemplo resolvido: 12 × 150 = 1.800; 1.800 − 1.500 = 300 de juros escondidos.",
+    "en": "Worked example: 12 × 150 = 1,800; 1,800 − 1,500 = 300 of hidden interest."
+   }
+  ],
+  "regra": {
+   "pt": "Se o total parcelado passa do preço à vista, há juros, mesmo que o anúncio diga “sem juros”.",
+   "en": "If the instalment total is above the cash price, there's interest, even if the ad says “interest-free”."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "nara",
+   "pergunta": {
+    "pt": "Duas ofertas para o mesmo produto: qual comparação é a certa?",
+    "en": "Two offers for the same product: which comparison is right?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "A de parcela menor",
+       "en": "The one with the smaller payment"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Parcela menor pode ser mais meses e mais tarifas.",
+       "en": "A smaller payment can mean more months and more fees."
+      }
+     },
+     {
+      "texto": {
+       "pt": "O custo total e o custo efetivo, e se a parcela cabe no orçamento",
+       "en": "The total cost and the effective cost, and whether the payment fits the budget"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso.",
+       "en": "Right."
+      }
+     },
+     {
+      "texto": {
+       "pt": "A que tem o slogan mais convincente",
+       "en": "The one with the most convincing slogan"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Slogan é propaganda; a conta é que decide.",
+       "en": "A slogan is advertising; the maths decides."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Crédito é usar hoje o dinheiro de amanhã, pagando juros e tarifas. Compare pelo custo total (entrada + parcelas + tarifas) e pelo custo efetivo (CET), não pela parcela. A melhor oferta é a de menor custo entre as que cabem no orçamento. “Sem juros” com total maior que à vista tem juros escondidos.",
+  "en": "Credit is using tomorrow's money today, paying interest and fees. Compare by total cost (down payment + instalments + fees) and effective cost (APR), not by the payment. The best offer is the cheapest among those that fit the budget. “Interest-free” with a total above the cash price hides interest."
+ }
+}

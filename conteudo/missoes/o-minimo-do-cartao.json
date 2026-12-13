@@ -1,0 +1,535 @@
+{
+ "id": "o-minimo-do-cartao",
+ "mundo": "04",
+ "quem": "nara",
+ "titulo": {
+  "pt": "O mínimo do cartão",
+  "en": "The card minimum"
+ },
+ "seo": {
+  "slug": "pagamento-minimo-do-cartao-e-credito-rotativo",
+  "titulo": {
+   "pt": "Pagamento mínimo do cartão e crédito rotativo: aula grátis",
+   "en": "Credit card minimum payment and revolving credit: free lesson"
+  },
+  "descricao": {
+   "pt": "Veja num simulador por que pagar só o mínimo do cartão faz a dívida durar anos, quanto se paga de juros no rotativo e como sair da bola de neve. Educação financeira grátis.",
+   "en": "See in a simulator why paying only the card minimum makes debt last for years, how much interest revolving credit costs and how to get out of the snowball. Free personal finance."
+  }
+ },
+ "abertura": {
+  "pt": "Téo chega preocupado. Usou o cartão nos meses fracos e a fatura chegou a **₳ 2.000**. O aplicativo oferece: **“Pague só o mínimo e fique tranquilo”**. Parece um alívio. Nara pede para fazer as contas antes.",
+  "en": "Téo arrives worried. He used the card in the weak months and the bill reached **₳ 2,000**. The app offers: **“Pay just the minimum and relax”**. It looks like relief. Nara asks to do the maths first."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Pagar a **fatura** inteira no vencimento sai sem juros. Pagando menos, o que falta vai para o **crédito rotativo**, um dos créditos mais caros que existem: os juros entram no saldo e, no mês seguinte, também rendem juros. É a bola de neve dos juros compostos, agora contra você.",
+    "en": "Paying the full **bill** by the due date costs no interest. Paying less, the rest goes into **revolving credit**, one of the most expensive kinds of credit there is: interest joins the balance and, the following month, earns interest too. It's the compound-interest snowball, now working against you."
+   },
+   {
+    "pt": "O **pagamento mínimo** é uma porcentagem da fatura: quanto menor a dívida, menor o mínimo, e a dívida demora muito a acabar. Para sair: pagar o máximo possível todo mês, atacar primeiro a dívida mais cara e trocar por um crédito mais barato se der. No Brasil, desde 2024 (Lei 14.690/2023), juros e encargos do rotativo e do parcelamento da fatura não podem passar de 100% do valor original da dívida, mas, mesmo assim, ela pode dobrar.",
+    "en": "The **minimum payment** is a percentage of the bill: the smaller the debt, the smaller the minimum, and the debt takes a very long time to end. To get out: pay as much as possible every month, tackle the most expensive debt first and swap to cheaper credit if you can. In Brazil, since 2024 (Law 14,690/2023), interest and charges on revolving credit and bill instalments can't exceed 100% of the original debt, but even so, it can double."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Fatura",
+     "en": "Card bill"
+    },
+    "def": {
+     "pt": "O resumo mensal do que você gastou no cartão, com data para pagar.",
+     "en": "The monthly summary of what you spent on the card, with a due date."
+    },
+    "dia": {
+     "pt": "Fatura de ₳ 2.000, vencimento dia 10.",
+     "en": "A ₳ 2,000 bill, due on the 10th."
+    },
+    "porto": {
+     "pt": "A fatura de Téo depois dos meses fracos.",
+     "en": "Téo's bill after the weak months."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Pagamento mínimo",
+     "en": "Minimum payment"
+    },
+    "def": {
+     "pt": "O menor valor aceito na fatura; o resto vira dívida com juros.",
+     "en": "The smallest amount accepted on the bill; the rest becomes debt with interest."
+    },
+    "dia": {
+     "pt": "15% da fatura, pelo menos ₳ 50.",
+     "en": "15% of the bill, at least ₳ 50."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Crédito rotativo",
+     "en": "Revolving credit"
+    },
+    "def": {
+     "pt": "A dívida que fica quando você paga menos que a fatura inteira; tem juros muito altos.",
+     "en": "The debt left when you pay less than the full bill; it has very high interest."
+    },
+    "dia": {
+     "pt": "Pagou ₳ 300 de ₳ 2.000: ₳ 1.700 entram no rotativo.",
+     "en": "Paid ₳ 300 of ₳ 2,000: ₳ 1,700 goes into revolving credit."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Uma fatura de ₳ 1.000, juros do rotativo de 8% ao mês, e a pessoa paga o mínimo de 15% (₳ 150).",
+    "en": "A ₳ 1,000 bill, 8% a month revolving interest, and the person pays the 15% minimum (₳ 150)."
+   },
+   "passos": [
+    {
+     "pt": "Ficam ₳ 850 devendo. Juros do mês: 8% de 850 = **₳ 68**.",
+     "en": "₳ 850 is still owed. That month's interest: 8% of 850 = **₳ 68**."
+    },
+    {
+     "pt": "Próxima fatura: 850 + 68 = **₳ 918**, sem ter comprado nada novo.",
+     "en": "Next bill: 850 + 68 = **₳ 918**, without buying anything new."
+    }
+   ],
+   "conclusao": {
+    "pt": "Pagou ₳ 150 e a dívida só caiu ₳ 82. A maior parte do pagamento foi engolida pelos juros.",
+    "en": "₳ 150 was paid and the debt only fell ₳ 82. Most of the payment was swallowed by interest."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Quando a fatura do cartão não tem juros?",
+    "en": "When does a card bill have no interest?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Quando você paga o mínimo",
+      "en": "When you pay the minimum"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Pagando o mínimo, o resto vai para o rotativo, com juros.",
+      "en": "Paying the minimum, the rest goes into revolving credit, with interest."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Quando você paga a fatura inteira até o vencimento",
+      "en": "When you pay the full bill by the due date"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: pagou tudo em dia, não há juros.",
+      "en": "Right: paid in full on time, no interest."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Nunca: o cartão sempre cobra juros",
+      "en": "Never: the card always charges interest"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Pagando a fatura inteira em dia, não há juros.",
+      "en": "Paying the full bill on time, there's no interest."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Fatura de **₳ 2.000**, juros do rotativo de **8% ao mês**, mínimo de **15%** da fatura (pelo menos ₳ 50). E se Téo pagar só o mínimo, todo mês, sem comprar mais nada?",
+     "en": "A **₳ 2,000** bill, **8% a month** revolving interest, a minimum of **15%** of the bill (at least ₳ 50). What if Téo pays only the minimum, every month, without buying anything else?"
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Pagando só o mínimo, Téo zera a dívida em…",
+     "en": "Paying only the minimum, Téo clears the debt in…"
+    },
+    "opcoes": [
+     {
+      "pt": "uns 3 meses",
+      "en": "about 3 months"
+     },
+     {
+      "pt": "uns 7 meses",
+      "en": "about 7 months"
+     },
+     {
+      "pt": "mais de 2 anos",
+      "en": "over 2 years"
+     }
+    ],
+    "certa": 2,
+    "explica": {
+     "pt": "31 meses, pagando ₳ 1.784 de juros: quase o valor da dívida. O mínimo encolhe junto com a dívida, e por isso ela demora tanto.",
+     "en": "31 months, paying ₳ 1,784 of interest: almost the size of the debt. The minimum shrinks with the debt, and that's why it takes so long."
+    }
+   },
+   "bancada": {
+    "tipo": "divida",
+    "titulo": {
+     "pt": "A fatura de Téo pagando só o mínimo",
+     "en": "Téo's bill paying only the minimum"
+    },
+    "saldo": 2000,
+    "taxa": 0.08,
+    "minimo": {
+     "pct": 0.15,
+     "piso": 50
+    },
+    "limite": 36,
+    "instrucao": {
+     "pt": "Observe a curva e o painel: quanto tempo e quanto de juros.",
+     "en": "Look at the curve and the panel: how long and how much interest."
+    }
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "O que mais pesa nesse caminho?",
+     "en": "What weighs most on this path?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Quase ₳ 1.800 de juros e mais de dois anos e meio pagando",
+       "en": "Almost ₳ 1,800 of interest and over two and a half years paying"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. O “alívio” do mínimo custa quase outra dívida inteira.",
+       "en": "Right. The minimum's “relief” costs almost another whole debt."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Nada: o mínimo é pensado para ajudar e sai barato",
+       "en": "Nothing: the minimum is designed to help and is cheap"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Olhe o painel: os juros quase igualam a dívida original.",
+       "en": "Look at the panel: the interest almost matches the original debt."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Leia a linha “Só o mínimo” no painel.",
+     "en": "Read the “Minimum only” line in the panel."
+    },
+    {
+     "pt": "Compare os juros pagos com a dívida original de ₳ 2.000.",
+     "en": "Compare the interest paid with the original ₳ 2,000 debt."
+    },
+    {
+     "pt": "Exemplo resolvido: 31 meses e ₳ 1.784 de juros, 89% da dívida original.",
+     "en": "Worked example: 31 months and ₳ 1,784 of interest, 89% of the original debt."
+    }
+   ],
+   "regra": {
+    "pt": "Pagar só o mínimo faz a dívida durar anos e custar quase o dobro.",
+    "en": "Paying only the minimum makes debt last years and cost almost double."
+   }
+  },
+  {
+   "quem": "teo",
+   "pergunta": [
+    {
+     "pt": "Tá, entendi. Se eu apertar o orçamento e pagar um **valor fixo maior** todo mês, quanto precisa para sair disso em **até 6 meses**?",
+     "en": "OK, got it. If I tighten the budget and pay a **bigger fixed amount** every month, how much would it take to get out in **6 months or less**?"
+    }
+   ],
+   "bancada": {
+    "tipo": "divida",
+    "titulo": {
+     "pt": "Pagamento fixo × só o mínimo",
+     "en": "Fixed payment × minimum only"
+    },
+    "saldo": 2000,
+    "taxa": 0.08,
+    "minimo": {
+     "pct": 0.15,
+     "piso": 50
+    },
+    "limite": 36,
+    "pagamento": {
+     "min": 100,
+     "max": 800,
+     "passo": 10,
+     "valor": 250
+    },
+    "instrucao": {
+     "pt": "Ajuste o pagamento mensal até a dívida acabar em **até 6 meses**. A linha tracejada vermelha é o caminho do mínimo.",
+     "en": "Adjust the monthly payment until the debt ends in **6 months or less**. The dashed red line is the minimum's path."
+    },
+    "meta": {
+     "condicoes": [
+      {
+       "stat": "meses",
+       "op": "<=",
+       "valor": 6
+      }
+     ]
+    },
+    "solucao": {
+     "pagamento": 440
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Pagando mais por mês, o que aconteceu com os juros?",
+     "en": "Paying more each month, what happened to the interest?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Caíram muito: de uns ₳ 1.800 para uns ₳ 600",
+       "en": "They fell a lot: from about ₳ 1,800 to about ₳ 600"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. Menos meses devendo, menos meses de juros sobre juros.",
+       "en": "Right. Fewer months owing, fewer months of interest on interest."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Ficaram iguais: a taxa é a mesma",
+       "en": "They stayed the same: the rate is the same"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "A taxa é a mesma, mas por muito menos tempo.",
+       "en": "The rate is the same, but for much less time."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Subiram, porque a parcela é maior",
+       "en": "They went up, because the payment is bigger"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "A parcela é maior, mas o total de juros cai: compare no painel.",
+       "en": "The payment is bigger, but total interest falls: compare in the panel."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Arraste o pagamento para a direita e olhe o número de meses.",
+     "en": "Drag the payment to the right and watch the number of months."
+    },
+    {
+     "pt": "₳ 2.000 ÷ 6 = 333 seria sem juros. Com 8% ao mês, precisa de mais.",
+     "en": "₳ 2,000 ÷ 6 = 333 would be without interest. At 8% a month, it takes more."
+    },
+    {
+     "pt": "Exemplo resolvido: ₳ 440 por mês zeram a dívida em 6 meses, com uns ₳ 590 de juros, contra ₳ 1.784 pagando só o mínimo.",
+     "en": "Worked example: ₳ 440 a month clears the debt in 6 months, with about ₳ 590 of interest, against ₳ 1,784 paying only the minimum."
+    }
+   ],
+   "regra": {
+    "pt": "Quanto mais você paga por mês, menos meses de juros sobre juros.",
+    "en": "The more you pay each month, the fewer months of interest on interest."
+   }
+  },
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Um detalhe perigoso: existe um pagamento que **nunca** acaba com a dívida. Comece pelos juros do primeiro mês sobre os ₳ 2.000, a 8%.",
+     "en": "A dangerous detail: there's a payment that **never** ends the debt. Start with the first month's interest on the ₳ 2,000, at 8%."
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "pergunta": {
+     "pt": "Quantos austrais de juros o primeiro mês cobra?",
+     "en": "How many australs of interest does the first month charge?"
+    },
+    "valor": 160,
+    "tol": 0.5,
+    "unidade": {
+     "pt": "₳",
+     "en": "₳"
+    },
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 16,
+      "fb": {
+       "pt": "8% de 2.000 é 0,08 × 2.000. Confira a vírgula.",
+       "en": "8% of 2,000 is 0.08 × 2,000. Check the decimal point."
+      }
+     },
+     {
+      "valor": 2160,
+      "fb": {
+       "pt": "Esse é o saldo com juros. A pergunta é só o valor dos juros.",
+       "en": "That's the balance with interest. The question is just the interest amount."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Juros do mês = saldo × taxa.",
+     "en": "Month's interest = balance × rate."
+    },
+    {
+     "pt": "8% = 0,08.",
+     "en": "8% = 0.08."
+    },
+    {
+     "pt": "Exemplo resolvido: 2.000 × 0,08 = 160. Quem paga ₳ 160 ou menos por mês só paga juros, e a dívida nunca diminui.",
+     "en": "Worked example: 2,000 × 0.08 = 160. Paying ₳ 160 or less a month covers only interest, and the debt never shrinks."
+    }
+   ],
+   "concluir": {
+    "pt": "Teste no laboratório anterior: com ₳ 160 ou menos por mês, a dívida não diminui nunca.",
+    "en": "Try it in the previous lab: at ₳ 160 or less a month, the debt never goes down."
+   },
+   "regra": {
+    "pt": "Se o pagamento não passa dos juros do mês, a dívida nunca acaba.",
+    "en": "If the payment doesn't exceed the month's interest, the debt never ends."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "teo",
+  "pergunta": [
+   {
+    "pt": "Tenho duas dívidas: **₳ 800 no rotativo do cartão** (8% ao mês) e **₳ 1.500 num empréstimo da Cooperativa** (2% ao mês). Pago as parcelas de sempre nas duas, e este mês sobraram **₳ 300 extras**.",
+    "en": "I have two debts: **₳ 800 on card revolving credit** (8% a month) and **₳ 1,500 on a Cooperative loan** (2% a month). I pay the usual instalments on both, and this month I have **₳ 300 extra**."
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "pergunta": {
+    "pt": "Onde os ₳ 300 extras rendem mais?",
+    "en": "Where does the extra ₳ 300 go furthest?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "No empréstimo da Cooperativa, que é a dívida maior",
+      "en": "On the Cooperative loan, the bigger debt"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Maior não é mais cara. Cada austral no cartão economiza 8% ao mês; no empréstimo, 2%.",
+      "en": "Bigger isn't more expensive. Each austral on the card saves 8% a month; on the loan, 2%."
+     }
+    },
+    {
+     "texto": {
+      "pt": "No rotativo do cartão, que tem os juros mais altos",
+      "en": "On the card's revolving credit, which has the highest interest"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso. Atacar primeiro a dívida mais cara (o método “avalanche”) economiza mais juros.",
+      "en": "Right. Tackling the most expensive debt first (the “avalanche” method) saves the most interest."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Metade em cada uma",
+      "en": "Half on each"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Dividir é melhor que nada, mas cada austral rende mais na dívida de 8%.",
+      "en": "Splitting beats nothing, but each austral goes further on the 8% debt."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "Qual dívida cobra mais juros por mês?",
+    "en": "Which debt charges more interest a month?"
+   },
+   {
+    "pt": "Cada ₳ 1 pago a mais no cartão evita quanto de juros no mês? E no empréstimo?",
+    "en": "Each extra ₳ 1 paid on the card avoids how much interest a month? And on the loan?"
+   },
+   {
+    "pt": "Exemplo resolvido: ₳ 300 no cartão evitam ₳ 24 de juros no mês seguinte; no empréstimo, só ₳ 6.",
+    "en": "Worked example: ₳ 300 on the card avoids ₳ 24 of interest the next month; on the loan, only ₳ 6."
+   }
+  ],
+  "regra": {
+   "pt": "Dinheiro extra vai primeiro para a dívida de juros mais altos.",
+   "en": "Extra money goes first to the highest-interest debt."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "nara",
+   "pergunta": {
+    "pt": "Uma dívida de ₳ 1.000 a 10% ao mês. Pagando ₳ 100 por mês, o que acontece?",
+    "en": "A ₳ 1,000 debt at 10% a month. Paying ₳ 100 a month, what happens?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Acaba em 10 meses",
+       "en": "It ends in 10 months"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Os juros do mês são ₳ 100: o pagamento só cobre os juros.",
+       "en": "The month's interest is ₳ 100: the payment only covers interest."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Nunca acaba: o pagamento só cobre os juros",
+       "en": "It never ends: the payment only covers interest"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: 10% de 1.000 = 100.",
+       "en": "Right: 10% of 1,000 = 100."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Acaba em 5 meses",
+       "en": "It ends in 5 months"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Nem com ₳ 200 seria tão rápido, e com ₳ 100 ela não diminui.",
+       "en": "Not even ₳ 200 would be that fast, and at ₳ 100 it doesn't shrink."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Fatura paga inteira em dia não tem juros; o resto vai para o rotativo, um dos créditos mais caros. Pagar só o mínimo faz a dívida durar anos e custar quase o dobro. Pague o máximo possível, comece pela dívida de juros mais altos, e lembre: pagamento que não passa dos juros do mês nunca acaba com a dívida.",
+  "en": "A bill paid in full on time has no interest; the rest goes into revolving credit, one of the most expensive kinds. Paying only the minimum makes debt last years and cost almost double. Pay as much as possible, start with the highest-interest debt, and remember: a payment that doesn't exceed the month's interest never ends the debt."
+ }
+}

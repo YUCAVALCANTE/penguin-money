@@ -1,0 +1,538 @@
+{
+ "id": "o-imprevisto",
+ "mundo": "02",
+ "quem": "nara",
+ "titulo": {
+  "pt": "O imprevisto",
+  "en": "The unexpected"
+ },
+ "seo": {
+  "slug": "reserva-de-emergencia",
+  "titulo": {
+   "pt": "Reserva de emergência: quanto guardar e onde deixar (aula grátis)",
+   "en": "Emergency fund: how much to save and where to keep it (free lesson)"
+  },
+  "descricao": {
+   "pt": "Entenda o que é reserva de emergência, por que ela protege suas metas, quanto guardar (3 a 6 meses de gastos essenciais) e simule um imprevisto. Educação financeira grátis.",
+   "en": "Understand what an emergency fund is, why it protects your goals, how much to save (3 to 6 months of essential costs) and simulate a surprise expense. Free personal finance."
+  }
+ },
+ "abertura": {
+  "pt": "Penguin está animado com o plano do curso, até que a roupa de mergulho rasga no meio de um serviço. Conserto: **₳ 600**. Nara já tinha avisado: **a vida não segue o orçamento**.",
+  "en": "Penguin is excited about the course plan, until the diving suit tears in the middle of a job. Repair: **₳ 600**. Nara had warned: **life doesn't follow the budget**."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "**Imprevistos** acontecem com todo mundo: algo quebra, uma consulta, um mês sem renda. Sem dinheiro separado para eles, o imprevisto come a meta ou vira **dívida**, que costuma ser cara.",
+    "en": "**Surprise expenses** happen to everyone: something breaks, a doctor's visit, a month without income. Without money set aside for them, the surprise eats your goal or becomes **debt**, which is usually expensive."
+   },
+   {
+    "pt": "A **reserva de emergência** é esse dinheiro separado: guardado num lugar seguro e fácil de sacar, usado só para imprevistos. Uma referência comum é juntar de **3 a 6 meses de gastos essenciais**. Parece muito, e é: começa-se com uma primeira meta pequena, como um mês.",
+    "en": "An **emergency fund** is that money set aside: kept somewhere safe and easy to withdraw, used only for surprises. A common guide is to build up **3 to 6 months of essential costs**. It sounds like a lot, and it is: you start with a small first target, like one month."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Imprevisto",
+     "en": "Surprise expense"
+    },
+    "def": {
+     "pt": "Gasto que não estava no plano e não dá para adiar.",
+     "en": "A cost that wasn't in the plan and can't be put off."
+    },
+    "dia": {
+     "pt": "Geladeira quebrada, remédio, conserto do carro.",
+     "en": "A broken fridge, medicine, a car repair."
+    },
+    "porto": {
+     "pt": "A roupa de mergulho de Penguin rasgou.",
+     "en": "Penguin's diving suit tore."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Reserva de emergência",
+     "en": "Emergency fund"
+    },
+    "def": {
+     "pt": "Dinheiro separado, seguro e fácil de sacar, só para imprevistos.",
+     "en": "Money set aside, safe and easy to withdraw, only for surprises."
+    },
+    "dia": {
+     "pt": "Uma conta à parte que não se mistura com o dia a dia.",
+     "en": "A separate account that doesn't mix with daily spending."
+    },
+    "porto": {
+     "pt": "A caixinha de Penguin na Cooperativa do Porto.",
+     "en": "Penguin's pot at the Harbour Cooperative."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Gastos essenciais",
+     "en": "Essential costs"
+    },
+    "def": {
+     "pt": "O que você precisa pagar todo mês para viver: casa, comida, transporte, contas básicas.",
+     "en": "What you must pay every month to live: home, food, transport, basic bills."
+    },
+    "dia": {
+     "pt": "Sem lazer nem compras por impulso.",
+     "en": "Without fun or impulse buys."
+    },
+    "porto": {
+     "pt": "Os ₳ 1.325 de necessidades do orçamento de Penguin.",
+     "en": "The ₳ 1,325 of needs in Penguin's budget."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Os gastos essenciais de Téo são ₳ 1.200 por mês.",
+    "en": "Téo's essential costs are ₳ 1,200 a month."
+   },
+   "passos": [
+    {
+     "pt": "Primeira meta: **1 mês** = ₳ 1.200.",
+     "en": "First target: **1 month** = ₳ 1,200."
+    },
+    {
+     "pt": "Referência: de 3 a 6 meses = de **₳ 3.600** a **₳ 7.200**.",
+     "en": "Guide: 3 to 6 months = **₳ 3,600** to **₳ 7,200**."
+    }
+   ],
+   "conclusao": {
+    "pt": "A reserva cresce aos poucos. O importante é ela existir antes do próximo imprevisto.",
+    "en": "The fund grows bit by bit. What matters is that it exists before the next surprise."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Onde faz mais sentido deixar a reserva de emergência?",
+    "en": "Where does it make most sense to keep the emergency fund?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Misturada ao dinheiro do dia a dia, para usar quando quiser",
+      "en": "Mixed with everyday money, to use whenever"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Misturada, ela some nos gastos do mês.",
+      "en": "Mixed in, it disappears into monthly spending."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Num lugar seguro, separado e fácil de sacar",
+      "en": "Somewhere safe, separate and easy to withdraw"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: segura, à parte e disponível no dia do imprevisto.",
+      "en": "Right: safe, separate and available on the day of the surprise."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Num investimento que promete muito, mas só libera daqui a anos",
+      "en": "In an investment that promises a lot but only pays out in years"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Imprevisto não espera: a reserva precisa estar disponível rápido.",
+      "en": "Surprises don't wait: the fund needs to be available quickly."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Penguin consegue poupar **₳ 210 por mês**. Hoje vai tudo para o curso (₳ 1.800). No mês 5 vem o conserto de **₳ 600**. Que tal dividir: uma parte para uma reserva de até ₳ 600, o resto para o curso?",
+     "en": "Penguin can save **₳ 210 a month**. Right now it all goes to the course (₳ 1,800). In month 5 the **₳ 600** repair arrives. How about splitting: part to a fund of up to ₳ 600, the rest to the course?"
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Sem reserva nenhuma, o conserto de ₳ 600 vai…",
+     "en": "With no fund at all, the ₳ 600 repair will…"
+    },
+    "opcoes": [
+     {
+      "pt": "não mudar nada no plano do curso",
+      "en": "change nothing in the course plan"
+     },
+     {
+      "pt": "sair do dinheiro do curso e atrasar a meta",
+      "en": "come out of the course money and delay the goal"
+     },
+     {
+      "pt": "ser pago pela Cooperativa",
+      "en": "be paid by the Cooperative"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "Sem reserva, o único dinheiro guardado é o do curso: o conserto sai dali e a meta volta para trás.",
+     "en": "With no fund, the only money saved is the course money: the repair comes out of it and the goal slips back."
+    }
+   },
+   "bancada": {
+    "tipo": "meta",
+    "modo": "reserva",
+    "titulo": {
+     "pt": "Curso e reserva de Penguin",
+     "en": "Penguin's course and fund"
+    },
+    "alvo": 1800,
+    "capacidade": 210,
+    "reservaAlvo": 600,
+    "paraReserva": {
+     "valor": 0,
+     "passo": 10
+    },
+    "limite": 24,
+    "imprevistos": [
+     {
+      "mes": 5,
+      "valor": 600,
+      "texto": {
+       "pt": "a roupa de mergulho rasga",
+       "en": "the diving suit tears"
+      }
+     }
+    ],
+    "instrucao": {
+     "pt": "Primeiro observe o mês 5 sem reserva. Depois mande uma parte dos ₳ 210 para a reserva até o conserto ser **pago inteiro pela reserva**.",
+     "en": "First look at month 5 with no fund. Then send part of the ₳ 210 to the fund until the repair is **paid entirely from the fund**."
+    },
+    "meta": {
+     "condicoes": [
+      {
+       "stat": "cobertos",
+       "op": ">=",
+       "valor": 1
+      }
+     ]
+    },
+    "solucao": {
+     "paraReserva": 120
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Com a reserva, o curso demorou um pouco mais. Valeu a pena?",
+     "en": "With the fund, the course took a bit longer. Was it worth it?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Não: o curso atrasou, então a reserva só atrapalhou",
+       "en": "No: the course got delayed, so the fund only got in the way"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "O dinheiro do curso ficou intacto e Penguin continua protegido. Sem reserva, um imprevisto maior viraria dívida.",
+       "en": "The course money stayed untouched and Penguin is still protected. Without a fund, a bigger surprise would become debt."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Sim: o conserto não tocou no dinheiro do curso, e a reserva volta a crescer para o próximo imprevisto",
+       "en": "Yes: the repair didn't touch the course money, and the fund builds back up for the next surprise"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. A reserva não acelera metas: ela protege as metas e evita dívida.",
+       "en": "Right. A fund doesn't speed up goals: it protects goals and avoids debt."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Arraste a faixa da reserva para a direita e olhe a linha “Imprevistos cobertos pela reserva”.",
+     "en": "Drag the fund slider to the right and look at the “Surprises covered by savings” line."
+    },
+    {
+     "pt": "A reserva precisa ter ₳ 600 no mês 5. Quanto por mês dá ₳ 600 em 5 meses?",
+     "en": "The fund needs ₳ 600 by month 5. How much a month makes ₳ 600 in 5 months?"
+    },
+    {
+     "pt": "Exemplo resolvido: ₳ 120 por mês para a reserva (₳ 90 para o curso). No mês 5 a reserva tem ₳ 600 e paga o conserto inteiro.",
+     "en": "Worked example: ₳ 120 a month to the fund (₳ 90 to the course). By month 5 the fund has ₳ 600 and pays the whole repair."
+    }
+   ],
+   "regra": {
+    "pt": "A reserva não acelera a meta: ela impede que o imprevisto coma a meta ou vire dívida.",
+    "en": "A fund doesn't speed up a goal: it stops a surprise from eating the goal or becoming debt."
+   }
+  },
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Agora o tamanho de uma reserva completa. Os gastos essenciais de Penguin são **₳ 1.325** por mês.",
+     "en": "Now the size of a full fund. Penguin's essential costs are **₳ 1,325** a month."
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "pergunta": {
+     "pt": "Quanto é uma reserva de 3 meses de gastos essenciais?",
+     "en": "How much is a fund of 3 months of essential costs?"
+    },
+    "valor": 3975,
+    "tol": 0.5,
+    "unidade": {
+     "pt": "₳",
+     "en": "₳"
+    },
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 1325,
+      "fb": {
+       "pt": "Esse é um mês só. A pergunta pede 3 meses.",
+       "en": "That's just one month. The question asks for 3 months."
+      }
+     },
+     {
+      "valor": 7950,
+      "fb": {
+       "pt": "Esse seria o valor de 6 meses. A pergunta pede 3.",
+       "en": "That would be 6 months. The question asks for 3."
+      }
+     },
+     {
+      "valor": 6300,
+      "fb": {
+       "pt": "Você usou a renda inteira (₳ 2.100). A reserva se mede pelos gastos **essenciais**.",
+       "en": "You used the whole income (₳ 2,100). The fund is measured by **essential** costs."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Reserva = gastos essenciais do mês × número de meses.",
+     "en": "Fund = monthly essential costs × number of months."
+    },
+    {
+     "pt": "1.325 × 3 = ?",
+     "en": "1,325 × 3 = ?"
+    },
+    {
+     "pt": "Exemplo resolvido: 1.325 × 3 = 3.975.",
+     "en": "Worked example: 1,325 × 3 = 3,975."
+    }
+   ],
+   "concluir": {
+    "pt": "Com ₳ 210 por mês, isso leva quase dois anos. Por isso se começa com uma meta pequena e se sobe aos poucos.",
+    "en": "At ₳ 210 a month, that takes almost two years. That's why you start with a small target and build up."
+   },
+   "regra": {
+    "pt": "Reserva completa: de 3 a 6 meses de gastos essenciais. Comece com uma meta pequena.",
+    "en": "Full fund: 3 to 6 months of essential costs. Start with a small target."
+   }
+  },
+  {
+   "quem": "teo",
+   "pergunta": [
+    {
+     "pt": "Penguin, vi um fone em promoção por **₳ 400**, só hoje! Você tem ₳ 600 na reserva…",
+     "en": "Penguin, I saw headphones on sale for **₳ 400**, today only! You have ₳ 600 in the fund…"
+    }
+   ],
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "O que Penguin deve fazer?",
+     "en": "What should Penguin do?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Usar a reserva: promoção também é oportunidade",
+       "en": "Use the fund: a sale is an opportunity too"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Promoção não é imprevisto. Se a roupa rasgar de novo amanhã, não haverá reserva.",
+       "en": "A sale isn't a surprise expense. If the suit tears again tomorrow, there'll be no fund."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Não usar a reserva; se quiser o fone, criar uma meta própria para ele",
+       "en": "Not touch the fund; if Penguin wants the headphones, make a separate goal for them"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. Reserva é só para imprevistos; desejos ganham metas próprias.",
+       "en": "Right. The fund is only for surprises; wants get their own goals."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Usar metade da reserva",
+       "en": "Use half the fund"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Metade da proteção some por um desejo. A regra é: reserva só para imprevisto.",
+       "en": "Half the protection disappears for a want. The rule is: the fund is only for surprises."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "O fone é um imprevisto ou um desejo?",
+     "en": "Are the headphones a surprise or a want?"
+    },
+    {
+     "pt": "Para que existe a reserva?",
+     "en": "What is the fund for?"
+    },
+    {
+     "pt": "Exemplo resolvido: “só hoje” é técnica de venda. O fone pode virar uma meta de ₳ 400, sem tocar na reserva.",
+     "en": "Worked example: “today only” is a sales technique. The headphones can become a ₳ 400 goal, without touching the fund."
+    }
+   ],
+   "regra": {
+    "pt": "Reserva de emergência é só para imprevistos; desejos ganham metas próprias.",
+    "en": "An emergency fund is only for surprises; wants get their own goals."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "teo",
+  "pergunta": [
+   {
+    "pt": "Eu sou autônomo: tem mês que recebo bem, tem mês que quase não entra nada. Penguin tem salário fixo todo mês.",
+    "en": "I'm self-employed: some months I earn well, some months almost nothing comes in. Penguin has a fixed salary every month."
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "pergunta": {
+    "pt": "Comparada à de Penguin, a reserva de Téo deve ser…",
+    "en": "Compared to Penguin's, Téo's fund should be…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Menor, porque nos meses bons ele ganha mais",
+      "en": "Smaller, because he earns more in good months"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Os meses bons não garantem os ruins. É justamente a renda instável que pede mais proteção.",
+      "en": "Good months don't guarantee the bad ones. It's precisely unstable income that needs more protection."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Maior, perto dos 6 meses de gastos ou mais, porque a renda dele é instável",
+      "en": "Bigger, around 6 months of costs or more, because his income is unstable"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso. A reserva também cobre os meses sem renda, não só as coisas que quebram.",
+      "en": "Right. The fund also covers months without income, not just things that break."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Igual: a regra vale para todo mundo do mesmo jeito",
+      "en": "The same: the rule applies the same way to everyone"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "A referência de 3 a 6 meses se ajusta ao risco de cada um.",
+      "en": "The 3-to-6-month guide adjusts to each person's risk."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "Além de algo quebrar, que outro imprevisto Téo corre o risco de ter?",
+    "en": "Besides something breaking, what other surprise is Téo at risk of?"
+   },
+   {
+    "pt": "Quem tem mais chance de ficar meses sem renda precisa de mais ou de menos proteção?",
+    "en": "Does someone more likely to go months without income need more or less protection?"
+   },
+   {
+    "pt": "Exemplo resolvido: renda instável → reserva maior (6 meses ou mais), que também paga as contas nos meses fracos.",
+    "en": "Worked example: unstable income → bigger fund (6 months or more), which also pays the bills in weak months."
+   }
+  ],
+  "regra": {
+   "pt": "Quanto mais instável a renda, maior a reserva.",
+   "en": "The less stable the income, the bigger the fund."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "nara",
+   "pergunta": {
+    "pt": "Para que serve a reserva de emergência?",
+    "en": "What is an emergency fund for?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Para aproveitar promoções",
+       "en": "To catch sales"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Promoção é desejo. A reserva é para imprevistos.",
+       "en": "A sale is a want. The fund is for surprises."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Para pagar imprevistos sem mexer nas metas nem fazer dívida",
+       "en": "To pay for surprises without touching goals or taking on debt"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso.",
+       "en": "Right."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Para render o máximo possível",
+       "en": "To earn as much as possible"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Para a reserva, segurança e acesso rápido valem mais que rendimento alto.",
+       "en": "For the fund, safety and quick access matter more than high returns."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Imprevistos acontecem. A reserva de emergência é dinheiro separado, seguro e fácil de sacar, só para eles; não acelera metas, mas impede que o imprevisto coma a meta ou vire dívida. Referência: 3 a 6 meses de gastos essenciais, maior para quem tem renda instável. Comece pequeno.",
+  "en": "Surprises happen. An emergency fund is money set aside, safe and easy to withdraw, only for them; it doesn't speed up goals, but it stops surprises eating goals or becoming debt. Guide: 3 to 6 months of essential costs, more for unstable income. Start small."
+ }
+}

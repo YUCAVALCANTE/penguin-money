@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<!-- Ícone do Penguin.money: o pinguim Penguin de cachecol âmbar, no medalhão azul glacial. CC BY-NC-SA 4.0 -->
+<circle cx="32" cy="32" r="31" fill="#2F6690"/>
+<circle cx="32" cy="32" r="27.5" fill="none" stroke="#EEF5F8" stroke-opacity=".35" stroke-width="1"/>
+<path d="M4 44q7-3 14 0t14 0t14 0t14 0V48A31 31 0 0 1 4 48Z" fill="#1F4E73" opacity=".6"/>
+<svg x="9" y="6" width="46" height="52" viewBox="140 92 208 248">
+      <g stroke="#14324A" stroke-width="1.8" stroke-linejoin="round">
+        <ellipse cx="244" cy="338" rx="72" ry="7" fill="#14324A" opacity=".12" stroke="none"/>
+        <path d="M196 330c6-10 26-10 32 0c-8 6-24 6-32 0Z" fill="#E8A33D"/><path d="M260 330c6-10 26-10 32 0c-8 6-24 6-32 0Z" fill="#E8A33D"/>
+        <path d="M313 196C342 220 352 258 341 282C333 274 321 254 310 238Z" fill="#1E3A54"/>
+        <path d="M175 196C146 220 136 258 147 282C155 274 167 254 178 238Z" fill="#1E3A54"/>
+        <path d="M244 98C302 98 324 162 324 230C324 294 292 332 244 332C196 332 164 294 164 230C164 162 186 98 244 98Z" fill="#1E3A54"/>
+        <path d="M244 150C283 150 300 200 300 246C300 294 278 322 244 322C210 322 188 294 188 246C188 200 205 150 244 150Z" fill="#F4F8FA"/>
+        <path d="M222 260q22 10 44 0M226 282q18 8 36 0" fill="none" stroke="#C9DCE6" stroke-width="2" stroke-linecap="round"/>
+        <path d="M244 188C214 188 194 170 196 146C198 124 218 116 232 126C238 130 242 135 244 139C246 135 250 130 256 126C270 116 290 124 292 146C294 170 274 188 244 188Z" fill="#F4F8FA"/>
+        <ellipse cx="214" cy="170" rx="8" ry="4.6" fill="#F2A7A0" stroke="none" opacity=".55"/><ellipse cx="274" cy="170" rx="8" ry="4.6" fill="#F2A7A0" stroke="none" opacity=".55"/>
+        <circle cx="229" cy="150" r="7.2" fill="#14324A" stroke="none"/><circle cx="231.4" cy="147.4" r="2.3" fill="#fff" stroke="none"/>
+        <circle cx="261" cy="150" r="7.2" fill="#14324A" stroke="none"/><circle cx="263.4" cy="147.4" r="2.3" fill="#fff" stroke="none"/>
+        <path d="M236 166L252 166L244 181Z" fill="#C47F1C"/><path d="M232 161Q244 157 256 161L244 175Z" fill="#E8A33D"/>
+        <path d="M268 204L280 242L294 236L282 202Z" fill="#C47F1C"/>
+        <path d="M195 190C226 203 262 203 293 190L297 206C262 219 226 219 191 206Z" fill="#E8A33D"/>
+        <path d="M213 199l3 12M231 202l2 12M251 202l-1 12M270 199l-2 12" fill="none" stroke="#C47F1C" stroke-width="1.4" stroke-linecap="round"/>
+      </g>
+    </svg>
+</svg>

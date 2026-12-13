@@ -1,0 +1,547 @@
+{
+ "id": "juros-sobre-juros",
+ "mundo": "03",
+ "quem": "nara",
+ "titulo": {
+  "pt": "Juros sobre juros",
+  "en": "Interest on interest"
+ },
+ "seo": {
+  "slug": "juros-simples-e-compostos",
+  "titulo": {
+   "pt": "Juros simples e compostos: aula grátis com simulador",
+   "en": "Simple and compound interest: free lesson with a simulator"
+  },
+  "descricao": {
+   "pt": "Veja num gráfico a diferença entre juros simples e compostos, entenda por que a curva acelera e calcule juros compostos sem fórmula decorada. Educação financeira grátis, do zero.",
+   "en": "See on a chart the difference between simple and compound interest, understand why the curve speeds up and work out compound interest without memorised formulas. Free personal finance, from zero."
+  }
+ },
+ "abertura": {
+  "pt": "A reserva de Penguin está na Cooperativa do Porto e **rende juros**. Nara mostra o extrato: o rendimento deste mês foi um pouco maior que o do mês passado, sem Penguin ter depositado nada a mais. **Como pode?**",
+  "en": "Penguin's fund is at the Harbour Cooperative and **earns interest**. Nara shows the statement: this month's earnings were a little higher than last month's, without Penguin depositing anything more. **How come?**"
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "**Juros** são o preço do dinheiro no tempo: quem empresta (ou deixa guardado no banco) recebe juros; quem pega emprestado paga juros. A **taxa** diz quanto, por período: 1% ao mês, 10% ao ano.",
+    "en": "**Interest** is the price of money over time: whoever lends (or leaves it at a bank) receives interest; whoever borrows pays it. The **rate** says how much, per period: 1% a month, 10% a year."
+   },
+   {
+    "pt": "Nos **juros simples**, a taxa vale sempre sobre o valor inicial. Nos **juros compostos**, vale sobre o saldo, que já inclui os juros anteriores: são juros sobre juros. No começo a diferença é pequena; com o tempo, os compostos **aceleram**. E o mesmo mecanismo funciona contra você numa dívida.",
+    "en": "With **simple interest**, the rate always applies to the starting amount. With **compound interest**, it applies to the balance, which already includes earlier interest: interest on interest. At first the difference is small; over time, compound interest **speeds up**. And the same mechanism works against you in a debt."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Juros",
+     "en": "Interest"
+    },
+    "def": {
+     "pt": "O valor pago pelo uso do dinheiro durante um tempo.",
+     "en": "The amount paid for using money over a period of time."
+    },
+    "dia": {
+     "pt": "Você empresta ₳ 100 e recebe ₳ 105 depois: ₳ 5 de juros.",
+     "en": "You lend ₳ 100 and get ₳ 105 back: ₳ 5 of interest."
+    },
+    "porto": {
+     "pt": "O rendimento da caixinha de Penguin na Cooperativa.",
+     "en": "The earnings on Penguin's pot at the Cooperative."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Taxa de juros",
+     "en": "Interest rate"
+    },
+    "def": {
+     "pt": "A porcentagem de juros por período (mês ou ano).",
+     "en": "The percentage of interest per period (month or year)."
+    },
+    "dia": {
+     "pt": "1% ao mês; 10% ao ano.",
+     "en": "1% a month; 10% a year."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Juros compostos",
+     "en": "Compound interest"
+    },
+    "def": {
+     "pt": "Juros calculados sobre o saldo, que já inclui os juros anteriores.",
+     "en": "Interest calculated on the balance, which already includes earlier interest."
+    },
+    "dia": {
+     "pt": "Ano 1: 1.000 → 1.100. Ano 2: 10% de 1.100 = 110 → 1.210.",
+     "en": "Year 1: 1,000 → 1,100. Year 2: 10% of 1,100 = 110 → 1,210."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "₳ 1.000 a 10% ao ano, por 3 anos.",
+    "en": "₳ 1,000 at 10% a year, for 3 years."
+   },
+   "passos": [
+    {
+     "pt": "Simples: 10% de 1.000 = 100 todo ano → 1.100, 1.200, **1.300**.",
+     "en": "Simple: 10% of 1,000 = 100 every year → 1,100, 1,200, **1,300**."
+    },
+    {
+     "pt": "Compostos: 1.000 → 1.100 → 1.210 → **1.331**. O 2º ano rende 110, o 3º rende 121.",
+     "en": "Compound: 1,000 → 1,100 → 1,210 → **1,331**. Year 2 earns 110, year 3 earns 121."
+    }
+   ],
+   "bancada": {
+    "tipo": "juros",
+    "taxa": 0.1,
+    "periodos": 3,
+    "principal": 1000,
+    "controles": []
+   },
+   "conclusao": {
+    "pt": "Em 3 anos a diferença é só ₳ 31. Mas ela cresce a cada ano, porque os juros também rendem.",
+    "en": "In 3 years the difference is only ₳ 31. But it grows every year, because the interest earns interest too."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Nos juros compostos (₳ 1.000 a 10% ao ano), os juros do 2º ano são calculados sobre…",
+    "en": "With compound interest (₳ 1,000 at 10% a year), year 2's interest is calculated on…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "₳ 1.000, o valor inicial",
+      "en": "₳ 1,000, the starting amount"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Isso é juros simples. Nos compostos, a base é o saldo.",
+      "en": "That's simple interest. With compound, the base is the balance."
+     }
+    },
+    {
+     "texto": {
+      "pt": "₳ 1.100, o saldo do fim do 1º ano",
+      "en": "₳ 1,100, the balance at the end of year 1"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: 10% de 1.100 = 110.",
+      "en": "Right: 10% of 1,100 = 110."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Vamos esticar o tempo. ₳ 1.000 a **10% ao ano**, deixados quietos por **30 anos**.",
+     "en": "Let's stretch time. ₳ 1,000 at **10% a year**, left alone for **30 years**."
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Com juros compostos, em 30 anos os ₳ 1.000 viram uns…",
+     "en": "With compound interest, in 30 years the ₳ 1,000 becomes about…"
+    },
+    "opcoes": [
+     {
+      "pt": "₳ 4.000",
+      "en": "₳ 4,000"
+     },
+     {
+      "pt": "₳ 8.000",
+      "en": "₳ 8,000"
+     },
+     {
+      "pt": "₳ 17.000",
+      "en": "₳ 17,000"
+     }
+    ],
+    "certa": 2,
+    "explica": {
+     "pt": "Dá ₳ 17.449. Quase todo mundo imagina juros compostos crescendo em linha reta (₳ 4.000 é o resultado dos simples). Pesquisadores chamam isso de viés do crescimento exponencial.",
+     "en": "It comes to ₳ 17,449. Almost everyone imagines compound interest growing in a straight line (₳ 4,000 is the simple-interest result). Researchers call this exponential growth bias."
+    }
+   },
+   "bancada": {
+    "tipo": "juros",
+    "titulo": {
+     "pt": "Simples × compostos",
+     "en": "Simple × compound"
+    },
+    "taxa": 0.1,
+    "periodos": 5,
+    "principal": 1000,
+    "controles": [
+     "periodos"
+    ],
+    "limites": {
+     "periodos": [
+      1,
+      30
+     ]
+    },
+    "instrucao": {
+     "pt": "Arraste o tempo até **30 anos** e veja as duas linhas se separarem.",
+     "en": "Drag the time to **30 years** and watch the two lines pull apart."
+    },
+    "meta": {
+     "condicoes": [
+      {
+       "stat": "periodos",
+       "op": ">=",
+       "valor": 30,
+       "texto": {
+        "pt": "Chegar a 30 anos",
+        "en": "Reach 30 years"
+       }
+      }
+     ]
+    },
+    "solucao": {
+     "periodos": 30
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Em 30 anos, quanto os compostos renderam a mais que os simples?",
+     "en": "In 30 years, how much more did compound interest earn than simple?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Uns ₳ 1.000",
+       "en": "About ₳ 1,000"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Olhe o painel: ₳ 17.449 contra ₳ 4.000.",
+       "en": "Look at the panel: ₳ 17,449 against ₳ 4,000."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Mais de ₳ 13.000",
+       "en": "Over ₳ 13,000"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "17.449 − 4.000 = 13.449. A curva acelera no fim.",
+       "en": "17,449 − 4,000 = 13,449. The curve speeds up at the end."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Nada: a taxa é a mesma",
+       "en": "Nothing: the rate is the same"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Mesma taxa, bases diferentes: nos compostos a base cresce.",
+       "en": "Same rate, different bases: with compound the base grows."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Use a faixa “Anos” (ou as setas) até 30.",
+     "en": "Use the “Years” slider (or the arrow keys) up to 30."
+    },
+    {
+     "pt": "Compare os dois valores no painel.",
+     "en": "Compare the two amounts in the panel."
+    },
+    {
+     "pt": "Exemplo resolvido: compostos ₳ 17.449; simples ₳ 4.000; diferença ₳ 13.449.",
+     "en": "Worked example: compound ₳ 17,449; simple ₳ 4,000; difference ₳ 13,449."
+    }
+   ],
+   "regra": {
+    "pt": "Juros compostos crescem em curva, não em reta: no longo prazo, quase todo o saldo vem dos juros.",
+    "en": "Compound interest grows in a curve, not a line: over the long run, most of the balance comes from interest."
+   }
+  },
+  {
+   "quem": "penguin",
+   "pergunta": [
+    {
+     "pt": "Deixa eu fazer uma conta na mão. **₳ 2.000** a **5% ao ano**, juros compostos, por **2 anos**.",
+     "en": "Let me do one by hand. **₳ 2,000** at **5% a year**, compound interest, for **2 years**."
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "pergunta": {
+     "pt": "Quanto fica o saldo depois de 2 anos?",
+     "en": "What's the balance after 2 years?"
+    },
+    "valor": 2205,
+    "tol": 0.5,
+    "unidade": {
+     "pt": "₳",
+     "en": "₳"
+    },
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 2200,
+      "fb": {
+       "pt": "Esse é o resultado com juros simples (100 + 100). No 2º ano, os 5% valem sobre 2.100.",
+       "en": "That's the simple-interest result (100 + 100). In year 2, the 5% applies to 2,100."
+      }
+     },
+     {
+      "valor": 2100,
+      "fb": {
+       "pt": "Esse é só o 1º ano. Falta o 2º, sobre o saldo de 2.100.",
+       "en": "That's just year 1. Year 2 is missing, on the 2,100 balance."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Ano 1: 5% de 2.000 = 100 → 2.100.",
+     "en": "Year 1: 5% of 2,000 = 100 → 2,100."
+    },
+    {
+     "pt": "Ano 2: 5% de 2.100 = ?",
+     "en": "Year 2: 5% of 2,100 = ?"
+    },
+    {
+     "pt": "Exemplo resolvido: 5% de 2.100 = 105 → 2.205.",
+     "en": "Worked example: 5% of 2,100 = 105 → 2,205."
+    }
+   ],
+   "regra": {
+    "pt": "Composto: a cada período, a taxa vale sobre o saldo novo (saldo × (1 + taxa)).",
+    "en": "Compound: each period, the rate applies to the new balance (balance × (1 + rate))."
+   }
+  },
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Um atalho que os marinheiros do porto usam: a **regra do 72**. Divida 72 pela taxa anual (em %) e você tem, aproximadamente, em quantos anos o dinheiro **dobra** com juros compostos.",
+     "en": "A shortcut the harbour sailors use: the **rule of 72**. Divide 72 by the annual rate (in %) and you get, roughly, how many years it takes money to **double** with compound interest."
+    }
+   ],
+   "bancada": {
+    "tipo": "juros",
+    "titulo": {
+     "pt": "Quanto tempo para dobrar?",
+     "en": "How long to double?"
+    },
+    "taxa": 0.08,
+    "periodos": 9,
+    "principal": 1000,
+    "controles": [
+     "taxa"
+    ],
+    "limites": {
+     "taxa": [
+      0.02,
+      0.12
+     ]
+    },
+    "series": [
+     {
+      "nome": {
+       "pt": "Juros compostos",
+       "en": "Compound interest"
+      },
+      "tipo": "composto"
+     }
+    ],
+    "instrucao": {
+     "pt": "Se quiser, mexa na taxa e veja onde a linha chega em 9 anos.",
+     "en": "If you like, change the rate and see where the line ends up in 9 years."
+    }
+   },
+   "resposta": {
+    "tipo": "numero",
+    "pergunta": {
+     "pt": "Pela regra do 72, a **8% ao ano**, em quantos anos o dinheiro dobra?",
+     "en": "By the rule of 72, at **8% a year**, in how many years does money double?"
+    },
+    "valor": 9,
+    "tol": 0,
+    "unidade": {
+     "pt": "anos",
+     "en": "years"
+    },
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 12.5,
+      "fb": {
+       "pt": "Você dividiu 100 por 8. A regra usa 72.",
+       "en": "You divided 100 by 8. The rule uses 72."
+      }
+     },
+     {
+      "valor": 576,
+      "fb": {
+       "pt": "É divisão, não multiplicação: 72 ÷ 8.",
+       "en": "It's division, not multiplication: 72 ÷ 8."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "72 ÷ taxa anual (o número da porcentagem).",
+     "en": "72 ÷ annual rate (the percentage number)."
+    },
+    {
+     "pt": "72 ÷ 8 = ?",
+     "en": "72 ÷ 8 = ?"
+    },
+    {
+     "pt": "Exemplo resolvido: 72 ÷ 8 = 9 anos. No laboratório, ₳ 1.000 viram ₳ 1.999 em 9 anos: quase o dobro.",
+     "en": "Worked example: 72 ÷ 8 = 9 years. In the lab, ₳ 1,000 becomes ₳ 1,999 in 9 years: almost double."
+    }
+   ],
+   "concluir": {
+    "pt": "A regra é uma aproximação, boa para taxas entre 2% e 15%.",
+    "en": "The rule is an approximation, good for rates between 2% and 15%."
+   },
+   "regra": {
+    "pt": "Regra do 72: 72 ÷ taxa anual ≈ anos para dobrar.",
+    "en": "Rule of 72: 72 ÷ annual rate ≈ years to double."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "nara",
+  "pergunta": [
+   {
+    "pt": "O mesmo mecanismo vale para dívidas. Uma conta no cartão de **₳ 1.000** a **12% ao mês**, sem pagar nada, por **12 meses**.",
+    "en": "The same mechanism applies to debts. A **₳ 1,000** card balance at **12% a month**, with nothing paid, for **12 months**."
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "pergunta": {
+    "pt": "Quanto Penguin deveria no fim do ano?",
+    "en": "How much would Penguin owe at the end of the year?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Uns ₳ 1.120",
+      "en": "About ₳ 1,120"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Isso seria só um mês de juros.",
+      "en": "That would be just one month of interest."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Uns ₳ 2.440",
+      "en": "About ₳ 2,440"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Isso é juros simples (12 × 120). Nos compostos, cada mês cobra juros sobre os juros.",
+      "en": "That's simple interest (12 × 120). With compound, each month charges interest on the interest."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Quase ₳ 3.900",
+      "en": "Almost ₳ 3,900"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "1.000 × 1,12¹² ≈ 3.896. A dívida quase quadruplica.",
+      "en": "1,000 × 1.12¹² ≈ 3,896. The debt almost quadruples."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "Juros compostos, como no laboratório, só que contra você.",
+    "en": "Compound interest, as in the lab, just working against you."
+   },
+   {
+    "pt": "Pela regra do 72: a 12% ao mês, a dívida dobra em uns 6 meses.",
+    "en": "By the rule of 72: at 12% a month, the debt doubles in about 6 months."
+   },
+   {
+    "pt": "Exemplo resolvido: dobra em ~6 meses (₳ 2.000) e dobra de novo em mais ~6 (₳ 4.000). A conta exata dá ₳ 3.896.",
+    "en": "Worked example: it doubles in ~6 months (₳ 2,000) and doubles again in ~6 more (₳ 4,000). The exact figure is ₳ 3,896."
+   }
+  ],
+  "regra": {
+   "pt": "Juros compostos trabalham para quem guarda e contra quem deve.",
+   "en": "Compound interest works for savers and against borrowers."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "nara",
+   "pergunta": {
+    "pt": "Por que os juros compostos ganham dos simples no longo prazo?",
+    "en": "Why does compound interest beat simple interest over the long run?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Porque a taxa dos compostos é sempre maior",
+       "en": "Because the compound rate is always higher"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "A taxa pode ser a mesma; o que muda é a base.",
+       "en": "The rate can be the same; what changes is the base."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Porque os juros entram no saldo e passam a render juros também",
+       "en": "Because interest joins the balance and starts earning interest too"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: juros sobre juros.",
+       "en": "Right: interest on interest."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Porque o banco dá um bônus no fim",
+       "en": "Because the bank gives a bonus at the end"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Não há bônus: é só a base crescendo a cada período.",
+       "en": "There's no bonus: it's just the base growing each period."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Juros são o preço do dinheiro no tempo. Simples: a taxa vale sempre sobre o valor inicial (reta). Compostos: a taxa vale sobre o saldo, que inclui os juros anteriores (curva que acelera). Regra do 72: 72 ÷ taxa anual ≈ anos para dobrar. O mesmo vale contra quem deve.",
+  "en": "Interest is the price of money over time. Simple: the rate always applies to the starting amount (a line). Compound: the rate applies to the balance, which includes earlier interest (a curve that speeds up). Rule of 72: 72 ÷ annual rate ≈ years to double. The same works against borrowers."
+ }
+}
