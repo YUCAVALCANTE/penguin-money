@@ -887,3 +887,136 @@ body.em-foco { background-image: var(--flocos), linear-gradient(180deg, #E3F0F7,
 }
 .ml-status, .rev-prog, .conq-prog, .mundo-n, .tab-dados caption, .stats dt, .termo-ex dt, .opcao-letra, .passos li, .voltar-cf { font-family: var(--texto); font-weight: 700; }
 .ml-status { font-size: .82rem; }
+
+/* =========================================================================================
+   Gelo na página inteira (14/12): o mar dos mundos, o campo de neve das conquistas,
+   os instrumentos polares do painel e a placa de gelo das lições e missões, com o Penguin junto.
+   ========================================================================================= */
+main { overflow-x: clip; }
+
+/* ---------- painel: instrumentos polares ---------- */
+.instrumentos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 0; }
+.instrumento { display: flex; flex-direction: column; align-items: center; text-align: center; background: radial-gradient(circle at 50% 0, #FFFFFF, #E6F2F9 80%); border: 1px solid var(--gelo-borda); border-radius: 16px; padding: 10px 6px 9px; box-shadow: 0 3px 0 var(--gelo-borda); }
+.inst-mostrador { width: 64px; height: 64px; }
+.inst-caixa { fill: #0E2A40; stroke: #3C6E96; stroke-width: 2; }
+.inst-trilho { stroke: rgba(220, 237, 246, .18); }
+.inst-xp .inst-arco { stroke: var(--aurora-1); }
+.inst-bussola .inst-arco { stroke: var(--aurora-2); }
+.inst-lampiao .inst-arco { stroke: var(--ambar-claro); }
+.inst-agulha { stroke: var(--ambar-claro); stroke-width: 3; stroke-linecap: round; }
+.inst-eixo { fill: #FFFFFF; }
+.inst-norte { fill: var(--ambar-claro); }
+.inst-leste { fill: #DCEDF6; opacity: .55; }
+.inst-rosa { transform-box: view-box; transform-origin: 28px 28px; animation: rosa 9s ease-in-out infinite; }
+@keyframes rosa { 0%, 100% { transform: rotate(-8deg); } 50% { transform: rotate(8deg); } }
+.inst-vidro { fill: rgba(255, 255, 255, .1); stroke: #DCEDF6; stroke-width: 1.4; }
+.inst-metal { stroke: #9FC2D9; stroke-width: 2; stroke-linecap: round; fill: none; }
+.inst-chama { fill: #4E6478; }
+.inst-chama.acesa { fill: var(--ambar-claro); transform-box: fill-box; transform-origin: 50% 100%; animation: chama 1.4s ease-in-out infinite; }
+@keyframes chama { 0%, 100% { transform: scale(1, 1); } 50% { transform: scale(.9, 1.12); } }
+.inst-texto { margin: 6px 0 0; font-size: .85rem; line-height: 1.25; color: var(--grafite-2); }
+.inst-valor { display: block; font: 600 1.25rem/1.1 var(--serifa); color: var(--polar); }
+.inst-rot { font-weight: 700; color: var(--polar); }
+.inst-nota { display: block; font-size: .76rem; margin-top: 2px; }
+.barra-nivel { position: relative; height: 16px; border: 1px solid var(--gelo-borda-forte); }
+.barra-nivel::after { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(90deg, transparent 0 calc(10% - 1px), rgba(11, 34, 56, .18) calc(10% - 1px) 10%); pointer-events: none; }
+
+/* ---------- o mar de Porto Austral: os mundos como icebergs numa trilha ---------- */
+.mar-mundos { position: relative; isolation: isolate; margin-top: 70px; padding: 40px 0 80px; color: #fff;
+  border-image: linear-gradient(180deg, #2C6A9A 0%, #1B4F7C 22%, #123657 70%, #0E2A40 100%) fill 0 // 0 100vw; }
+.mar-mundos::before { content: ""; position: absolute; left: -100vw; right: -100vw; top: -27px; height: 28px; z-index: -1;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='28' viewBox='0 0 160 28'%3E%3Cpath d='M0 14Q20 2 40 12T80 12T120 12T160 14V28H0Z' fill='%232C6A9A'/%3E%3Cpath d='M0 14Q20 2 40 12T80 12T120 12T160 14' fill='none' stroke='%23DCEDF6' stroke-width='2' opacity='.7'/%3E%3C/svg%3E") repeat-x bottom; background-size: 160px 28px; animation: mar-onda 18s linear infinite; }
+@keyframes mar-onda { from { background-position: 0 100%; } to { background-position: 160px 100%; } }
+.mar-mundos > h2 { color: #fff; }
+.mar-mundos > h2::after { filter: brightness(1.6); opacity: .7; }
+.mar-mundos .ato-tit { color: #fff; }
+.mar-mundos .ato-tit .sobre { color: #FFD58A; }
+.mar-mundos .ato-sub { color: #DCEDF6; }
+.mar-mundos .ato-tit::before { background: #DCEDF6; }
+.mar-mundos .ato { margin: 34px 0 10px; }
+.mar-mundos .mundos { display: flex; flex-direction: column; gap: 58px; margin: 26px 0 0; padding: 10px 0 30px; position: relative;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='240' viewBox='0 0 200 240'%3E%3Cpath d='M100 0C170 40 170 80 100 120S30 200 100 240' fill='none' stroke='%23DCEDF6' stroke-width='3' stroke-dasharray='2 10' stroke-linecap='round' opacity='.55'/%3E%3C/svg%3E") repeat-y center top; background-size: 200px 240px; }
+.mar-mundos .mundo { position: relative; width: min(100%, 600px); align-self: flex-start; color: var(--grafite);
+  border-radius: 34px 46px 28px 40px / 30px 26px 40px 34px; border: 1px solid #FFFFFF;
+  background: linear-gradient(170deg, #FFFFFF 0%, #F1F8FC 55%, #DCEDF6 100%);
+  box-shadow: inset 0 -10px 0 rgba(169, 205, 227, .45), 0 26px 40px -22px rgba(0, 0, 0, .55); padding: 24px 26px 30px; }
+.mar-mundos .mundo:nth-child(even) { align-self: flex-end; }
+/* a parte submersa do iceberg */
+.mar-mundos .mundo::after { content: ""; position: absolute; z-index: -1; left: 8%; right: 12%; top: calc(100% - 6px); height: 46px;
+  background: linear-gradient(180deg, rgba(159, 194, 217, .55), rgba(159, 194, 217, 0)); clip-path: polygon(0 0, 100% 0, 86% 70%, 62% 100%, 34% 76%, 12% 92%); }
+.mar-mundos .mundo:not(.mundo-futuro)::before { left: 26px; right: 30px; }
+.mar-mundos .mundo-atual { box-shadow: inset 0 -10px 0 rgba(169, 205, 227, .45), 0 0 0 4px rgba(242, 181, 78, .65), 0 26px 40px -22px rgba(0, 0, 0, .55); }
+.ave-iceberg { position: absolute; width: 92px; height: auto; right: 26px; top: -66px; z-index: 2; pointer-events: none; }
+.bandeira-iceberg { position: absolute; left: 30px; top: -40px; width: 34px; height: 42px; pointer-events: none; }
+.bandeira-iceberg::before { content: ""; position: absolute; left: 0; bottom: 0; width: 3px; height: 42px; background: #0E2A40; border-radius: 2px; }
+.bandeira-iceberg::after { content: ""; position: absolute; left: 3px; top: 0; width: 28px; height: 18px; background: var(--ambar-claro); border: 1.5px solid #0E2A40; border-radius: 0 6px 6px 0; transform-origin: left center; animation: bandeira-css 1.8s ease-in-out infinite; }
+@keyframes bandeira-css { 0%, 100% { transform: skewY(0); } 50% { transform: skewY(-7deg) scaleX(.92); } }
+.mar-mundos .mundo-futuro { width: min(100%, 440px); background: rgba(255, 255, 255, .1); border: 1.5px dashed rgba(220, 237, 246, .6); box-shadow: none; color: #fff; backdrop-filter: blur(2px); }
+.mar-mundos .mundo-futuro::after { background: linear-gradient(180deg, rgba(220, 237, 246, .18), rgba(220, 237, 246, 0)); }
+.mar-mundos .mundo-futuro h3 { color: #fff; }
+.mar-mundos .mundo-futuro .mundo-tema { color: #DCEDF6; }
+.mar-mundos .mundo-futuro .em-breve { color: #FFD58A; }
+.mar-mundos .mundo-futuro .mundo-num { background: rgba(255, 255, 255, .14); border-color: rgba(220, 237, 246, .6); color: #fff; }
+.mar-mundos .missao-link { border-radius: 16px 20px 14px 18px; }
+
+/* ---------- campo de neve: as conquistas como bandeiras e peixes ---------- */
+.conquistas { position: relative; isolation: isolate; margin: 0; padding: 46px 0 30px; border-image: linear-gradient(180deg, #FFFFFF, #EEF6FA) fill 0 // 0 100vw; }
+.conquistas::before { content: ""; position: absolute; left: -100vw; right: -100vw; top: -30px; height: 32px; z-index: -1;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='32' viewBox='0 0 220 32'%3E%3Cpath d='M0 20Q30 4 64 16T130 12T190 18T220 20V32H0Z' fill='%23fff'/%3E%3C/svg%3E") repeat-x bottom; background-size: 220px 32px; }
+.campo-neve { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 18px 14px; }
+.campo-neve .conq { display: flex; flex-direction: column; align-items: center; text-align: center; background: none; border: 0; box-shadow: none; padding: 0 6px; }
+.campo-neve .conq::before { display: none; }
+.objeto-svg { width: 104px; height: 104px; margin-bottom: 4px; }
+.objeto-svg.ganho .objeto-bandeira { transform-box: fill-box; transform-origin: left center; animation: bandeira-css 2.2s ease-in-out infinite; }
+.objeto-svg.ganho .objeto-peixe { transform-box: fill-box; transform-origin: center; animation: peixe 2.6s ease-in-out infinite; }
+@keyframes peixe { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(-6deg) translateY(-2px); } }
+.campo-neve .conq b { font-family: var(--serifa); font-size: 1.08rem; color: var(--polar); }
+.campo-neve .conq-prog { justify-content: center; }
+.como-funciona { margin-top: 10px; }
+
+/* ---------- lição e missão: a placa de gelo, com o Penguin no seu bloco ---------- */
+body.em-foco { background-color: #EAF4FA;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 220' preserveAspectRatio='xMidYMax slice'%3E%3Cpath d='M0 150L90 96L150 122L250 70L330 118L420 100L520 146L600 150Z' fill='%23BBD7E8'/%3E%3Cpath d='M860 150L960 84L1020 110L1120 60L1210 104L1300 90L1440 140V150Z' fill='%23BBD7E8'/%3E%3Cpath d='M250 70L270 88L258 90L290 104L330 118Z' fill='%23fff'/%3E%3Cpath d='M1120 60L1140 80L1128 82L1170 96L1210 104Z' fill='%23fff'/%3E%3Crect y='148' width='1440' height='72' fill='%23A9CDE3'/%3E%3Cpath d='M0 150H1440' stroke='%23fff' stroke-width='3'/%3E%3Cpath d='M120 176q14-6 28 0t28 0M560 190q14-6 28 0t28 0M980 172q14-6 28 0t28 0M1300 196q14-6 28 0t28 0' fill='none' stroke='%23fff' stroke-width='2.5' opacity='.7'/%3E%3C/svg%3E"), var(--flocos), linear-gradient(180deg, #D3E8F3, #EEF6FA 60%);
+  background-repeat: no-repeat, repeat, no-repeat; background-position: center calc(100% - 60px), 0 0, 0 0; background-size: 100% auto, 240px 240px, 100% 100%; background-attachment: fixed, fixed, fixed; }
+.foco-conteudo { padding-bottom: 60px; }
+.foco-corpo { position: relative; background: linear-gradient(170deg, #FFFFFF 0%, #F4FAFD 60%, #E3F0F7 100%); border: 1px solid #FFFFFF;
+  border-radius: 30px 38px 26px 34px / 26px 24px 34px 30px; padding: 26px 30px 30px;
+  box-shadow: inset 0 -8px 0 rgba(169, 205, 227, .35), 0 10px 0 #A9CDE3, 0 10px 0 1px rgba(14, 42, 64, .25), 0 34px 44px -26px rgba(11, 34, 56, .55); }
+.foco-corpo::before { content: ""; position: absolute; left: 28px; right: 34px; top: -9px; height: 16px; background: var(--neve-topo) repeat-x; background-size: 120px 16px; pointer-events: none; }
+.foco-corpo .bancada-area { background: transparent; border: 0; box-shadow: none; padding: 0; }
+.foco-corpo .bancada-area::before { display: none; }
+.foco-corpo .termo, .licao-termo .termo { background: transparent; border: 0; border-top: 0; padding: 0; box-shadow: none; }
+.foco-corpo h1 { margin-top: 4px; }
+.foco-corpo .bancada-corpo, .foco-corpo .tab-rolagem { background: rgba(255, 255, 255, .85); }
+/* o Penguin companheiro */
+.foco-companheiro { position: absolute; bottom: calc(100% - 10px); left: max(10px, calc(50% - 610px)); width: 150px; pointer-events: none; }
+.ave-companheiro { width: 132px; height: auto; margin: 0 auto -16px; position: relative; z-index: 1; }
+.companheiro-gelo { display: block; height: 26px; border-radius: 50%; background: linear-gradient(180deg, #FFFFFF, #CFE6F2); border: 1px solid #9FC2D9; box-shadow: 0 8px 0 #A9CDE3, 0 8px 0 1px rgba(14, 42, 64, .22); }
+@media (max-width: 1239px) {
+  .foco-companheiro { bottom: auto; top: 50%; transform: translateY(-50%); left: 12px; width: 60px; }
+  .ave-companheiro { width: 56px; margin-bottom: -6px; }
+  .companheiro-gelo { height: 10px; box-shadow: 0 4px 0 #A9CDE3; }
+  .foco-rodape-int { padding-left: 64px; }
+}
+@media (max-width: 640px) {
+  .foco-corpo { padding: 20px 16px 22px; border-radius: 24px 28px 22px 26px; }
+  .foco-conteudo { padding-left: 12px; padding-right: 12px; }
+  .instrumentos { gap: 6px; }
+  .inst-mostrador { width: 54px; height: 54px; }
+  .inst-nota { display: none; }
+  .mar-mundos .mundos { gap: 54px; background-size: 140px 240px; }
+  .mar-mundos .mundo { padding: 22px 16px 26px; }
+  .ave-iceberg { width: 74px; top: -54px; right: 14px; }
+  .campo-neve { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .objeto-svg { width: 84px; height: 84px; }
+}
+@media (prefers-reduced-motion: reduce) { .mar-mundos::before { animation: none; } }
+
+/* mundos ainda por vir: dois icebergs na névoa por linha, levemente desencontrados */
+.mar-mundos .mundos:not(:has(.mundo:not(.mundo-futuro))) { flex-direction: row; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 40px 24px; }
+.mar-mundos .mundos:not(:has(.mundo:not(.mundo-futuro))) .mundo-futuro { width: calc(50% - 12px); align-self: auto; }
+.mar-mundos .mundos:not(:has(.mundo:not(.mundo-futuro))) .mundo-futuro:nth-child(even) { margin-top: 44px; }
+@media (max-width: 640px) {
+  .mar-mundos .mundos:not(:has(.mundo:not(.mundo-futuro))) .mundo-futuro { width: 100%; }
+  .mar-mundos .mundos:not(:has(.mundo:not(.mundo-futuro))) .mundo-futuro:nth-child(even) { margin-top: 0; }
+}

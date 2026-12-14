@@ -120,6 +120,21 @@ function statusMissao(id) {
   return { classe: 'nova', texto: t('nova'), icone: '▶' };
 }
 
+// Instrumento polar do painel: mostrador redondo (decorativo) + número e rótulo em texto
+function instrumento(tipo, frac, valor, rotulo, nota) {
+  const f = Math.max(0, Math.min(1, frac || 0));
+  const R = 22, C2 = 2 * Math.PI * R;
+  const arco = s('circle', { cx: 28, cy: 28, r: R, fill: 'none', class: 'inst-arco', 'stroke-width': 5, 'stroke-linecap': 'round', 'stroke-dasharray': `${(C2 * 0.75 * f).toFixed(1)} ${C2.toFixed(1)}`, transform: 'rotate(135 28 28)' });
+  const fundo = s('circle', { cx: 28, cy: 28, r: R, fill: 'none', class: 'inst-trilho', 'stroke-width': 5, 'stroke-linecap': 'round', 'stroke-dasharray': `${(C2 * 0.75).toFixed(1)} ${C2.toFixed(1)}`, transform: 'rotate(135 28 28)' });
+  let miolo;
+  if (tipo === 'xp') { const ang = -135 + 270 * f; miolo = s('g', {}, s('path', { class: 'inst-agulha', d: 'M28 28L28 12', transform: `rotate(${ang.toFixed(1)} 28 28)` }), s('circle', { cx: 28, cy: 28, r: 3.5, class: 'inst-eixo' })); }
+  else if (tipo === 'bussola') miolo = s('g', { class: 'inst-rosa' }, s('path', { d: 'M28 13L32 28L28 43L24 28Z', class: 'inst-norte' }), s('path', { d: 'M13 28L28 24L43 28L28 32Z', class: 'inst-leste' }), s('circle', { cx: 28, cy: 28, r: 2.5, class: 'inst-eixo' }));
+  else miolo = s('g', {}, s('path', { d: 'M23 16a5 5 0 0 1 10 0', class: 'inst-metal' }), s('path', { d: 'M22 20q6-4 12 0v16q-6 4-12 0Z', class: 'inst-vidro' }), s('path', { class: `inst-chama ${f > 0 ? 'acesa' : ''}`, d: 'M28 22c3 4 4 6 4 8a4 4 0 0 1-8 0c0-2 1-4 4-8Z' }), s('path', { d: 'M21 19h14M21 37h14M24 40h8', class: 'inst-metal' }));
+  return h('div', { class: `instrumento inst-${tipo}` },
+    s('svg', { viewBox: '0 0 56 56', class: 'inst-mostrador', 'aria-hidden': 'true', focusable: 'false' }, s('circle', { cx: 28, cy: 28, r: 27, class: 'inst-caixa' }), fundo, arco, miolo),
+    h('p', { class: 'inst-texto' }, h('b', { class: 'inst-valor' }, valor), ' ', h('span', { class: 'inst-rot' }, rotulo), h('span', { class: 'inst-nota' }, nota)));
+}
+
 const minutos = def => 6 + def.etapas.length * 4 + 4; // lição curta + etapas + caso novo
 
 function telaInicio() {
@@ -154,10 +169,11 @@ function telaInicio() {
     botao,
     h('div', { class: 'nivel-linha' }, h('span', { class: 'nivel-pilula' }, L(`Nível ${nv.numero}`, `Level ${nv.numero}`)), h('b', {}, nv.nome)),
     h('div', { class: 'barra-nivel', role: 'progressbar', 'aria-label': L('Progresso até o próximo nível', 'Progress to the next level'), 'aria-valuemin': '0', 'aria-valuemax': '100', 'aria-valuenow': String(Math.round(fracNivel * 100)) }, h('span', { class: 'barra-nivel-int', 'data-frac': fracNivel.toFixed(3) })),
-    h('p', { class: 'placar' },
-      nv.prox ? L(`${total}/${nv.prox} XP · próximo: ${nv.proxNome}`, `${total}/${nv.prox} XP · next: ${nv.proxNome}`) : `${total} XP`,
-      ` · ${L(`${concluidas}/${C.ordem.length} missões`, `${concluidas}/${C.ordem.length} missions`)} · `,
-      h('span', { class: 'sequencia' }, h('span', { 'aria-hidden': 'true' }, '🔥 '), seq === 1 ? L('1 dia seguido', '1 day in a row') : L(`${seq} dias seguidos`, `${seq} days in a row`))),
+    // instrumentos polares: XP (manômetro), missões (bússola) e sequência (lampião)
+    h('div', { class: 'placar instrumentos' },
+      instrumento('xp', fracNivel, nv.prox ? `${total}/${nv.prox}` : String(total), 'XP', nv.prox ? L(`próximo: ${nv.proxNome}`, `next: ${nv.proxNome}`) : L('nível máximo', 'top level')),
+      instrumento('bussola', concluidas / C.ordem.length, `${concluidas}/${C.ordem.length}`, L('missões', 'missions'), L('no mapa', 'on the map')),
+      instrumento('lampiao', Math.min(seq, 7) / 7, String(seq), seq === 1 ? L('dia seguido', 'day in a row') : L('dias seguidos', 'days in a row'), L('chama acesa', 'flame lit'))),
     h('div', { class: 'jornada-botoes' },
       def ? h('a', { class: 'btn alt', href: '#/diagnostico' }, L('Já sei um pouco: diagnóstico', 'I know a bit: diagnostic')) : null,
       h('a', { class: 'btn alt', href: '#/diario' }, t('diario')),
@@ -183,7 +199,10 @@ function telaInicio() {
             h('p', { class: 'mundo-tema' }, tx(f.tema)), h('p', { class: 'em-breve' }, t('emBreve')))));
     }
     const feitos = m.missoes.filter(x => st.missoes[x]?.concluida).length;
-    return h('li', { class: 'mundo' },
+    const aqui = id && m.missoes.includes(id);
+    return h('li', { class: `mundo${aqui ? ' mundo-atual' : ''}${feitos === m.missoes.length ? ' mundo-feito' : ''}` },
+      aqui ? mascoteAnimado({ tamanho: 'mini', classe: 'ave-iceberg' }).el : null,
+      feitos === m.missoes.length ? h('span', { class: 'bandeira-iceberg', 'aria-hidden': 'true' }) : null,
       h('div', { class: 'mundo-cab' },
         h('span', { class: `mundo-num ${feitos === m.missoes.length ? 'completo' : ''}` }, numero),
         h('div', {}, h('h3', {}, h('span', { lang: 'en' }, m.nome)), h('p', { class: 'mundo-tema' }, `${tx(m.tema)} · ${feitos}/${m.missoes.length}`))),
@@ -201,7 +220,7 @@ function telaInicio() {
     h('h1', { class: 'visualmente-oculto', tabindex: '-1' }, L('Penguin.money: sua jornada em Porto Austral', 'Penguin.money: your journey in Porto Austral')),
     h('div', { class: 'inicio-topo' }, cena, painel),
     cartaoRevisao(C),
-    h('section', { class: 'jornada-mapa', 'aria-labelledby': 'mapa-t' },
+    h('section', { class: 'jornada-mapa mar-mundos', 'aria-labelledby': 'mapa-t' },
       h('h2', { id: 'mapa-t' }, L('Os 14 mundos de Porto Austral', 'Porto Austral\'s 14 worlds')),
       (C.atos || []).map(a => h('section', { class: 'ato' },
         h('h3', { class: 'ato-tit' }, h('span', { class: 'sobre' }, tx(a.no)), ' ', h('span', { lang: 'en' }, a.nome), h('span', { class: 'ato-sub' }, ` · ${tx(a.sub)}`)),
