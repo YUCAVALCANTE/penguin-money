@@ -64,3 +64,12 @@ O jogo ganhou identidade visual própria: topo e cena em noite polar com aurora,
 - Neve, aurora, estrelas, fumaça e o brilho dos botões param com "reduzir movimento" (do sistema ou dos Ajustes); a neve e a fumaça somem.
 - Os sons novos (timbre de sino de gelo) continuam desligáveis em Ajustes e nunca carregam informação que não esteja na tela.
 - 320 px sem rolagem lateral; alvos continuam com 24 px ou mais.
+
+## Gelo na página inteira (14/12/2026)
+
+Os mundos viraram icebergs numa trilha pelo mar, as conquistas viraram bandeiras e peixes no campo de neve, o painel ganhou instrumentos polares e as lições e missões ficam sobre uma placa de gelo, com o Penguin num bloco ao lado.
+
+- A estrutura continua a mesma para leitores de tela: listas ordenadas de atos, mundos e missões; os desenhos (Penguin, bandeiras, peixes, mostradores) são `aria-hidden`.
+- Os instrumentos mostram o valor e o rótulo em texto (XP, missões, dias seguidos); a barra de nível segue como `progressbar`.
+- Texto branco e #FFD58A sobre o mar azul-escuro passam no contraste AA; o axe roda nas três larguras com 0 problemas.
+- Ondas, bandeiras, peixes, chama e bússola param com "reduzir movimento". O Penguin companheiro é decorativo e não cobre o conteúdo nem o botão principal.

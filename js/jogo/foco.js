@@ -2,6 +2,7 @@
 // topo com "fechar", trilha e contador; barra de progresso; conteúdo no centro; botão principal fixo embaixo.
 import { L } from './i18n.js';
 import { h, limpar } from './ui.js';
+import { mascoteAnimado } from './mascote.js';
 
 export function abrirFoco(raiz, { trilha, contador, fechar = '#/' }) {
   document.body.classList.add('em-foco');
@@ -17,7 +18,10 @@ export function abrirFoco(raiz, { trilha, contador, fechar = '#/' }) {
       cont),
     h('div', { class: 'foco-barra', role: 'progressbar', 'aria-label': L('Progresso', 'Progress'), 'aria-valuemin': '0', 'aria-valuemax': '100', 'aria-valuenow': '0' }, barra),
     h('div', { class: 'foco-conteudo' }, corpo),
-    h('footer', { class: 'foco-rodape' }, rodape)));
+    h('footer', { class: 'foco-rodape' },
+      // o Penguin acompanha a lição em cima do seu bloco de gelo e reage aos acertos e erros (decorativo)
+      h('div', { class: 'foco-companheiro', 'aria-hidden': 'true' }, mascoteAnimado({ tamanho: 'mini', classe: 'ave-companheiro', chegar: true }).el, h('span', { class: 'companheiro-gelo' })),
+      rodape)));
   const caixaBarra = barra.parentElement;
   return {
     corpo, rodape,

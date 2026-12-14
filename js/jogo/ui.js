@@ -1,6 +1,6 @@
 // Penguin.money: peças de tela.
 import { t, tx, L } from './i18n.js';
-import { mascoteAnimado, retratoVivo } from './mascote.js';
+import { mascoteAnimado, retratoVivo, reagirTodos } from './mascote.js';
 
 export function h(tag, attrs = {}, ...filhos) {
   const el = document.createElement(tag);
@@ -71,7 +71,7 @@ export function retorno(tipo, titulo, ...texto) {
   if (tipo !== 'ok' && tipo !== 'nao') return h('div', { class: `retorno retorno-${tipo}`, role: 'status' }, ...corpo);
   // O Penguin reage junto: comemora no acerto e inclina a cabeça, pensando, no erro.
   const ave = mascoteAnimado({ tamanho: 'mini' });
-  requestAnimationFrame(() => requestAnimationFrame(() => ave.reagir(tipo === 'ok' ? 'feliz' : 'pensa')));
+  requestAnimationFrame(() => requestAnimationFrame(() => reagirTodos(tipo === 'ok' ? 'feliz' : 'pensa')));
   return h('div', { class: `retorno retorno-${tipo} retorno-com-ave`, role: tipo === 'nao' ? 'alert' : 'status' }, ave.el, h('div', { class: 'retorno-corpo' }, ...corpo));
 }
 

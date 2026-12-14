@@ -74,6 +74,34 @@ export function seloSVG(c, ganha = true) {
   return s;
 }
 
+// Objeto da conquista no campo de neve: bandeira fincada (mundos) ou peixe pescado (competências).
+// Ainda não ganha: só o contorno tracejado, meio enterrado na neve.
+export function objetoSVG(c, ganha) {
+  const NS = 'http://www.w3.org/2000/svg';
+  const s = document.createElementNS(NS, 'svg');
+  s.setAttribute('viewBox', '0 0 96 96'); s.setAttribute('aria-hidden', 'true'); s.setAttribute('class', `objeto-svg ${ganha ? 'ganho' : 'por-ganhar'}`);
+  const el = (pai, tag, attrs) => { const e = document.createElementNS(NS, tag); Object.entries(attrs).forEach(([k, v]) => e.setAttribute(k, v)); pai.append(e); return e; };
+  const traco = { stroke: '#0E2A40', 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' };
+  const fantasma = { fill: 'rgba(255,255,255,.35)', stroke: '#7FA6C2', 'stroke-width': 2, 'stroke-dasharray': '5 4', 'stroke-linejoin': 'round' };
+  el(s, 'ellipse', { cx: 48, cy: 86, rx: 38, ry: 8, fill: '#FFFFFF', stroke: '#C4DCEA', 'stroke-width': 1.5 });
+  if (c.id.startsWith('mundo-')) {
+    el(s, 'path', { d: 'M30 86V14', ...(ganha ? traco : fantasma), fill: 'none', 'stroke-width': 3 });
+    const g = el(s, 'g', { class: 'objeto-bandeira' });
+    el(g, 'path', { d: 'M31 16C46 10 56 22 74 16V46C56 52 46 40 31 46Z', ...(ganha ? { ...traco, fill: c.cor } : fantasma) });
+    const ic = el(g, 'g', { transform: 'translate(41 19) scale(.95)', fill: 'none', stroke: ganha ? '#FFFFFF' : '#7FA6C2', 'stroke-width': 2, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' });
+    el(ic, 'path', { d: c.icone });
+    el(s, 'circle', { cx: 30, cy: 13, r: 3.5, fill: ganha ? '#F2B54E' : 'none', stroke: ganha ? '#0E2A40' : '#7FA6C2', 'stroke-width': 1.5 });
+  } else {
+    const g = el(s, 'g', { class: 'objeto-peixe' });
+    el(g, 'path', { d: 'M14 50C24 32 52 30 66 46L80 36V64L66 54C52 70 24 68 14 50Z', ...(ganha ? { ...traco, fill: c.cor } : fantasma) });
+    el(g, 'path', { d: 'M40 40q4 10 0 20M48 39q4 11 0 22', fill: 'none', stroke: ganha ? 'rgba(255,255,255,.55)' : '#7FA6C2', 'stroke-width': 1.6, 'stroke-linecap': 'round' });
+    el(g, 'circle', { cx: 25, cy: 47, r: 3, fill: ganha ? '#FFFFFF' : 'none', stroke: ganha ? '#0E2A40' : '#7FA6C2', 'stroke-width': 1.4 });
+    if (ganha) el(g, 'path', { d: 'M22 76l4-10M70 76l-4-10', stroke: '#0E2A40', 'stroke-width': 2, 'stroke-linecap': 'round' });
+  }
+  el(s, 'path', { d: 'M12 86q10-7 20-2t22-1t30 3', fill: 'none', stroke: '#DCEDF6', 'stroke-width': 3, 'stroke-linecap': 'round' });
+  return s;
+}
+
 const rotuloProgresso = c => c.ganha ? L('Conquistada', 'Earned') : L(`${c.feitos} de ${c.total}`, `${c.feitos} of ${c.total}`);
 
 // Seção do mapa com todas as conquistas e quanto falta para cada uma
@@ -83,8 +111,8 @@ export function secaoConquistas(C, st) {
   return h('section', { class: 'conquistas', 'aria-labelledby': 'conq-t' },
     h('div', { class: 'conq-cab' }, h('h2', { id: 'conq-t' }, L('Conquistas', 'Achievements')),
       h('p', { class: 'small' }, L(`${n} de ${lista.length}. Marcam o caminho; não liberam nada.`, `${n} of ${lista.length}. They mark the path; they don't unlock anything.`))),
-    h('ul', { class: 'conq-lista' }, lista.map(c => h('li', { class: `conq ${c.ganha ? 'ganha' : ''}` },
-      seloSVG(c, c.ganha),
+    h('ul', { class: 'conq-lista campo-neve' }, lista.map(c => h('li', { class: `conq ${c.ganha ? 'ganha' : ''}` },
+      objetoSVG(c, c.ganha),
       h('div', {}, h('b', {}, L(c.nome.pt, c.nome.en)), h('p', {}, L(c.desc.pt, c.desc.en)),
         h('p', { class: 'conq-prog' }, rotuloProgresso(c),
           c.ganha ? null : h('progress', { class: 'barra', max: c.total, value: c.feitos, 'aria-hidden': 'true' })))))));
