@@ -111,7 +111,6 @@ def cabeca_comum(titulo, desc, url, csp, css, prefixo=""):
 <meta name="color-scheme" content="light">
 <link rel="canonical" href="{url}">
 <link rel="alternate" hreflang="pt-BR" href="{url}">
-<link rel="alternate" hreflang="en" href="{url}?lang=en">
 <link rel="icon" href="{prefixo}img/favicon-48.png" sizes="48x48" type="image/png">
 <link rel="icon" href="{prefixo}img/icone.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{prefixo}img/apple-touch-icon.png">
