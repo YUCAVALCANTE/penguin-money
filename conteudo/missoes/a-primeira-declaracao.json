@@ -1,0 +1,511 @@
+{
+ "id": "a-primeira-declaracao",
+ "mundo": "12",
+ "quem": "nara",
+ "titulo": {
+  "pt": "A primeira declaração",
+  "en": "The first tax return"
+ },
+ "seo": {
+  "slug": "aliquota-marginal-e-efetiva-imposto-por-faixas",
+  "titulo": {
+   "pt": "Alíquota marginal e efetiva: como funciona o imposto por faixas (aula grátis)",
+   "en": "Marginal and effective tax rates: how bracket taxes work (free lesson)"
+  },
+  "descricao": {
+   "pt": "Entenda o imposto por faixas, a diferença entre alíquota marginal e efetiva, o mito do aumento que faz ganhar menos e o efeito das deduções. Aula grátis, com laboratório.",
+   "en": "Understand bracket taxes, the gap between marginal and effective rates, the myth of the raise that makes you earn less and the effect of deductions. Free lesson, with a lab."
+  }
+ },
+ "abertura": {
+  "pt": "Chegou a época da declaração de imposto em Porto Austral. Penguin teve **₳ 60.000** de renda no ano e ouviu no cais que \"quem passa de faixa paga 20% sobre tudo\". Nara abre a tabela oficial do porto.",
+  "en": "It's tax return season in Porto Austral. Penguin had **₳ 60,000** of income this year and heard at the dock that \"whoever moves up a bracket pays 20% on everything\". Nara opens the harbour's official table."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "No imposto **progressivo por faixas**, a renda é fatiada. Cada fatia paga a alíquota da **sua** faixa: os primeiros austrais pagam pouco ou nada, e só a parte de cima paga a alíquota mais alta.",
+    "en": "In a **progressive bracket** tax, income is sliced. Each slice pays **its own** bracket's rate: the first australs pay little or nothing, and only the top part pays the highest rate."
+   },
+   {
+    "pt": "A **alíquota marginal** é a da última faixa alcançada (vale para o próximo austral). A **alíquota efetiva** é o imposto total dividido pela renda: é a que mostra quanto você paga de verdade.",
+    "en": "The **marginal rate** is the last bracket reached (it applies to the next austral). The **effective rate** is total tax divided by income: it shows what you really pay."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Faixa de imposto",
+     "en": "Tax bracket"
+    },
+    "def": {
+     "pt": "Intervalo de renda com uma alíquota própria.",
+     "en": "A band of income with its own rate."
+    },
+    "dia": {
+     "pt": "De ₳ 24.000 a ₳ 48.000: 10%.",
+     "en": "From ₳ 24,000 to ₳ 48,000: 10%."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Alíquota marginal",
+     "en": "Marginal rate"
+    },
+    "def": {
+     "pt": "A alíquota da faixa mais alta que a sua renda alcança. Vale só para a parte da renda dentro dela.",
+     "en": "The rate of the highest bracket your income reaches. It applies only to the part of income inside it."
+    },
+    "dia": {
+     "pt": "Renda de ₳ 60.000: marginal de 20%.",
+     "en": "₳ 60,000 income: 20% marginal."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Alíquota efetiva",
+     "en": "Effective rate"
+    },
+    "def": {
+     "pt": "Imposto total ÷ renda.",
+     "en": "Total tax ÷ income."
+    },
+    "dia": {
+     "pt": "₳ 4.800 de imposto sobre ₳ 60.000: 8%.",
+     "en": "₳ 4,800 of tax on ₳ 60,000: 8%."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Téo teve ₳ 30.000 de renda. Faixas: até ₳ 24.000 isento; de ₳ 24.000 a ₳ 48.000, 10%.",
+    "en": "Téo had ₳ 30,000 of income. Brackets: up to ₳ 24,000 exempt; from ₳ 24,000 to ₳ 48,000, 10%."
+   },
+   "passos": [
+    {
+     "pt": "Primeira fatia: ₳ 24.000 a 0% = ₳ 0.",
+     "en": "First slice: ₳ 24,000 at 0% = ₳ 0."
+    },
+    {
+     "pt": "Segunda fatia: 30.000 − 24.000 = ₳ 6.000 a 10% = **₳ 600**. Efetiva: 600 ÷ 30.000 = **2%**.",
+     "en": "Second slice: 30,000 − 24,000 = ₳ 6,000 at 10% = **₳ 600**. Effective: 600 ÷ 30,000 = **2%**."
+    }
+   ],
+   "conclusao": {
+    "pt": "A marginal de Téo é 10%, mas ele paga, de verdade, 2% da renda.",
+    "en": "Téo's marginal rate is 10%, but he really pays 2% of income."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Quem passa para a faixa de 20% paga 20% sobre…",
+    "en": "Someone moving into the 20% bracket pays 20% on…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "toda a renda",
+      "en": "all of their income"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Esse é o mito. Cada fatia paga a sua alíquota.",
+      "en": "That's the myth. Each slice pays its own rate."
+     }
+    },
+    {
+     "texto": {
+      "pt": "só a parte da renda que está dentro da faixa de 20%",
+      "en": "only the part of income inside the 20% bracket"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso.",
+      "en": "Right."
+     }
+    },
+    {
+     "texto": {
+      "pt": "só o primeiro austral",
+      "en": "only the first austral"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "O primeiro austral está na faixa isenta.",
+      "en": "The first austral is in the exempt bracket."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Esta é a tabela de Porto Austral: até **₳ 24.000** isento; de 24 a 48 mil, **10%**; de 48 a 96 mil, **20%**; acima disso, **30%**.",
+     "en": "This is Porto Austral's table: up to **₳ 24,000** exempt; 24k to 48k, **10%**; 48k to 96k, **20%**; above that, **30%**."
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Com ₳ 60.000 de renda, Penguin paga de imposto uns…",
+     "en": "With ₳ 60,000 of income, Penguin pays in tax about…"
+    },
+    "opcoes": [
+     {
+      "pt": "₳ 12.000 (20% de tudo)",
+      "en": "₳ 12,000 (20% of everything)"
+     },
+     {
+      "pt": "₳ 4.800",
+      "en": "₳ 4,800"
+     },
+     {
+      "pt": "₳ 2.400",
+      "en": "₳ 2,400"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "Primeiros 24 mil: zero. De 24 a 48 mil: 2.400. De 48 a 60 mil: 2.400. Total 4.800, efetiva de 8%.",
+     "en": "First 24k: zero. 24k to 48k: 2,400. 48k to 60k: 2,400. Total 4,800, an 8% effective rate."
+    }
+   },
+   "bancada": {
+    "tipo": "imposto",
+    "titulo": {
+     "pt": "O imposto de Penguin, faixa por faixa",
+     "en": "Penguin's tax, bracket by bracket"
+    },
+    "faixas": [
+     {
+      "ate": 24000,
+      "aliquota": 0
+     },
+     {
+      "ate": 48000,
+      "aliquota": 0.1
+     },
+     {
+      "ate": 96000,
+      "aliquota": 0.2
+     },
+     {
+      "ate": null,
+      "aliquota": 0.3
+     }
+    ],
+    "renda": {
+     "min": 12000,
+     "max": 120000,
+     "passo": 1000,
+     "valor": 30000
+    },
+    "instrucao": {
+     "pt": "Coloque a renda de Penguin, **₳ 60.000**, e veja cada fatia.",
+     "en": "Set Penguin's income, **₳ 60,000**, and look at each slice."
+    },
+    "meta": {
+     "condicoes": [
+      {
+       "stat": "renda",
+       "op": "=",
+       "valor": 60000,
+       "texto": {
+        "pt": "Renda de ₳ 60.000",
+        "en": "₳ 60,000 income"
+       }
+      }
+     ]
+    },
+    "solucao": {
+     "renda": 60000
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "numero",
+    "pergunta": {
+     "pt": "Quanto Penguin paga de imposto no ano?",
+     "en": "How much tax does Penguin pay for the year?"
+    },
+    "valor": 4800,
+    "tol": 0.5,
+    "unidade": {
+     "pt": "₳",
+     "en": "₳"
+    },
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 12000,
+      "fb": {
+       "pt": "Você aplicou 20% sobre tudo. Só a fatia de 48 a 60 mil paga 20%.",
+       "en": "You applied 20% to everything. Only the 48k–60k slice pays 20%."
+      }
+     },
+     {
+      "valor": 6000,
+      "fb": {
+       "pt": "10% sobre tudo também não: cada fatia tem sua alíquota.",
+       "en": "Not 10% of everything either: each slice has its own rate."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "A tabela embaixo do gráfico mostra o imposto de cada faixa.",
+     "en": "The table under the chart shows each bracket's tax."
+    },
+    {
+     "pt": "10% de 24.000 (de 24 a 48 mil) + 20% de 12.000 (de 48 a 60 mil).",
+     "en": "10% of 24,000 (24k to 48k) + 20% of 12,000 (48k to 60k)."
+    },
+    {
+     "pt": "Exemplo resolvido: 0 + 2.400 + 2.400 = ₳ 4.800. Efetiva: 4.800 ÷ 60.000 = 8%; marginal: 20%.",
+     "en": "Worked example: 0 + 2,400 + 2,400 = ₳ 4,800. Effective: 4,800 ÷ 60,000 = 8%; marginal: 20%."
+    }
+   ],
+   "regra": {
+    "pt": "Imposto por faixas: cada fatia paga a sua alíquota. Efetiva = imposto ÷ renda; marginal = a da última faixa.",
+    "en": "Bracket tax: each slice pays its own rate. Effective = tax ÷ income; marginal = the last bracket's."
+   }
+  },
+  {
+   "quem": "teo",
+   "pergunta": [
+    {
+     "pt": "Um colega recusou um aumento de **₳ 48.000** para **₳ 49.000** por ano: \"vou cair na faixa de 20% e ganhar menos\".",
+     "en": "A colleague turned down a raise from **₳ 48,000** to **₳ 49,000** a year: \"I'll fall into the 20% bracket and take home less\"."
+    }
+   ],
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "O que acontece de verdade com o aumento?",
+     "en": "What really happens with the raise?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Ele ganha menos: passa a pagar 20% sobre tudo",
+       "en": "He takes home less: he pays 20% on everything"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Só os ₳ 1.000 novos pagam 20%.",
+       "en": "Only the new ₳ 1,000 pays 20%."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Paga ₳ 200 a mais de imposto e fica com ₳ 800 a mais",
+       "en": "He pays ₳ 200 more tax and keeps ₳ 800 more"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: 20% de 1.000 = 200. Aumento nunca faz perder dinheiro nesse sistema.",
+       "en": "Right: 20% of 1,000 = 200. A raise never loses money in this system."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Não muda nada",
+       "en": "Nothing changes"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "A renda e o imposto mudam, os dois para cima.",
+       "en": "Income and tax both change, upwards."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Quais austrais entram na faixa de 20%?",
+     "en": "Which australs fall into the 20% bracket?"
+    },
+    {
+     "pt": "Só os que passam de ₳ 48.000.",
+     "en": "Only those above ₳ 48,000."
+    },
+    {
+     "pt": "Exemplo resolvido: ₳ 1.000 a mais × 20% = ₳ 200 de imposto. Sobram ₳ 800.",
+     "en": "Worked example: ₳ 1,000 more × 20% = ₳ 200 of tax. ₳ 800 is left."
+    }
+   ],
+   "regra": {
+    "pt": "No imposto por faixas, subir de faixa nunca diminui a renda depois do imposto.",
+    "en": "In a bracket tax, moving up a bracket never lowers after-tax income."
+   }
+  },
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "A lei do porto permite **deduzir** gastos com saúde e estudo da renda tributável. Penguin tem **₳ 6.000** dedutíveis: a base cai de ₳ 60.000 para **₳ 54.000**.",
+     "en": "The harbour law allows health and education costs to be **deducted** from taxable income. Penguin has **₳ 6,000** deductible: the base falls from ₳ 60,000 to **₳ 54,000**."
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "pergunta": {
+     "pt": "Quanto fica o imposto com a dedução?",
+     "en": "What's the tax with the deduction?"
+    },
+    "valor": 3600,
+    "tol": 0.5,
+    "unidade": {
+     "pt": "₳",
+     "en": "₳"
+    },
+    "casas": 0,
+    "erros": [
+     {
+      "valor": -1200,
+      "fb": {
+       "pt": "Você calculou a economia. A pergunta é o imposto novo.",
+       "en": "You worked out the saving. The question is the new tax."
+      }
+     },
+     {
+      "valor": 1200,
+      "fb": {
+       "pt": "Esse é quanto Penguin economiza. O imposto novo é 4.800 − 1.200.",
+       "en": "That's what Penguin saves. The new tax is 4,800 − 1,200."
+      }
+     },
+     {
+      "valor": 4200,
+      "fb": {
+       "pt": "A dedução tira ₳ 6.000 da fatia de cima, que paga 20%, não 10%.",
+       "en": "The deduction takes ₳ 6,000 off the top slice, which pays 20%, not 10%."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Refaça as fatias com base de ₳ 54.000.",
+     "en": "Redo the slices with a ₳ 54,000 base."
+    },
+    {
+     "pt": "0 + 10% de 24.000 + 20% de 6.000.",
+     "en": "0 + 10% of 24,000 + 20% of 6,000."
+    },
+    {
+     "pt": "Exemplo resolvido: 0 + 2.400 + 1.200 = ₳ 3.600. A dedução economizou ₳ 1.200 (20% de 6.000, a marginal).",
+     "en": "Worked example: 0 + 2,400 + 1,200 = ₳ 3,600. The deduction saved ₳ 1,200 (20% of 6,000, the marginal rate)."
+    }
+   ],
+   "regra": {
+    "pt": "Dedução diminui a base; ela economiza imposto na alíquota marginal.",
+    "en": "A deduction lowers the base; it saves tax at the marginal rate."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "teo",
+  "pergunta": [
+   {
+    "pt": "Eu tive **₳ 30.000** de renda no ano, como autônomo.",
+    "en": "I had **₳ 30,000** of income this year, self-employed."
+   }
+  ],
+  "resposta": {
+   "tipo": "numero",
+   "pergunta": {
+    "pt": "Quanto Téo paga de imposto, pela tabela do porto?",
+    "en": "How much tax does Téo pay, by the harbour table?"
+   },
+   "valor": 600,
+   "tol": 0.5,
+   "unidade": {
+    "pt": "₳",
+    "en": "₳"
+   },
+   "casas": 0,
+   "erros": [
+    {
+     "valor": 3000,
+     "fb": {
+      "pt": "10% sobre tudo não: os primeiros ₳ 24.000 são isentos.",
+      "en": "Not 10% of everything: the first ₳ 24,000 is exempt."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "Até ₳ 24.000: isento.",
+    "en": "Up to ₳ 24,000: exempt."
+   },
+   {
+    "pt": "O que passa disso paga 10%.",
+    "en": "What's above that pays 10%."
+   },
+   {
+    "pt": "Exemplo resolvido: (30.000 − 24.000) × 10% = ₳ 600. Efetiva de 2%.",
+    "en": "Worked example: (30,000 − 24,000) × 10% = ₳ 600. A 2% effective rate."
+   }
+  ],
+  "regra": {
+   "pt": "Calcule fatia por fatia, sempre começando da faixa isenta.",
+   "en": "Work slice by slice, always starting from the exempt bracket."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "nara",
+   "pergunta": {
+    "pt": "Alíquota efetiva é…",
+    "en": "The effective rate is…"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "a alíquota da faixa mais alta",
+       "en": "the highest bracket's rate"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Essa é a marginal.",
+       "en": "That's the marginal rate."
+      }
+     },
+     {
+      "texto": {
+       "pt": "o imposto total dividido pela renda",
+       "en": "total tax divided by income"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso.",
+       "en": "Right."
+      }
+     },
+     {
+      "texto": {
+       "pt": "sempre 20%",
+       "en": "always 20%"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Depende da renda.",
+       "en": "It depends on income."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "No imposto por faixas, cada fatia da renda paga a sua alíquota. Marginal é a da última faixa; efetiva é imposto ÷ renda. Subir de faixa nunca diminui a renda depois do imposto. Dedução diminui a base e economiza na alíquota marginal.",
+  "en": "In a bracket tax, each slice of income pays its own rate. Marginal is the last bracket's; effective is tax ÷ income. Moving up a bracket never lowers after-tax income. A deduction lowers the base and saves at the marginal rate."
+ }
+}

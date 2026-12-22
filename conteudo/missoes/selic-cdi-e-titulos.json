@@ -1,0 +1,568 @@
+{
+ "id": "selic-cdi-e-titulos",
+ "mundo": "10",
+ "quem": "nara",
+ "titulo": {
+  "pt": "Selic, CDI e títulos",
+  "en": "Selic, CDI and bonds"
+ },
+ "seo": {
+  "slug": "selic-cdi-tesouro-direto-poupanca-e-fgc",
+  "titulo": {
+   "pt": "Selic, CDI, Tesouro Direto, poupança e FGC: aula grátis de investimentos no Brasil",
+   "en": "Selic, CDI, Treasury bonds, savings and FGC: free lesson on investing in Brazil"
+  },
+  "descricao": {
+   "pt": "Entenda a Selic, o CDI, o Tesouro Direto, a regra da poupança e o que o FGC cobre, com fontes oficiais e data. Aula grátis de educação financeira, sem recomendação.",
+   "en": "Understand the Selic rate, CDI, Treasury bonds, the savings account rule and what the FGC covers, with official sources and dates. Free lesson, no advice."
+  }
+ },
+ "abertura": {
+  "pt": "Nara recebeu uma carta da prima que mora no **Brasil**. A prima ouviu falar de \"Selic\", \"CDI\", \"Tesouro\" e \"FGC\" e quer entender. Penguin e Nara saem de Porto Austral por um mundo: **aqui as regras são reais, do Brasil**, e o dinheiro é o real (R$).",
+  "en": "Nara got a letter from her cousin who lives in **Brazil**. The cousin has heard of \"Selic\", \"CDI\", \"Tesouro\" and \"FGC\" and wants to understand. Penguin and Nara leave Porto Austral for one world: **here the rules are real, from Brazil**, and the money is the real (R$)."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Neste mundo as **regras** são as do Brasil, conferidas em dezembro de 2026; as **taxas** dos exemplos são hipotéticas, porque mudam o tempo todo. Antes de usar qualquer número, procure o valor atual e a data na fonte oficial.",
+    "en": "In this world the **rules** are Brazil's, checked in December 2026; the example **rates** are hypothetical, because they change all the time. Before using any number, look up the current value and its date at the official source."
+   },
+   {
+    "pt": "A **Selic** é a taxa básica de juros do Brasil, definida pelo Copom do Banco Central. O **CDI**, taxa dos empréstimos entre bancos, anda colado nela. Muitos investimentos rendem \"x% do CDI\".",
+    "en": "The **Selic** is Brazil's base interest rate, set by the Central Bank's Copom committee. The **CDI**, the rate for loans between banks, tracks it closely. Many investments pay \"x% of CDI\"."
+   },
+   {
+    "pt": "Fontes oficiais (conferidas em dezembro de 2026): Banco Central do Brasil (bcb.gov.br), Tesouro Direto (tesourodireto.com.br), Fundo Garantidor de Créditos (fgc.org.br), Caixa (FGTS), INSS (gov.br/inss) e Receita Federal (gov.br/receitafederal). Regras mudam: confira sempre a data.",
+    "en": "Official sources (checked in December 2026): Central Bank of Brazil (bcb.gov.br), Tesouro Direto (tesourodireto.com.br), the Credit Guarantee Fund (fgc.org.br), Caixa (FGTS), INSS (gov.br/inss) and the Federal Revenue (gov.br/receitafederal). Rules change: always check the date."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Selic",
+     "en": "Selic"
+    },
+    "def": {
+     "pt": "Taxa básica de juros do Brasil, definida pelo Copom (Banco Central) em reuniões ao longo do ano. Influencia todas as outras taxas.",
+     "en": "Brazil's base interest rate, set by the Copom (Central Bank) at meetings through the year. It influences every other rate."
+    },
+    "dia": {
+     "pt": "Selic alta: crédito mais caro e renda fixa rendendo mais.",
+     "en": "High Selic: pricier credit and fixed income earning more."
+    }
+   },
+   {
+    "termo": {
+     "pt": "CDI",
+     "en": "CDI"
+    },
+    "def": {
+     "pt": "Taxa média dos empréstimos de um dia entre bancos; fica muito perto da Selic. É a referência de CDBs e fundos.",
+     "en": "The average rate on overnight loans between banks; it stays very close to Selic. It's the benchmark for CDBs and funds."
+    },
+    "dia": {
+     "pt": "CDB que paga 100% do CDI.",
+     "en": "A CDB paying 100% of CDI."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Tesouro Direto",
+     "en": "Tesouro Direto"
+    },
+    "def": {
+     "pt": "Programa para pessoas comprarem títulos públicos federais pela internet: Tesouro Selic, Prefixado e IPCA+.",
+     "en": "A programme for individuals to buy federal government bonds online: Tesouro Selic, Prefixed and IPCA+."
+    },
+    "dia": {
+     "pt": "Tesouro Selic: acompanha a Selic, com liquidez diária.",
+     "en": "Tesouro Selic: tracks Selic, with daily liquidity."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Suponha CDI de 10% ao ano. Um CDB paga 100% do CDI e outro, 90% do CDI.",
+    "en": "Suppose CDI is 10% a year. One CDB pays 100% of CDI and another, 90% of CDI."
+   },
+   "passos": [
+    {
+     "pt": "100% do CDI: **10% ao ano** (antes do imposto).",
+     "en": "100% of CDI: **10% a year** (before tax)."
+    },
+    {
+     "pt": "90% do CDI: 0,9 × 10% = **9% ao ano**.",
+     "en": "90% of CDI: 0.9 × 10% = **9% a year**."
+    }
+   ],
+   "conclusao": {
+    "pt": "\"% do CDI\" é uma fração do CDI, que muda quando a Selic muda.",
+    "en": "\"% of CDI\" is a fraction of CDI, which changes when Selic changes."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Quem define a Selic no Brasil?",
+    "en": "Who sets the Selic rate in Brazil?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Cada banco, para os seus clientes",
+      "en": "Each bank, for its customers"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Os bancos definem as próprias taxas; a Selic é a básica.",
+      "en": "Banks set their own rates; Selic is the base one."
+     }
+    },
+    {
+     "texto": {
+      "pt": "O Copom, do Banco Central",
+      "en": "The Copom, at the Central Bank"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: o Comitê de Política Monetária.",
+      "en": "Right: the Monetary Policy Committee."
+     }
+    },
+    {
+     "texto": {
+      "pt": "A bolsa de valores",
+      "en": "The stock exchange"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "A bolsa não define juros básicos.",
+      "en": "The stock exchange doesn't set base rates."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "A prima recebeu uma oferta de CDB que paga **110% do CDI**. Suponha um CDI de **10% ao ano**.",
+     "en": "The cousin got a CDB offer paying **110% of CDI**. Suppose CDI is **10% a year**."
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "pergunta": {
+     "pt": "Quanto esse CDB rende por ano, antes do imposto, em %?",
+     "en": "How much does this CDB earn a year, before tax, in %?"
+    },
+    "valor": 11,
+    "tol": 0.05,
+    "unidade": {
+     "pt": "% ao ano",
+     "en": "% a year"
+    },
+    "casas": 1,
+    "erros": [
+     {
+      "valor": 110,
+      "fb": {
+       "pt": "110% é do CDI, não do dinheiro: 1,1 × 10%.",
+       "en": "110% is of CDI, not of the money: 1.1 × 10%."
+      }
+     },
+     {
+      "valor": 20,
+      "fb": {
+       "pt": "Não se soma: 110% do CDI é o CDI vezes 1,1.",
+       "en": "You don't add: 110% of CDI is CDI times 1.1."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "x% do CDI = x/100 × CDI.",
+     "en": "x% of CDI = x/100 × CDI."
+    },
+    {
+     "pt": "1,1 × 10 = ?",
+     "en": "1.1 × 10 = ?"
+    },
+    {
+     "pt": "Exemplo resolvido: 1,1 × 10% = 11% ao ano, antes do imposto de renda.",
+     "en": "Worked example: 1.1 × 10% = 11% a year, before income tax."
+    }
+   ],
+   "regra": {
+    "pt": "Rendimento em \"% do CDI\" = percentual × CDI. Se a Selic muda, o CDI e o rendimento mudam junto.",
+    "en": "Return in \"% of CDI\" = percentage × CDI. If Selic changes, CDI and the return change with it."
+   }
+  },
+  {
+   "quem": "penguin",
+   "pergunta": [
+    {
+     "pt": "A prima quer comparar a **poupança** com o **Tesouro Selic** para R$ 10.000 por 5 anos. Pela regra da poupança, com a Selic acima de 8,5% ao ano ela rende **0,5% ao mês + TR**. Suponha Selic de **10% ao ano** e TR perto de zero.",
+     "en": "The cousin wants to compare the **savings account** with **Tesouro Selic** for R$ 10,000 over 5 years. By the savings rule, with Selic above 8.5% a year it earns **0.5% a month + TR**. Suppose Selic of **10% a year** and TR near zero."
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Depois do imposto de renda, qual termina maior em 5 anos, nesse cenário?",
+     "en": "After income tax, which ends higher in 5 years, in this scenario?"
+    },
+    "opcoes": [
+     {
+      "pt": "a poupança, porque é isenta de IR",
+      "en": "savings, because it's income-tax free"
+     },
+     {
+      "pt": "o Tesouro Selic, mesmo pagando IR",
+      "en": "Tesouro Selic, even paying income tax"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "O título chega a R$ 16.105 antes do IR; tirando 15% do ganho, R$ 15.189. A poupança, isenta, chega a R$ 13.489.",
+     "en": "The bond reaches R$ 16,105 before tax; taking 15% of the gain, R$ 15,189. Savings, tax-free, reach R$ 13,489."
+    }
+   },
+   "bancada": {
+    "tipo": "juros",
+    "moeda": "R$",
+    "titulo": {
+     "pt": "Poupança × Tesouro Selic (cenário hipotético)",
+     "en": "Savings × Tesouro Selic (hypothetical scenario)"
+    },
+    "taxa": 0.1,
+    "periodos": 5,
+    "principal": 10000,
+    "controles": [],
+    "series": [
+     {
+      "nome": {
+       "pt": "Tesouro Selic (10% ao ano, antes do IR)",
+       "en": "Tesouro Selic (10% a year, before tax)"
+      },
+      "tipo": "composto"
+     },
+     {
+      "nome": {
+       "pt": "Poupança (0,5% ao mês, isenta)",
+       "en": "Savings (0.5% a month, tax-free)"
+      },
+      "tipo": "composto",
+      "taxa": 0.0616778
+     }
+    ],
+    "instrucao": {
+     "pt": "Compare os dois saldos. O do título ainda paga imposto de renda no resgate.",
+     "en": "Compare the two balances. The bond's still pays income tax on withdrawal."
+    }
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Com IR de 15% sobre o ganho do título (prazo acima de 2 anos), quanto sobra em cada um?",
+     "en": "With 15% income tax on the bond's gain (term over 2 years), what's left in each?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Título R$ 15.189; poupança R$ 13.489",
+       "en": "Bond R$ 15,189; savings R$ 13,489"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: ganho de 6.105 × 0,85 = 5.189. Nesse cenário, o título ganha mesmo com IR.",
+       "en": "Right: a 6,105 gain × 0.85 = 5,189. In this scenario, the bond wins even after tax."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Título R$ 13.689; poupança R$ 13.489",
+       "en": "Bond R$ 13,689; savings R$ 13,489"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Você tirou 15% do saldo inteiro. O IR é só sobre o ganho.",
+       "en": "You took 15% of the whole balance. Tax is only on the gain."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Iguais, porque o IR compensa",
+       "en": "The same, because tax evens it out"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Nesse cenário, a diferença passa de R$ 1.700.",
+       "en": "In this scenario, the gap is over R$ 1,700."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "O IR incide só sobre o ganho, não sobre o valor aplicado.",
+     "en": "Tax applies only to the gain, not to the amount invested."
+    },
+    {
+     "pt": "Ganho do título: 16.105 − 10.000 = 6.105. Tire 15%.",
+     "en": "The bond's gain: 16,105 − 10,000 = 6,105. Take off 15%."
+    },
+    {
+     "pt": "Exemplo resolvido: 6.105 × 0,85 = 5.189 → R$ 15.189, contra R$ 13.489 da poupança.",
+     "en": "Worked example: 6,105 × 0.85 = 5,189 → R$ 15,189, against R$ 13,489 for savings."
+    }
+   ],
+   "concluir": {
+    "pt": "Com Selic mais baixa, a conta muda: a regra da poupança troca de faixa e as taxas mudam. Refaça com os números do dia.",
+    "en": "With a lower Selic, the sum changes: the savings rule switches band and rates change. Redo it with the day's numbers."
+   },
+   "regra": {
+    "pt": "Compare investimentos depois do imposto e com as taxas do dia; isenção sozinha não decide.",
+    "en": "Compare investments after tax and at the day's rates; a tax exemption alone doesn't decide."
+   }
+  },
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "A prima quer saber o que o **FGC** (Fundo Garantidor de Créditos) protege. A regra: depósitos e alguns títulos bancários, até **R$ 250 mil por CPF por instituição**, com teto de **R$ 1 milhão a cada 4 anos**.",
+     "en": "The cousin wants to know what the **FGC** (Credit Guarantee Fund) protects. The rule: deposits and some bank securities, up to **R$ 250k per taxpayer per institution**, capped at **R$ 1 million every 4 years**."
+    }
+   ],
+   "bancada": {
+    "tipo": "classificar",
+    "titulo": {
+     "pt": "Coberto pelo FGC?",
+     "en": "Covered by the FGC?"
+    },
+    "legenda": {
+     "pt": "Regras do FGC conferidas em dezembro de 2026 (fgc.org.br).",
+     "en": "FGC rules checked in December 2026 (fgc.org.br)."
+    },
+    "categorias": [
+     {
+      "id": "sim",
+      "texto": {
+       "pt": "Coberto pelo FGC",
+       "en": "FGC-covered"
+      }
+     },
+     {
+      "id": "nao",
+      "texto": {
+       "pt": "Não coberto pelo FGC",
+       "en": "Not FGC-covered"
+      }
+     }
+    ],
+    "itens": [
+     {
+      "texto": {
+       "pt": "Poupança",
+       "en": "Savings account"
+      },
+      "certa": "sim"
+     },
+     {
+      "texto": {
+       "pt": "CDB",
+       "en": "CDB (bank deposit certificate)"
+      },
+      "certa": "sim"
+     },
+     {
+      "texto": {
+       "pt": "LCI e LCA",
+       "en": "LCI and LCA (real estate and agribusiness notes)"
+      },
+      "certa": "sim"
+     },
+     {
+      "texto": {
+       "pt": "Títulos do Tesouro Direto",
+       "en": "Tesouro Direto bonds"
+      },
+      "certa": "nao",
+      "fb": {
+       "pt": "Não é o FGC que garante: o devedor é o próprio governo federal (Tesouro Nacional).",
+       "en": "The FGC doesn't guarantee them: the debtor is the federal government itself (National Treasury)."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Ações",
+       "en": "Shares"
+      },
+      "certa": "nao",
+      "fb": {
+       "pt": "Ação é ser sócio de uma empresa: não há garantia de depósito.",
+       "en": "A share is owning part of a company: there's no deposit guarantee."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Cotas de fundos de investimento",
+       "en": "Investment fund units"
+      },
+      "certa": "nao",
+      "fb": {
+       "pt": "Fundos não têm cobertura do FGC; o risco é o dos ativos do fundo.",
+       "en": "Funds have no FGC cover; the risk is that of the fund's assets."
+      }
+     }
+    ],
+    "instrucao": {
+     "pt": "Separe e confira.",
+     "en": "Sort them, then check."
+    }
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "O FGC cobre depósitos e títulos emitidos por bancos.",
+     "en": "The FGC covers deposits and securities issued by banks."
+    },
+    {
+     "pt": "Tesouro Direto é dívida do governo; ações e fundos não são depósitos.",
+     "en": "Tesouro Direto is government debt; shares and funds aren't deposits."
+    },
+    {
+     "pt": "Exemplo resolvido: coberto = poupança, CDB, LCI e LCA. Não coberto = Tesouro Direto (garantido pelo Tesouro Nacional), ações e fundos.",
+     "en": "Worked example: covered = savings, CDB, LCI and LCA. Not covered = Tesouro Direto (backed by the National Treasury), shares and funds."
+    }
+   ],
+   "regra": {
+    "pt": "No Brasil, o FGC cobre depósitos e títulos bancários até R$ 250 mil por CPF por instituição (teto de R$ 1 milhão a cada 4 anos). Confira a regra atual em fgc.org.br.",
+    "en": "In Brazil, the FGC covers deposits and bank securities up to R$ 250k per taxpayer per institution (R$ 1 million cap every 4 years). Check the current rule at fgc.org.br."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "penguin",
+  "pergunta": [
+   {
+    "pt": "Num ano hipotético, a Selic sai de **8% para 12% ao ano**. A prima quer saber o que muda na poupança.",
+    "en": "In a hypothetical year, Selic goes from **8% to 12% a year**. The cousin wants to know what changes in savings."
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "pergunta": {
+    "pt": "Pela regra da poupança, com a Selic acima de 8,5% ao ano, ela passa a render…",
+    "en": "By the savings rule, with Selic above 8.5% a year, it earns…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "70% da Selic + TR",
+      "en": "70% of Selic + TR"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Essa é a regra para Selic até 8,5% ao ano (o caso dos 8%).",
+      "en": "That's the rule for Selic up to 8.5% a year (the 8% case)."
+     }
+    },
+    {
+     "texto": {
+      "pt": "0,5% ao mês + TR",
+      "en": "0.5% a month + TR"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: acima de 8,5%, a poupança fica em 0,5% ao mês mais a TR.",
+      "en": "Right: above 8.5%, savings sit at 0.5% a month plus TR."
+     }
+    },
+    {
+     "texto": {
+      "pt": "12% ao ano, igual à Selic",
+      "en": "12% a year, the same as Selic"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "A poupança nunca acompanha a Selic inteira.",
+      "en": "Savings never track the full Selic."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "A regra tem duas faixas, separadas em 8,5% ao ano de Selic.",
+    "en": "The rule has two bands, split at 8.5% a year of Selic."
+   },
+   {
+    "pt": "12% está acima ou abaixo de 8,5%?",
+    "en": "Is 12% above or below 8.5%?"
+   },
+   {
+    "pt": "Exemplo resolvido: Selic 8% → 70% × 8% = 5,6% ao ano + TR. Selic 12% → 0,5% ao mês + TR (≈ 6,17% ao ano).",
+    "en": "Worked example: Selic 8% → 70% × 8% = 5.6% a year + TR. Selic 12% → 0.5% a month + TR (≈ 6.17% a year)."
+   }
+  ],
+  "regra": {
+   "pt": "Poupança no Brasil: Selic até 8,5% ao ano → 70% da Selic + TR; acima → 0,5% ao mês + TR (fonte: Banco Central).",
+   "en": "Savings in Brazil: Selic up to 8.5% a year → 70% of Selic + TR; above → 0.5% a month + TR (source: Central Bank)."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "nara",
+   "pergunta": {
+    "pt": "O CDI costuma andar…",
+    "en": "CDI usually moves…"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "muito perto da Selic",
+       "en": "very close to Selic"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: por isso \"% do CDI\" acompanha a Selic.",
+       "en": "Right: that's why \"% of CDI\" tracks Selic."
+      }
+     },
+     {
+      "texto": {
+       "pt": "perto da inflação",
+       "en": "close to inflation"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Quem segue a inflação são os títulos IPCA+.",
+       "en": "IPCA+ bonds are the ones that follow inflation."
+      }
+     },
+     {
+      "texto": {
+       "pt": "sem relação com juros",
+       "en": "with no link to interest rates"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "O CDI é uma taxa de juros entre bancos.",
+       "en": "CDI is an interest rate between banks."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "No Brasil, a Selic é a taxa básica (Copom/Banco Central) e o CDI anda colado nela; \"% do CDI\" = percentual × CDI. Poupança: Selic até 8,5% → 70% da Selic + TR; acima → 0,5% ao mês + TR, isenta de IR para pessoas físicas. FGC: até R$ 250 mil por CPF por instituição (teto de R$ 1 milhão a cada 4 anos); Tesouro Direto é garantido pelo Tesouro Nacional. Compare sempre depois do imposto e com a data da fonte.",
+  "en": "In Brazil, Selic is the base rate (Copom/Central Bank) and CDI tracks it; \"% of CDI\" = percentage × CDI. Savings: Selic up to 8.5% → 70% of Selic + TR; above → 0.5% a month + TR, income-tax free for individuals. FGC: up to R$ 250k per taxpayer per institution (R$ 1 million cap every 4 years); Tesouro Direto is backed by the National Treasury. Always compare after tax and with the source's date."
+ }
+}

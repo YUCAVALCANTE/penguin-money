@@ -410,6 +410,67 @@
     "pt": "Se o pagamento não passa dos juros do mês, a dívida nunca acaba.",
     "en": "If the payment doesn't exceed the month's interest, the debt never ends."
    }
+  },
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "**Desafio do Ato I.** Penguin recebeu um **aumento**: a renda líquida foi de ₳ 2.100 para **₳ 2.400**. No mesmo mês, a Loja Farol oferece uma TV \"imperdível\": **₳ 1.800 em 18 × ₳ 140, sem entrada**. Penguin ainda está juntando para o curso de mergulho e a reserva está pela metade.",
+     "en": "**Act I challenge.** Penguin got a **raise**: take-home pay went from ₳ 2,100 to **₳ 2,400**. The same month, the Lighthouse Store offers an \"unmissable\" TV: **₳ 1,800 in 18 × ₳ 140, no down payment**. Penguin is still saving for the diving course and the fund is half full."
+    }
+   ],
+   "resposta": {
+    "tipo": "explicar",
+    "titulo": {
+     "pt": "Desafio do Ato I: o aumento e a oferta",
+     "en": "Act I challenge: the raise and the offer"
+    },
+    "minimo": 140,
+    "pergunta": {
+     "pt": "O que Penguin faz com os ₳ 300 a mais e com a oferta da TV? Refaça o orçamento, diga quanto vai para a reserva e para a meta e avalie a oferta pelo **custo total**. **Explique o porquê** de cada escolha.",
+     "en": "What does Penguin do with the extra ₳ 300 and with the TV offer? Redo the budget, say how much goes to the fund and the goal and assess the offer by its **total cost**. **Explain why** for each choice."
+    },
+    "criterios": [
+     {
+      "pt": "diz para onde vão os ₳ 300 a mais (reserva, meta, desejos) e por quê",
+      "en": "says where the extra ₳ 300 goes (fund, goal, wants) and why"
+     },
+     {
+      "pt": "calcula o custo total da TV parcelada e compara com o preço à vista",
+      "en": "works out the TV's total cost in instalments and compares it with the cash price"
+     },
+     {
+      "pt": "verifica se a parcela cabe no orçamento sem tirar a reserva",
+      "en": "checks whether the payment fits the budget without taking from the fund"
+     },
+     {
+      "pt": "chega a uma decisão e justifica",
+      "en": "reaches a decision and justifies it"
+     }
+    ],
+    "modelo": {
+     "pt": "Os ₳ 300 a mais não viram gasto automático: ₳ 150 completam a reserva mais rápido, ₳ 100 aceleram o curso e ₳ 50 vão para lazer, porque o orçamento não é proibir. A TV parcelada custa 18 × 140 = ₳ 2.520, ₳ 720 a mais que à vista (40%), e prende ₳ 140 por mês por um ano e meio, atrasando curso e reserva. Penguin recusa agora; se ainda quiser a TV, junta e compra à vista depois que a reserva estiver completa.",
+     "en": "The extra ₳ 300 doesn't become automatic spending: ₳ 150 fills the fund faster, ₳ 100 speeds up the course and ₳ 50 goes to fun, because a budget isn't banning. The TV in instalments costs 18 × 140 = ₳ 2,520, ₳ 720 more than cash (40%), and locks ₳ 140 a month for a year and a half, delaying course and fund. Penguin says no for now; if he still wants the TV, he saves and pays cash once the fund is full."
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Use o que viu nos mundos 01 a 04: orçamento, reserva, meta e custo total.",
+     "en": "Use what you saw in worlds 01 to 04: budget, fund, goal and total cost."
+    },
+    {
+     "pt": "Custo total da TV: parcelas × valor. Compare com ₳ 1.800.",
+     "en": "The TV's total cost: payments × amount. Compare with ₳ 1,800."
+    },
+    {
+     "pt": "Exemplo resolvido: \"₳ 150 para a reserva, ₳ 100 para o curso, ₳ 50 para lazer. TV: 18 × 140 = ₳ 2.520, ₳ 720 a mais; recuso por agora porque atrasaria a reserva.\"",
+     "en": "Worked example: \"₳ 150 to the fund, ₳ 100 to the course, ₳ 50 to fun. TV: 18 × 140 = ₳ 2,520, ₳ 720 more; I say no for now because it would delay the fund.\""
+    }
+   ],
+   "regra": {
+    "pt": "Aumento de renda: decida antes para onde vai. Oferta: custo total e se cabe sem tirar a reserva.",
+    "en": "A pay rise: decide in advance where it goes. An offer: total cost and whether it fits without taking from the fund."
+   }
   }
  ],
  "transferencia": {

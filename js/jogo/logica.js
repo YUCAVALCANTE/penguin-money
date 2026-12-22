@@ -10,12 +10,12 @@ export function fmt(x, casas = 1, lang = 'pt') {
   return lang === 'en' ? s : s.replace('.', ',');
 }
 // ₳ 1.234,50 (PT) e ₳1,234.50 (EN); sem centavos quando o valor é inteiro
-export function moeda(x, lang = 'pt', casas = null) {
+export function moeda(x, lang = 'pt', casas = null, simb = '₳') {
   if (x == null || Number.isNaN(x)) return '—';
   if (!Number.isFinite(x)) return '∞';
   const c = casas ?? (Math.abs(x - Math.round(x)) < 0.005 ? 0 : 2);
   const n = Math.abs(x).toLocaleString(lang === 'en' ? 'en-US' : 'pt-BR', { minimumFractionDigits: c, maximumFractionDigits: c });
-  return `${x < 0 ? '−' : ''}₳${lang === 'en' ? '' : ' '}${n}`;
+  return `${x < 0 ? '−' : ''}${simb}${lang === 'en' ? '' : ' '}${n}`;
 }
 export const pct = (x, lang = 'pt', casas = 1) => `${fmt(x * 100, casas, lang)}%`;
 // Lê um número digitado em PT ou EN ("12,5", "12.5", "1.200", "1,200.50", "₳ 300")
@@ -145,6 +145,33 @@ export function quitar(saldo0, i, pagamento, limite = 600) {
   }
   if (saldo > 0.005) return { meses: Infinity, pago: Infinity, juros: Infinity, linha, nunca: true };
   return { meses, pago: r2(pago), juros: r2(pago - saldo0), linha, nunca: false };
+}
+
+// ---------- carteira (risco e diversificação) ----------
+// ativos: [{ id, retornos: [retorno em cada cenário] }]; aloc: { id: % (0 a 100) }. Retorno da carteira por cenário.
+export function carteira(ativos, aloc, ncen) {
+  const somaP = soma(ativos.map(a => aloc[a.id] || 0));
+  const ret = Array.from({ length: ncen }, (_, k) => soma(ativos.map(a => (aloc[a.id] || 0) / 100 * a.retornos[k])));
+  const st = { soma: Math.round(somaP), pior: Math.min(...ret), melhor: Math.max(...ret), media: soma(ret) / ncen };
+  st.amplitude = st.melhor - st.pior;
+  ret.forEach((r, k) => { st[`cen:${k}`] = r; });
+  for (const a of ativos) st[`pct:${a.id}`] = aloc[a.id] || 0;
+  return st;
+}
+
+// ---------- imposto por faixas ----------
+// faixas: [{ ate (limite de cima; null na última), aliquota }] em ordem. Cada fatia da base paga a alíquota da sua faixa.
+export function impostoFaixas(base, faixas) {
+  let de = 0, total = 0, marginal = 0;
+  const fatias = faixas.map(fx => {
+    const ate = fx.ate ?? Infinity;
+    const fatia = Math.max(0, Math.min(base, ate) - de);
+    const imp = fatia * fx.aliquota;
+    if (fatia > 0) marginal = fx.aliquota;
+    total += imp; de = ate;
+    return { fatia: r2(fatia), imposto: r2(imp), aliquota: fx.aliquota };
+  });
+  return { fatias, imposto: r2(total), efetiva: base ? total / base : 0, marginal, base };
 }
 
 // ---------- metas das bancadas ----------

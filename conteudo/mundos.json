@@ -64,6 +64,166 @@
     "duas-ofertas",
     "o-minimo-do-cartao"
    ]
+  },
+  {
+   "numero": "05",
+   "nome": "Inflation",
+   "tema": {
+    "pt": "Poder de compra e taxas reais",
+    "en": "Purchasing power and real rates"
+   },
+   "resumo": {
+    "pt": "Medir a inflação, calcular o rendimento real e corrigir metas pelo preço de amanhã.",
+    "en": "Measure inflation, work out the real return and adjust goals to tomorrow's prices."
+   },
+   "missoes": [
+    "o-peixe-mais-caro",
+    "a-cesta-de-cada-um"
+   ]
+  },
+  {
+   "numero": "06",
+   "nome": "Debt",
+   "tema": {
+    "pt": "Renegociação e prioridades",
+    "en": "Renegotiation and priorities"
+   },
+   "resumo": {
+    "pt": "Montar o mapa das dívidas, escolher entre avalanche e bola de neve e renegociar sem cair em armadilhas.",
+    "en": "Build the debt map, choose between avalanche and snowball and renegotiate without falling into traps."
+   },
+   "missoes": [
+    "o-mapa-das-dividas",
+    "a-conversa-com-o-credor"
+   ]
+  },
+  {
+   "numero": "07",
+   "nome": "Protection",
+   "tema": {
+    "pt": "Seguros, golpes e direitos",
+    "en": "Insurance, scams and rights"
+   },
+   "resumo": {
+    "pt": "Reconhecer golpes, entender por que pirâmides quebram e decidir quando um seguro protege de verdade.",
+    "en": "Spot scams, understand why pyramids collapse and decide when insurance really protects you."
+   },
+   "missoes": [
+    "a-onda-de-golpes",
+    "o-seguro-do-barco"
+   ]
+  },
+  {
+   "numero": "08",
+   "nome": "Saving",
+   "tema": {
+    "pt": "Poupança e liquidez",
+    "en": "Savings and liquidity"
+   },
+   "resumo": {
+    "pt": "Separar reserva, metas e longo prazo, pesar liquidez, segurança e rendimento e conhecer os limites da garantia.",
+    "en": "Split fund, goals and long term, weigh liquidity, safety and return and know the guarantee's limits."
+   },
+   "missoes": [
+    "tres-potes",
+    "a-garantia-do-deposito"
+   ]
+  },
+  {
+   "numero": "09",
+   "nome": "Investment",
+   "tema": {
+    "pt": "Risco, retorno e diversificação",
+    "en": "Risk, return and diversification"
+   },
+   "resumo": {
+    "pt": "Comparar renda fixa e variável, diversificar uma carteira fictícia e pesar custos, prazo e perfil.",
+    "en": "Compare fixed and variable income, diversify a fictional portfolio and weigh costs, horizon and profile."
+   },
+   "missoes": [
+    "risco-e-retorno",
+    "custos-e-prazo"
+   ]
+  },
+  {
+   "numero": "10",
+   "nome": "Brazil",
+   "tema": {
+    "pt": "Selic, CDI, títulos, FGTS e previdência",
+    "en": "Selic, CDI, bonds, FGTS and pension"
+   },
+   "resumo": {
+    "pt": "Entender as regras reais do Brasil (Selic, CDI, poupança, FGC, FGTS, INSS, PGBL e VGBL) com fonte e data.",
+    "en": "Understand Brazil's real rules (Selic, CDI, savings, FGC, FGTS, INSS, PGBL and VGBL) with source and date."
+   },
+   "missoes": [
+    "selic-cdi-e-titulos",
+    "fgts-inss-e-previdencia"
+   ]
+  },
+  {
+   "numero": "11",
+   "nome": "Global",
+   "tema": {
+    "pt": "Instrumentos, moedas e regras internacionais",
+    "en": "Instruments, currencies and international rules"
+   },
+   "resumo": {
+    "pt": "Converter moedas, medir o spread e o risco cambial e separar as regras de cada país.",
+    "en": "Convert currencies, measure the spread and currency risk and keep each country's rules apart."
+   },
+   "missoes": [
+    "cambio-e-spread",
+    "regras-de-outro-pais"
+   ]
+  },
+  {
+   "numero": "12",
+   "nome": "Tax",
+   "tema": {
+    "pt": "Tributação e vigência",
+    "en": "Taxes and validity"
+   },
+   "resumo": {
+    "pt": "Calcular imposto por faixas, entender marginal e efetiva e checar se uma regra ainda vale.",
+    "en": "Work out bracket taxes, understand marginal and effective rates and check whether a rule still applies."
+   },
+   "missoes": [
+    "a-primeira-declaracao",
+    "a-regra-ainda-vale"
+   ]
+  },
+  {
+   "numero": "13",
+   "nome": "Retirement",
+   "tema": {
+    "pt": "Planejamento previdenciário",
+    "en": "Retirement planning"
+   },
+   "resumo": {
+    "pt": "Calcular quanto juntar além da previdência pública e testar o plano contra cenários piores e uma vida longa.",
+    "en": "Work out how much to build beyond the public pension and test the plan against worse scenarios and a long life."
+   },
+   "missoes": [
+    "quanto-juntar",
+    "o-plano-resiste"
+   ]
+  },
+  {
+   "numero": "14",
+   "nome": "Decisions",
+   "tema": {
+    "pt": "Comportamento, cenários e projeto final",
+    "en": "Behaviour, scenarios and final project"
+   },
+   "resumo": {
+    "pt": "Reconhecer os vieses, planejar com cenários e entregar o projeto final: o plano de 12 meses de Penguin.",
+    "en": "Spot the biases, plan with scenarios and deliver the final project: Penguin's 12-month plan."
+   },
+   "missoes": [
+    "os-vieses",
+    "o-plano-de-12-meses"
+   ]
   }
  ],
  "atos": [
@@ -134,86 +294,5 @@
    ]
   }
  ],
- "futuros": [
-  {
-   "numero": "05",
-   "nome": "Inflation",
-   "tema": {
-    "pt": "Poder de compra e taxas reais",
-    "en": "Purchasing power and real rates"
-   }
-  },
-  {
-   "numero": "06",
-   "nome": "Debt",
-   "tema": {
-    "pt": "Renegociação e prioridades",
-    "en": "Renegotiation and priorities"
-   }
-  },
-  {
-   "numero": "07",
-   "nome": "Protection",
-   "tema": {
-    "pt": "Seguros, golpes e direitos",
-    "en": "Insurance, scams and rights"
-   }
-  },
-  {
-   "numero": "08",
-   "nome": "Saving",
-   "tema": {
-    "pt": "Poupança e liquidez",
-    "en": "Savings and liquidity"
-   }
-  },
-  {
-   "numero": "09",
-   "nome": "Investment",
-   "tema": {
-    "pt": "Risco, retorno e diversificação",
-    "en": "Risk, return and diversification"
-   }
-  },
-  {
-   "numero": "10",
-   "nome": "Brazil",
-   "tema": {
-    "pt": "Selic, CDI, títulos, FGTS e previdência",
-    "en": "Selic, CDI, bonds, FGTS and pension"
-   }
-  },
-  {
-   "numero": "11",
-   "nome": "Global",
-   "tema": {
-    "pt": "Instrumentos, moedas e regras internacionais",
-    "en": "Instruments, currencies and international rules"
-   }
-  },
-  {
-   "numero": "12",
-   "nome": "Tax",
-   "tema": {
-    "pt": "Tributação e vigência",
-    "en": "Taxes and validity"
-   }
-  },
-  {
-   "numero": "13",
-   "nome": "Retirement",
-   "tema": {
-    "pt": "Planejamento previdenciário",
-    "en": "Retirement planning"
-   }
-  },
-  {
-   "numero": "14",
-   "nome": "Decisions",
-   "tema": {
-    "pt": "Comportamento, cenários e projeto final",
-    "en": "Behaviour, scenarios and final project"
-   }
-  }
- ]
+ "futuros": []
 }

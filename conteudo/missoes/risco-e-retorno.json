@@ -1,0 +1,636 @@
+{
+ "id": "risco-e-retorno",
+ "mundo": "09",
+ "quem": "nara",
+ "titulo": {
+  "pt": "Risco e retorno",
+  "en": "Risk and return"
+ },
+ "seo": {
+  "slug": "risco-retorno-e-diversificacao",
+  "titulo": {
+   "pt": "Risco, retorno e diversificação: aula grátis de investimentos para iniciantes",
+   "en": "Risk, return and diversification: free beginner investing lesson"
+  },
+  "descricao": {
+   "pt": "Entenda renda fixa e variável, volatilidade e por que diversificar reduz o pior cenário, num laboratório de carteira fictícia. Aula grátis, sem recomendação de investimento.",
+   "en": "Understand fixed and variable income, volatility and why diversifying shrinks the worst case, in a fictional portfolio lab. Free lesson, no investment advice."
+  }
+ },
+ "abertura": {
+  "pt": "Penguin juntou ₳ 10.000 para o longo prazo. No mercado do porto, três caminhos: o **Título do Porto**, que paga 7% todo ano; as **ações do Estaleiro**, que sobem muito nos anos bons e caem nos ruins; e as **ações da Frota de Pesca**, mais calmas. Colocar tudo num lugar só?",
+  "en": "Penguin has put together ₳ 10,000 for the long term. At the harbour market, three paths: the **Porto Bond**, which pays 7% every year; **Dockyard shares**, which soar in good years and drop in bad ones; and calmer **Fishing Fleet shares**. Put it all in one place?"
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Na **renda fixa**, as regras do rendimento são combinadas antes (por exemplo, 7% ao ano). Na **renda variável**, como as ações, o resultado depende de como a empresa e a economia vão: pode ser muito bom ou negativo.",
+    "en": "In **fixed income**, the return's rules are agreed beforehand (say, 7% a year). In **variable income**, like shares, the result depends on how the company and the economy do: it can be very good or negative."
+   },
+   {
+    "pt": "Retorno maior costuma vir com **risco** maior. **Diversificar** é não depender de uma coisa só: quando uma vai mal, outra segura. O pior cenário melhora, mesmo que a média caia um pouco.",
+    "en": "Higher return usually comes with higher **risk**. **Diversifying** is not depending on a single thing: when one goes badly, another holds. The worst case improves, even if the average dips a little."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Renda fixa",
+     "en": "Fixed income"
+    },
+    "def": {
+     "pt": "Investimento com regra de rendimento definida no começo (uma taxa, um índice).",
+     "en": "An investment whose return rule is set at the start (a rate, an index)."
+    },
+    "dia": {
+     "pt": "Um título que paga 7% ao ano até o vencimento.",
+     "en": "A bond paying 7% a year until maturity."
+    },
+    "porto": {
+     "pt": "O Título do Porto.",
+     "en": "The Porto Bond."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Renda variável",
+     "en": "Variable income"
+    },
+    "def": {
+     "pt": "Investimento sem rendimento combinado, como ações: o valor sobe e desce com o mercado.",
+     "en": "An investment with no agreed return, like shares: the value goes up and down with the market."
+    },
+    "dia": {
+     "pt": "Ações que ganharam 30% num ano e perderam 15% no outro.",
+     "en": "Shares that gained 30% one year and lost 15% the next."
+    },
+    "porto": {
+     "pt": "As ações do Estaleiro.",
+     "en": "The Dockyard shares."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Diversificação",
+     "en": "Diversification"
+    },
+    "def": {
+     "pt": "Dividir o dinheiro entre investimentos que não vão mal ao mesmo tempo.",
+     "en": "Splitting money across investments that don't go badly at the same time."
+    },
+    "dia": {
+     "pt": "Parte no título, parte no Estaleiro, parte na Pesca.",
+     "en": "Part in the bond, part in the Dockyard, part in Fishing."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Num ano de crise, o Estaleiro cai 20% e o Título rende 7%. Penguin tem ₳ 10.000.",
+    "en": "In a crisis year, the Dockyard drops 20% and the Bond earns 7%. Penguin has ₳ 10,000."
+   },
+   "passos": [
+    {
+     "pt": "Tudo no Estaleiro: ₳ 10.000 → **₳ 8.000**.",
+     "en": "All in the Dockyard: ₳ 10,000 → **₳ 8,000**."
+    },
+    {
+     "pt": "Metade em cada: 5.000 × 0,8 + 5.000 × 1,07 = 4.000 + 5.350 = **₳ 9.350**.",
+     "en": "Half in each: 5,000 × 0.8 + 5,000 × 1.07 = 4,000 + 5,350 = **₳ 9,350**."
+    }
+   ],
+   "conclusao": {
+    "pt": "Diversificar não evita toda perda, mas diminui o tamanho do pior ano.",
+    "en": "Diversifying doesn't avoid every loss, but it shrinks the worst year."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Alguém oferece um investimento com retorno alto e \"sem nenhum risco\". Isso é…",
+    "en": "Someone offers an investment with high returns and \"no risk at all\". That's…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Uma ótima oportunidade",
+      "en": "A great opportunity"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Retorno alto e risco zero não andam juntos.",
+      "en": "High returns and zero risk don't go together."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Sinal de alerta: retorno alto vem com risco",
+      "en": "A warning sign: high returns come with risk"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso. Promessa sem risco é gancho de golpe.",
+      "en": "Right. A no-risk promise is a scam hook."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Normal em renda fixa",
+      "en": "Normal in fixed income"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Renda fixa também tem risco (de crédito, de inflação), e não paga retorno alto.",
+      "en": "Fixed income has risk too (credit, inflation), and doesn't pay high returns."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Veja os últimos 5 anos. O Título pagou **8% todo ano**. As ações do Estaleiro fizeram **+30%, −15%, +25%, −10% e +20%**.",
+     "en": "Look at the last 5 years. The Bond paid **8% every year**. Dockyard shares did **+30%, −15%, +25%, −10% and +20%**."
+    }
+   ],
+   "dados": {
+    "legenda": {
+     "pt": "Retorno por ano (fictício)",
+     "en": "Return by year (made up)"
+    },
+    "colunas": [
+     {
+      "pt": "ano",
+      "en": "year"
+     },
+     {
+      "pt": "Título do Porto",
+      "en": "Porto Bond"
+     },
+     {
+      "pt": "Ações do Estaleiro",
+      "en": "Dockyard shares"
+     }
+    ],
+    "linhas": [
+     [
+      "1",
+      "8%",
+      "+30%"
+     ],
+     [
+      "2",
+      "8%",
+      "−15%"
+     ],
+     [
+      "3",
+      "8%",
+      "+25%"
+     ],
+     [
+      "4",
+      "8%",
+      "−10%"
+     ],
+     [
+      "5",
+      "8%",
+      "+20%"
+     ]
+    ]
+   },
+   "resposta": {
+    "tipo": "numero",
+    "pergunta": {
+     "pt": "Qual foi o retorno médio anual das ações do Estaleiro, em %? (média simples)",
+     "en": "What was the Dockyard shares' average annual return, in %? (simple average)"
+    },
+    "valor": 10,
+    "tol": 0.05,
+    "unidade": {
+     "pt": "%",
+     "en": "%"
+    },
+    "casas": 1,
+    "erros": [
+     {
+      "valor": 50,
+      "fb": {
+       "pt": "Essa é a soma dos 5 anos. A média divide por 5.",
+       "en": "That's the sum of the 5 years. The average divides by 5."
+      }
+     },
+     {
+      "valor": 20,
+      "fb": {
+       "pt": "Você deixou os anos negativos de fora. Eles entram com sinal de menos.",
+       "en": "You left out the negative years. They count with a minus sign."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Some os 5 anos, com os negativos subtraindo.",
+     "en": "Add the 5 years, with the negatives subtracting."
+    },
+    {
+     "pt": "30 − 15 + 25 − 10 + 20 = 50. Agora divida por 5.",
+     "en": "30 − 15 + 25 − 10 + 20 = 50. Now divide by 5."
+    },
+    {
+     "pt": "Exemplo resolvido: 50 ÷ 5 = 10% ao ano na média, contra 8% do Título, mas com anos de −15%.",
+     "en": "Worked example: 50 ÷ 5 = 10% a year on average, against the Bond's 8%, but with −15% years."
+    }
+   ],
+   "concluir": {
+    "pt": "Na média, o Estaleiro ganhou. Mas quem precisou do dinheiro no ano 2 vendeu na baixa. Esse sobe e desce se chama **volatilidade**.",
+    "en": "On average, the Dockyard won. But whoever needed the money in year 2 sold at the bottom. That up and down is called **volatility**."
+   },
+   "regra": {
+    "pt": "Média boa não diz tudo: olhe também o quanto o investimento oscila (volatilidade) e o pior ano.",
+    "en": "A good average isn't everything: also look at how much it swings (volatility) and at the worst year."
+   }
+  },
+  {
+   "quem": "penguin",
+   "pergunta": [
+    {
+     "pt": "Vou testar a carteira em três cenários: **crise**, **ano normal** e **euforia**. Comecei com tudo no Estaleiro.",
+     "en": "I'll test the portfolio in three scenarios: **crisis**, **normal year** and **boom**. I started with everything in the Dockyard."
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Dividindo entre os três, o pior cenário da carteira…",
+     "en": "Splitting across the three, the portfolio's worst case…"
+    },
+    "opcoes": [
+     {
+      "pt": "fica igual: −20%",
+      "en": "stays the same: −20%"
+     },
+     {
+      "pt": "melhora bastante",
+      "en": "improves a lot"
+     },
+     {
+      "pt": "piora",
+      "en": "gets worse"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "Com 40% no Título, 30% no Estaleiro e 30% na Pesca, a crise vira −2% em vez de −20%. A média cai só um pouco.",
+     "en": "With 40% in the Bond, 30% in the Dockyard and 30% in Fishing, the crisis becomes −2% instead of −20%. The average only dips a little."
+    }
+   },
+   "bancada": {
+    "tipo": "carteira",
+    "titulo": {
+     "pt": "A carteira de Penguin",
+     "en": "Penguin's portfolio"
+    },
+    "capital": 10000,
+    "cenarios": [
+     {
+      "pt": "Crise",
+      "en": "Crisis"
+     },
+     {
+      "pt": "Ano normal",
+      "en": "Normal year"
+     },
+     {
+      "pt": "Euforia",
+      "en": "Boom"
+     }
+    ],
+    "ativos": [
+     {
+      "id": "titulo",
+      "texto": {
+       "pt": "Título do Porto (renda fixa)",
+       "en": "Porto Bond (fixed income)"
+      },
+      "retornos": [
+       0.07,
+       0.07,
+       0.07
+      ]
+     },
+     {
+      "id": "estaleiro",
+      "texto": {
+       "pt": "Ações do Estaleiro",
+       "en": "Dockyard shares"
+      },
+      "retornos": [
+       -0.2,
+       0.12,
+       0.38
+      ]
+     },
+     {
+      "id": "pesca",
+      "texto": {
+       "pt": "Ações da Frota de Pesca",
+       "en": "Fishing Fleet shares"
+      },
+      "retornos": [
+       0.04,
+       0.09,
+       0.14
+      ]
+     }
+    ],
+    "alocacao": {
+     "titulo": 0,
+     "estaleiro": 100,
+     "pesca": 0
+    },
+    "instrucao": {
+     "pt": "Divida os ₳ 10.000 (somando 100%) para que o **pior cenário não passe de −5%** e a **média fique em pelo menos 8,4%**.",
+     "en": "Split the ₳ 10,000 (adding up to 100%) so the **worst case is no worse than −5%** and the **average is at least 8.4%**."
+    },
+    "meta": {
+     "condicoes": [
+      {
+       "stat": "soma",
+       "op": "=",
+       "valor": 100
+      },
+      {
+       "stat": "pior",
+       "op": ">=",
+       "valor": -0.05
+      },
+      {
+       "stat": "media",
+       "op": ">=",
+       "valor": 0.084
+      }
+     ]
+    },
+    "solucao": {
+     "titulo": 40,
+     "estaleiro": 30,
+     "pesca": 30
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "O que a diversificação fez com a carteira de Penguin?",
+     "en": "What did diversification do to Penguin's portfolio?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Acabou com o risco",
+       "en": "It ended the risk"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "A crise ainda dá −2%: o risco diminuiu, não sumiu.",
+       "en": "The crisis still gives −2%: risk shrank, it didn't vanish."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Encolheu muito o pior cenário, perdendo pouco da média",
+       "en": "It shrank the worst case a lot, losing little of the average"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: de −20% para uns −2%, com a média indo de 10% para 8,5%.",
+       "en": "Right: from −20% to about −2%, with the average going from 10% to 8.5%."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Aumentou o retorno em todos os cenários",
+       "en": "It raised the return in every scenario"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Na euforia, tudo no Estaleiro rende mais. Diversificar troca um pouco de ganho por proteção.",
+       "en": "In a boom, all-in Dockyard earns more. Diversifying trades a little gain for protection."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "A soma precisa dar 100%. Comece baixando o Estaleiro.",
+     "en": "The total must be 100%. Start by lowering the Dockyard."
+    },
+    {
+     "pt": "O Título não perde na crise; a Pesca perde pouco. Misture os três.",
+     "en": "The Bond doesn't lose in a crisis; Fishing loses little. Mix all three."
+    },
+    {
+     "pt": "Exemplo resolvido: Título 40%, Estaleiro 30%, Pesca 30%. Crise −2,0%, normal 9,1%, euforia 18,4%, média 8,5%.",
+     "en": "Worked example: Bond 40%, Dockyard 30%, Fishing 30%. Crisis −2.0%, normal 9.1%, boom 18.4%, average 8.5%."
+    }
+   ],
+   "regra": {
+    "pt": "Diversificar reduz o tamanho do pior cenário; o custo é abrir mão de parte do melhor.",
+    "en": "Diversifying shrinks the worst case; the cost is giving up part of the best."
+   }
+  },
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "O Estaleiro rendeu **10%** na média; o Título, **8%** todo ano. Téo vai precisar do dinheiro para o motor do barco **no ano que vem**.",
+     "en": "The Dockyard averaged **10%**; the Bond, **8%** every year. Téo will need the money for the boat engine **next year**."
+    }
+   ],
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Por que, para Téo, o Título pode ser melhor que o Estaleiro?",
+     "en": "Why might the Bond suit Téo better than the Dockyard?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Porque o Título sempre rende mais",
+       "en": "Because the Bond always earns more"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Na média dos 5 anos, rendeu menos.",
+       "en": "Over the 5-year average, it earned less."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Porque com prazo curto, uma queda de 15% no ano errado não dá tempo de recuperar",
+       "en": "Because with a short horizon, a 15% fall in the wrong year leaves no time to recover"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: prazo curto pede estabilidade. A média só aparece com tempo.",
+       "en": "Right: a short horizon needs stability. The average only shows up with time."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Porque ações são proibidas para quem tem barco",
+       "en": "Because shares are banned for boat owners"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Não há regra assim. A questão é o prazo.",
+       "en": "There's no such rule. The issue is the horizon."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "O que acontece se o ano que vem for um ano de −15%?",
+     "en": "What happens if next year is a −15% year?"
+    },
+    {
+     "pt": "Quanto tempo Téo tem para esperar a recuperação?",
+     "en": "How long can Téo wait for a recovery?"
+    },
+    {
+     "pt": "Exemplo resolvido: com prazo de 1 ano, Téo não pode esperar a média; o Título garante o motor.",
+     "en": "Worked example: with a 1-year horizon, Téo can't wait for the average; the Bond secures the engine."
+    }
+   ],
+   "regra": {
+    "pt": "Quanto mais curto o prazo, menos oscilação o dinheiro aguenta.",
+    "en": "The shorter the horizon, the less swing the money can bear."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "teo",
+  "pergunta": [
+   {
+    "pt": "Um homem no cais está montando o \"Clube Tridente\": promete **5% ao mês garantido**, sem risco, e diz que as vagas acabam hoje.",
+    "en": "A man at the dock is setting up the \"Trident Club\": he promises **5% a month guaranteed**, no risk, and says places run out today."
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "pergunta": {
+    "pt": "O que o que você aprendeu sobre risco e retorno diz dessa proposta?",
+    "en": "What does what you've learned about risk and return say about this offer?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Que é ótimo: quase 80% ao ano sem risco",
+      "en": "That it's great: almost 80% a year with no risk"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Retorno desses nunca vem sem risco, e garantia dessas é gancho de golpe.",
+      "en": "Returns like that never come without risk, and guarantees like that are a scam hook."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Que retorno alto garantido e sem risco não existe: é sinal de golpe",
+      "en": "That a guaranteed high return with no risk doesn't exist: it's a scam sign"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: e a pressa (\"acaba hoje\") é outro gancho.",
+      "en": "Right: and the rush (\"ends today\") is another hook."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Que vale entrar com pouco, para testar",
+      "en": "That it's worth going in with a little, to test"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Esquemas costumam pagar os primeiros para atrair mais gente. O teste é a isca.",
+      "en": "Schemes often pay the first ones to attract more people. The test is the bait."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "Compare 5% ao mês com o Título (7% ao ano) e o Estaleiro (10% ao ano, com risco).",
+    "en": "Compare 5% a month with the Bond (7% a year) and the Dockyard (10% a year, with risk)."
+   },
+   {
+    "pt": "Quais ganchos de golpe aparecem?",
+    "en": "Which scam hooks show up?"
+   },
+   {
+    "pt": "Exemplo resolvido: 5% ao mês ≈ 80% ao ano, \"garantido\" e com pressa. Retorno alto sem risco não existe: é golpe.",
+    "en": "Worked example: 5% a month ≈ 80% a year, \"guaranteed\" and rushed. High return with no risk doesn't exist: it's a scam."
+   }
+  ],
+  "regra": {
+   "pt": "Retorno alto sem risco não existe.",
+   "en": "High return without risk doesn't exist."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "penguin",
+   "pergunta": {
+    "pt": "Diversificar serve para…",
+    "en": "Diversifying is for…"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "garantir que nunca haja perda",
+       "en": "making sure there's never a loss"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Reduz a perda, não elimina.",
+       "en": "It reduces loss, it doesn't eliminate it."
+      }
+     },
+     {
+      "texto": {
+       "pt": "não depender de uma coisa só e encolher o pior cenário",
+       "en": "not depending on one thing and shrinking the worst case"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso.",
+       "en": "Right."
+      }
+     },
+     {
+      "texto": {
+       "pt": "ter o maior retorno possível",
+       "en": "getting the highest possible return"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Às vezes rende menos que apostar tudo numa coisa que deu certo.",
+       "en": "It sometimes earns less than betting it all on something that worked."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Renda fixa tem regra de rendimento combinada; renda variável oscila com o mercado. Retorno maior vem com risco maior, e média boa não diz tudo: olhe a volatilidade e o pior ano. Diversificar encolhe o pior cenário. Prazo curto pede estabilidade. Retorno alto sem risco não existe.",
+  "en": "Fixed income has an agreed return rule; variable income swings with the market. Higher return comes with higher risk, and a good average isn't everything: look at volatility and the worst year. Diversifying shrinks the worst case. A short horizon needs stability. High return without risk doesn't exist."
+ }
+}

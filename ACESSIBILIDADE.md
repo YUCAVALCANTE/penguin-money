@@ -17,7 +17,7 @@ Ele roda em três tamanhos: computador (1280 × 900), celular (iPhone 13) e uma 
 
 - Início na primeira visita e com progresso (os 14 mundos, com os futuros travados).
 - Lição em tela focada: ideia, palavra nova, exemplo resolvido, conferência com erro e certa.
-- Missão: previsão com grau de certeza, laboratório depois da previsão, os laboratórios de orçamento, meta, juros, crédito e dívida, retorno de erro com o Penguin e acerto com o botão fixo.
+- Missão: previsão com grau de certeza, laboratório depois da previsão, os laboratórios de orçamento, meta, juros (também em R$), crédito, dívida, carteira e imposto por faixas, o projeto final com a explicação e a rubrica (aviso de texto curto e resposta-modelo), retorno de erro com o Penguin e acerto com o botão fixo.
 - Diagnóstico "Já sei um pouco": pergunta, retorno e resultado.
 - Caderno, revisão espaçada, certificado e a janela de ajustes.
 - Início em inglês.
@@ -73,3 +73,4 @@ Os mundos viraram icebergs numa trilha pelo mar, as conquistas viraram bandeiras
 - Os instrumentos mostram o valor e o rótulo em texto (XP, missões, dias seguidos); a barra de nível segue como `progressbar`.
 - Texto branco e #FFD58A sobre o mar azul-escuro passam no contraste AA; o axe roda nas três larguras com 0 problemas.
 - Ondas, bandeiras, peixes, chama e bússola param com "reduzir movimento". O Penguin companheiro é decorativo e não cobre o conteúdo nem o botão principal.
+- Desafios de explicação: o campo de texto tem rótulo e um contador ligado por `aria-describedby`; a rubrica é um `fieldset` com `legend` e caixas de marcar nativas (alvo de 24 px). Se faltar texto ou item da rubrica, o aviso aparece numa região anunciada e o foco vai para o que falta.

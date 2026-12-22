@@ -1,4 +1,4 @@
-// Penguin.money · ponta a ponta do jogo: um navegador joga as 8 missões do MVP até o fim, com as respostas
+// Penguin.money · ponta a ponta do jogo: um navegador joga as 28 missões dos 14 mundos até o fim, com as respostas
 // tiradas do próprio conteúdo (e das contas da logica.js), e confere diário, certificado, revisão,
 // métricas sem envio em localhost, ausência de erros no console e acessibilidade (axe, se instalado).
 // Uso: node testes/jogo.mjs http://localhost:8765/   (servidor na raiz do repositório)
@@ -59,6 +59,20 @@ async function responder(p, r) {
     ok(await p.locator('.retorno-aviso').count() > 0, 'número inválido avisa');
     await bloco.locator('input').fill(M.fmt(alvo, 2));
     await bloco.locator('input').press('Enter');
+  } else if (r.tipo === 'explicar') {
+    // desafio do ato / projeto final: texto curto demais não é aceito; depois texto longo e a rubrica marcada
+    const campo = bloco.locator('.explicar-campo');
+    const botao = bloco.locator('.explicar-entregar');
+    await campo.fill('Curto.');
+    await botao.click();
+    ok(await p.locator('.retorno-aviso').count() > 0 && !(await campo.evaluate(el => el.readOnly)), 'explicação curta não é aceita');
+    const texto = 'Primeiro listei os números do caso, depois apliquei a regra do mundo e conferi o resultado com uma conta. '.repeat(Math.ceil((r.minimo || 120) / 100) + 1);
+    await campo.fill(texto);
+    const caixas = bloco.locator('.criterios input[type=checkbox]');
+    ok(await caixas.count() === r.criterios.length, 'rubrica com todos os critérios');
+    for (let i = 0; i < await caixas.count(); i++) await caixas.nth(i).check();
+    await botao.click();
+    ok(await p.locator('.modelo-resposta').count() === 1, 'depois de entregar aparece a resposta-modelo');
   }
 }
 
@@ -133,7 +147,7 @@ async function jogarMissao(p, id) {
   ok((await p.locator('.btn-jornada').getAttribute('href')) === '#/licao/o-primeiro-salario', 'a jornada começa pela primeira lição');
   ok(/Nível 1/.test(await p.locator('.nivel-linha').innerText()) && /XP/.test(await p.locator('.placar').innerText()) && /dias? seguidos?/.test(await p.locator('.placar').innerText()), 'placar com nível, XP e sequência');
   ok(await p.locator('.jornada-mapa .mundo').count() === 14, 'mapa com os 14 mundos');
-  ok(await p.locator('.jornada-mapa .mundo-futuro').count() === 10, 'mundos 05 a 14 travados');
+  ok(await p.locator('.jornada-mapa .mundo-futuro').count() === 0, 'nenhum mundo "em breve": os 14 são jogáveis');
   ok(await p.locator('.missao-link.travada').count() === IDS.length - 1, 'missões em ordem: só a primeira liberada');
   await p.goto(`${BASE}#/missao/o-mes-que-fecha`);
   await p.waitForSelector('.painel-jornada');
@@ -160,7 +174,10 @@ async function jogarMissao(p, id) {
 
   await p.goto(`${BASE}#/certificado`);
   await p.waitForSelector('.certificado');
-  ok(/8 missões/.test(await p.locator('.certificado').innerText()), 'certificado cita as 8 missões');
+  ok(/28 missões/.test(await p.locator('.certificado').innerText()) && /14 mundos/.test(await p.locator('.certificado').innerText()), 'certificado cita as 28 missões dos 14 mundos');
+  await p.goto(`${BASE}#/diario`);
+  await p.waitForSelector('.plano-textos');
+  ok(await p.locator('.plano-textos li, .plano-textos article').count() >= 4, 'caderno guarda as explicações dos 3 atos e o plano final');
 
   // revisão: um dia depois, as perguntas vencem
   await p.evaluate(() => { const s = JSON.parse(localStorage.getItem('penguin-money:v1')); for (const r of Object.values(s.missoes)) r.concluidaEm -= 2 * 86400000; localStorage.setItem('penguin-money:v1', JSON.stringify(s)); });
@@ -188,7 +205,7 @@ async function jogarMissao(p, id) {
     await pc.locator('.foco-rodape .btn').click();
   }
   await pc.waitForSelector('.resultado-diag');
-  ok(/8 de 8/.test(await pc.locator('.resultado-diag h1').innerText()), 'diagnóstico reconhece o que a pessoa já sabe');
+  ok(new RegExp(`${IDS.length} de ${IDS.length}`).test(await pc.locator('.resultado-diag h1').innerText()), 'diagnóstico reconhece o que a pessoa já sabe');
   await pc.goto(`${BASE}#/licao/o-mes-que-fecha`);
   await pc.waitForSelector('.licao');
   await passarLicao(pc, DEF['o-mes-que-fecha'], 'o-mes-que-fecha');

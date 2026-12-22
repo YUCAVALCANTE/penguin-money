@@ -1,0 +1,506 @@
+{
+ "id": "fgts-inss-e-previdencia",
+ "mundo": "10",
+ "quem": "nara",
+ "titulo": {
+  "pt": "FGTS, INSS e previdência",
+  "en": "FGTS, INSS and pensions"
+ },
+ "seo": {
+  "slug": "fgts-inss-pgbl-e-vgbl",
+  "titulo": {
+   "pt": "FGTS, INSS, PGBL e VGBL: aula grátis sobre previdência no Brasil",
+   "en": "FGTS, INSS, PGBL and VGBL: free lesson on pensions in Brazil"
+  },
+  "descricao": {
+   "pt": "Entenda o depósito do FGTS e quando dá para sacar, o papel do INSS e a diferença entre PGBL e VGBL, com fontes oficiais e data. Aula grátis, sem recomendação.",
+   "en": "Understand FGTS deposits and when you can withdraw, the role of INSS and the difference between PGBL and VGBL, with official sources and dates. Free lesson, no advice."
+  }
+ },
+ "abertura": {
+  "pt": "A prima de Nara conseguiu o primeiro emprego com carteira assinada no Brasil. No holerite aparecem siglas: **INSS**, e no extrato do banco, um tal de **FGTS**. Ela também ouviu falar de \"previdência privada\".",
+  "en": "Nara's cousin got her first formal job in Brazil. Her payslip shows acronyms: **INSS**, and her bank statement, something called **FGTS**. She's also heard of \"private pensions\"."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "O **FGTS** é um depósito mensal que o empregador faz, numa conta em nome do trabalhador, de **8% do salário**, sem descontar do salário. O dinheiro só pode ser sacado nas situações previstas em lei.",
+    "en": "**FGTS** is a monthly deposit the employer makes, into an account in the worker's name, of **8% of the salary**, without deducting it from pay. The money can only be withdrawn in situations set by law."
+   },
+   {
+    "pt": "O **INSS** é a previdência pública: uma contribuição descontada do salário dá direito a aposentadoria e auxílios, segundo regras de idade e tempo de contribuição. A previdência **privada** (PGBL e VGBL) é opcional, um complemento.",
+    "en": "**INSS** is the public pension system: a contribution deducted from pay gives rights to retirement and benefits, under age and contribution-time rules. **Private** pensions (PGBL and VGBL) are optional, a top-up."
+   },
+   {
+    "pt": "Fontes oficiais (conferidas em dezembro de 2026): Banco Central do Brasil (bcb.gov.br), Tesouro Direto (tesourodireto.com.br), Fundo Garantidor de Créditos (fgc.org.br), Caixa (FGTS), INSS (gov.br/inss) e Receita Federal (gov.br/receitafederal). Regras mudam: confira sempre a data.",
+    "en": "Official sources (checked in December 2026): Central Bank of Brazil (bcb.gov.br), Tesouro Direto (tesourodireto.com.br), the Credit Guarantee Fund (fgc.org.br), Caixa (FGTS), INSS (gov.br/inss) and the Federal Revenue (gov.br/receitafederal). Rules change: always check the date."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "FGTS",
+     "en": "FGTS"
+    },
+    "def": {
+     "pt": "Fundo de Garantia do Tempo de Serviço: 8% do salário depositados todo mês pelo empregador, numa conta na Caixa em nome do trabalhador.",
+     "en": "Severance Indemnity Fund: 8% of salary deposited monthly by the employer into a Caixa account in the worker's name."
+    },
+    "dia": {
+     "pt": "Salário de R$ 2.500: R$ 200 por mês no FGTS.",
+     "en": "A R$ 2,500 salary: R$ 200 a month into FGTS."
+    }
+   },
+   {
+    "termo": {
+     "pt": "INSS",
+     "en": "INSS"
+    },
+    "def": {
+     "pt": "Instituto Nacional do Seguro Social: a previdência pública. Paga aposentadorias, auxílio por incapacidade, salário-maternidade e pensões, conforme as regras.",
+     "en": "National Social Security Institute: the public pension system. It pays retirement, disability benefits, maternity pay and survivor pensions, per the rules."
+    },
+    "dia": {
+     "pt": "A contribuição aparece descontada no holerite.",
+     "en": "The contribution shows as a deduction on the payslip."
+    }
+   },
+   {
+    "termo": {
+     "pt": "PGBL e VGBL",
+     "en": "PGBL and VGBL"
+    },
+    "def": {
+     "pt": "Planos de previdência privada. No PGBL, as contribuições podem ser deduzidas da base do IR até 12% da renda tributável, só na declaração completa; no resgate, o IR incide sobre o total. No VGBL, não há dedução e o IR incide só sobre os rendimentos.",
+     "en": "Private pension plans. With PGBL, contributions can be deducted from the income tax base up to 12% of taxable income, only in the full return; on withdrawal, tax applies to the total. With VGBL, there's no deduction and tax applies only to earnings."
+    },
+    "dia": {
+     "pt": "Quem faz a declaração simplificada não aproveita a dedução do PGBL.",
+     "en": "Those filing the simplified return don't get the PGBL deduction."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Salário de R$ 2.500 com carteira assinada.",
+    "en": "A R$ 2,500 formal salary."
+   },
+   "passos": [
+    {
+     "pt": "FGTS: 8% × 2.500 = **R$ 200** por mês, pagos pelo empregador, além do salário.",
+     "en": "FGTS: 8% × 2,500 = **R$ 200** a month, paid by the employer, on top of salary."
+    },
+    {
+     "pt": "Em um ano de depósitos mensais: 12 × 200 = **R$ 2.400** (sem contar 13º, férias e a correção).",
+     "en": "Over a year of monthly deposits: 12 × 200 = **R$ 2,400** (not counting the 13th salary, holiday pay and interest)."
+    }
+   ],
+   "conclusao": {
+    "pt": "O FGTS não sai do salário: é um custo do empregador que vira uma reserva do trabalhador, com regras de saque.",
+    "en": "FGTS doesn't come out of the salary: it's an employer cost that becomes a worker's reserve, with withdrawal rules."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "O depósito do FGTS…",
+    "en": "The FGTS deposit…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "é descontado do salário do trabalhador",
+      "en": "is deducted from the worker's salary"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Não: o empregador paga além do salário. Quem é descontado é o INSS.",
+      "en": "No: the employer pays it on top of salary. INSS is the one deducted."
+     }
+    },
+    {
+     "texto": {
+      "pt": "é feito pelo empregador, sem descontar do salário",
+      "en": "is made by the employer, without deducting from salary"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: 8% do salário, todo mês.",
+      "en": "Right: 8% of salary, every month."
+     }
+    },
+    {
+     "texto": {
+      "pt": "é opcional",
+      "en": "is optional"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Para quem tem carteira assinada, é obrigatório.",
+      "en": "For formal employees, it's mandatory."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "O salário da prima é **R$ 3.000** por mês, com carteira assinada.",
+     "en": "The cousin's salary is **R$ 3,000** a month, as a formal employee."
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "pergunta": {
+     "pt": "Quanto o empregador deposita no FGTS dela por mês?",
+     "en": "How much does the employer deposit into her FGTS each month?"
+    },
+    "valor": 240,
+    "tol": 0.5,
+    "unidade": {
+     "pt": "R$",
+     "en": "R$"
+    },
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 2760,
+      "fb": {
+       "pt": "O FGTS não sai do salário: ela continua recebendo os R$ 3.000 (menos INSS e IR). Calcule os 8%.",
+       "en": "FGTS doesn't come out of the salary: she still gets R$ 3,000 (minus INSS and tax). Work out the 8%."
+      }
+     },
+     {
+      "valor": 2880,
+      "fb": {
+       "pt": "Esse é o total de 12 meses. A pergunta é por mês.",
+       "en": "That's the 12-month total. The question is per month."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "FGTS = 8% do salário.",
+     "en": "FGTS = 8% of salary."
+    },
+    {
+     "pt": "0,08 × 3.000 = ?",
+     "en": "0.08 × 3,000 = ?"
+    },
+    {
+     "pt": "Exemplo resolvido: 0,08 × 3.000 = R$ 240 por mês.",
+     "en": "Worked example: 0.08 × 3,000 = R$ 240 a month."
+    }
+   ],
+   "regra": {
+    "pt": "FGTS: 8% do salário, depositado pelo empregador todo mês, além do salário.",
+    "en": "FGTS: 8% of salary, deposited monthly by the employer, on top of salary."
+   }
+  },
+  {
+   "quem": "penguin",
+   "pergunta": [
+    {
+     "pt": "E quando a prima pode tirar esse dinheiro? Vamos separar os casos.",
+     "en": "And when can the cousin take that money out? Let's sort the cases."
+    }
+   ],
+   "bancada": {
+    "tipo": "classificar",
+    "titulo": {
+     "pt": "Pode sacar o saldo do FGTS?",
+     "en": "Can she withdraw the FGTS balance?"
+    },
+    "legenda": {
+     "pt": "Algumas das situações da Lei 8.036/1990, conferidas em dezembro de 2026 (fgts.caixa.gov.br). Há outras, e regras como o saque-aniversário têm condições próprias.",
+     "en": "Some of the situations in Law 8,036/1990, checked in December 2026 (fgts.caixa.gov.br). There are others, and rules such as the birthday withdrawal have their own conditions."
+    },
+    "categorias": [
+     {
+      "id": "pode",
+      "texto": {
+       "pt": "Pode sacar",
+       "en": "Can withdraw"
+      }
+     },
+     {
+      "id": "nao",
+      "texto": {
+       "pt": "Não pode sacar o saldo",
+       "en": "Can't withdraw the balance"
+      }
+     }
+    ],
+    "itens": [
+     {
+      "texto": {
+       "pt": "Demissão sem justa causa",
+       "en": "Dismissal without just cause"
+      },
+      "certa": "pode"
+     },
+     {
+      "texto": {
+       "pt": "Pedir demissão",
+       "en": "Resigning"
+      },
+      "certa": "nao",
+      "fb": {
+       "pt": "Quem pede demissão não saca o saldo por esse motivo; ele continua na conta.",
+       "en": "Someone who resigns can't withdraw the balance for that reason; it stays in the account."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Aposentadoria",
+       "en": "Retirement"
+      },
+      "certa": "pode"
+     },
+     {
+      "texto": {
+       "pt": "Comprar a casa própria (nas regras do sistema de habitação)",
+       "en": "Buying one's own home (under the housing system rules)"
+      },
+      "certa": "pode"
+     },
+     {
+      "texto": {
+       "pt": "Comprar um carro",
+       "en": "Buying a car"
+      },
+      "certa": "nao",
+      "fb": {
+       "pt": "Carro não está entre os usos previstos em lei.",
+       "en": "A car isn't among the uses set by law."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Doença grave prevista na lei, como câncer",
+       "en": "A serious illness set out in law, such as cancer"
+      },
+      "certa": "pode"
+     }
+    ],
+    "instrucao": {
+     "pt": "Separe e confira.",
+     "en": "Sort them, then check."
+    }
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "O FGTS protege o trabalhador em momentos previstos: perder o emprego sem culpa, aposentar, moradia, doença grave.",
+     "en": "FGTS protects workers at set moments: losing a job through no fault, retiring, housing, serious illness."
+    },
+    {
+     "pt": "Consumo, como carro, e pedir demissão não liberam o saldo.",
+     "en": "Consumption, like a car, and resigning don't release the balance."
+    },
+    {
+     "pt": "Exemplo resolvido: pode = demissão sem justa causa, aposentadoria, casa própria, doença grave. Não pode = pedir demissão e carro.",
+     "en": "Worked example: can = dismissal without cause, retirement, own home, serious illness. Can't = resigning and a car."
+    }
+   ],
+   "regra": {
+    "pt": "O saque do FGTS segue as situações da lei; confira a lista atual em fgts.caixa.gov.br.",
+    "en": "FGTS withdrawals follow the situations in the law; check the current list at fgts.caixa.gov.br."
+   }
+  },
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "A prima vai fazer a **declaração simplificada** do imposto de renda. Um vendedor insiste num **PGBL** \"porque desconta do imposto\".",
+     "en": "The cousin will file the **simplified** income tax return. A salesperson insists on a **PGBL** \"because it cuts your tax\"."
+    }
+   ],
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Na declaração simplificada, a prima aproveita a dedução do PGBL?",
+     "en": "In the simplified return, does the cousin get the PGBL deduction?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Sim, sempre",
+       "en": "Yes, always"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "A dedução de até 12% da renda tributável só vale na declaração completa.",
+       "en": "The deduction of up to 12% of taxable income only applies in the full return."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Não: a dedução do PGBL só vale na declaração completa",
+       "en": "No: the PGBL deduction only applies in the full return"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. E no resgate do PGBL o IR incide sobre o valor total, não só sobre o rendimento.",
+       "en": "Right. And on PGBL withdrawal, tax applies to the total amount, not just the earnings."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Sim, mas só no primeiro ano",
+       "en": "Yes, but only in the first year"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Não existe essa regra.",
+       "en": "There's no such rule."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Leia de novo o termo PGBL e VGBL no caderno.",
+     "en": "Reread the PGBL and VGBL term in the notebook."
+    },
+    {
+     "pt": "Que tipo de declaração permite deduções detalhadas?",
+     "en": "Which kind of return allows itemised deductions?"
+    },
+    {
+     "pt": "Exemplo resolvido: dedução do PGBL = só na completa, até 12% da renda tributável. Na simplificada, não há esse benefício.",
+     "en": "Worked example: PGBL deduction = full return only, up to 12% of taxable income. In the simplified return, there's no such benefit."
+    }
+   ],
+   "regra": {
+    "pt": "PGBL: dedução de até 12% da renda tributável, só na declaração completa; IR no resgate sobre o total. VGBL: sem dedução; IR só sobre os rendimentos.",
+    "en": "PGBL: deduction of up to 12% of taxable income, full return only; tax on withdrawal on the total. VGBL: no deduction; tax only on earnings."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "teo",
+  "pergunta": [
+   {
+    "pt": "Um amigo da prima trabalha **por conta própria** no Brasil, sem carteira assinada. Ele acha que, por isso, \"está fora do INSS e não precisa fazer nada\".",
+    "en": "A friend of the cousin is **self-employed** in Brazil, without a formal contract. He thinks that, because of this, he's \"outside INSS and doesn't need to do anything\"."
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "pergunta": {
+    "pt": "O que está certo?",
+    "en": "What's right?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Autônomo não tem direito a aposentadoria no Brasil",
+      "en": "Self-employed people have no right to retirement in Brazil"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Tem, se contribuir.",
+      "en": "They do, if they contribute."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Para ter aposentadoria e auxílios, ele precisa recolher a própria contribuição ao INSS",
+      "en": "To get retirement and benefits, he must pay his own INSS contribution"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: sem empregador para descontar, o recolhimento é por conta dele.",
+      "en": "Right: with no employer to deduct it, paying in is up to him."
+     }
+    },
+    {
+     "texto": {
+      "pt": "O FGTS substitui o INSS para autônomos",
+      "en": "FGTS replaces INSS for the self-employed"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "FGTS é de quem tem carteira assinada, e não é aposentadoria.",
+      "en": "FGTS is for formal employees, and it isn't a pension."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "Quem desconta o INSS de quem tem carteira assinada?",
+    "en": "Who deducts INSS for formal employees?"
+   },
+   {
+    "pt": "Sem empregador, quem faz esse papel?",
+    "en": "With no employer, who plays that role?"
+   },
+   {
+    "pt": "Exemplo resolvido: autônomo é contribuinte individual: ele mesmo paga a guia do INSS para contar tempo e ter cobertura.",
+    "en": "Worked example: a self-employed person is an individual contributor: they pay the INSS slip themselves to build contribution time and cover."
+   }
+  ],
+  "regra": {
+   "pt": "No Brasil, autônomo contribui ao INSS por conta própria para ter aposentadoria e auxílios.",
+   "en": "In Brazil, self-employed people pay INSS themselves to get retirement and benefits."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "nara",
+   "pergunta": {
+    "pt": "Quanto do salário o empregador deposita no FGTS por mês?",
+    "en": "How much of the salary does the employer deposit into FGTS each month?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "8%",
+       "en": "8%"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso.",
+       "en": "Right."
+      }
+     },
+     {
+      "texto": {
+       "pt": "20%",
+       "en": "20%"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "É 8%.",
+       "en": "It's 8%."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Nada: é o trabalhador que deposita",
+       "en": "Nothing: the worker deposits it"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Quem deposita é o empregador.",
+       "en": "The employer deposits it."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "FGTS: 8% do salário, depositados pelo empregador todo mês, sacáveis só nas situações da lei. INSS: previdência pública; com carteira, desconta do salário; autônomo recolhe por conta própria. PGBL deduz até 12% da renda tributável só na declaração completa (IR sobre o total no resgate); VGBL não deduz (IR só sobre rendimentos). Confira as regras atuais nas fontes oficiais.",
+  "en": "FGTS: 8% of salary, deposited monthly by the employer, withdrawable only in situations set by law. INSS: public pension; for employees it's deducted from pay; the self-employed pay in themselves. PGBL deducts up to 12% of taxable income only in the full return (tax on the total at withdrawal); VGBL doesn't deduct (tax only on earnings). Check current rules at the official sources."
+ }
+}

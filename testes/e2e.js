@@ -45,9 +45,9 @@ function ok(cond, msg) {
   ok((await p.evaluate(() => document.activeElement.className)) === 'pular', 'o primeiro Tab leva ao link "Pular para o conteúdo"');
   ok((await p.locator('.mundo').count()) === 14, 'a ementa mostra os 14 mundos');
   ok((await p.locator('.ato').count()) === 4, 'os 4 atos aparecem');
-  ok((await p.locator('.mundo.mvp').count()) === 4, 'os 4 mundos jogáveis estão marcados');
+  ok((await p.locator('.mundo.mvp').count()) === 14, 'os 14 mundos jogáveis estão marcados');
   ok((await p.locator('.etapas li').count()) === 5, 'o ciclo tem os 5 passos');
-  ok((await p.locator('.aulas-abertas li').count()) === 8, 'as 8 aulas abertas aparecem');
+  ok((await p.locator('.aulas-abertas li').count()) === 28, 'as 28 aulas abertas aparecem');
   ok((await p.getAttribute('.topo .voltar-cf', 'href')) === '/code-fauna/', 'botão "< Code Fauna" no topo');
   const semPar = await p.evaluate(() => [...document.querySelectorAll('[data-pt]')].filter(e => !e.hasAttribute('data-en')).length);
   ok(semPar === 0, 'todo texto em PT tem versão em EN');

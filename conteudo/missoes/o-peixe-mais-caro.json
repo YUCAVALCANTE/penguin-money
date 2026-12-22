@@ -1,0 +1,620 @@
+{
+ "id": "o-peixe-mais-caro",
+ "mundo": "05",
+ "quem": "nara",
+ "titulo": {
+  "pt": "O peixe mais caro",
+  "en": "The pricier fish"
+ },
+ "seo": {
+  "slug": "inflacao-poder-de-compra-e-juro-real",
+  "titulo": {
+   "pt": "Inflação, poder de compra e juro real: aula grátis de educação financeira",
+   "en": "Inflation, purchasing power and real interest: free money lesson"
+  },
+  "descricao": {
+   "pt": "Entenda inflação, índice de preços, poder de compra e rendimento real, e calcule se o dinheiro guardado ganhou ou perdeu da inflação. Aula grátis, com exercícios.",
+   "en": "Understand inflation, price indices, purchasing power and real return, and work out whether saved money beat inflation or lost to it. Free lesson, with exercises."
+  }
+ },
+ "abertura": {
+  "pt": "Um ano depois de chegar a Porto Austral, Penguin abre a caixinha da Cooperativa: o saldo cresceu. Mas no mercado do cais, a mesma sacola de peixe, pão, gás e frutas **custa mais** do que custava. Penguin ficou mais rico ou mais pobre?",
+  "en": "A year after arriving in Porto Austral, Penguin opens the Cooperative savings pot: the balance has grown. But at the dock market, the same bag of fish, bread, gas and fruit **costs more** than it did. Is Penguin richer or poorer?"
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "**Inflação** é a alta geral dos preços ao longo do tempo. Com ela, cada austral compra um pouco menos: o dinheiro perde **poder de compra**.",
+    "en": "**Inflation** is the general rise in prices over time. With it, each austral buys a little less: money loses **purchasing power**."
+   },
+   {
+    "pt": "Para medir a inflação, um instituto acompanha os preços de uma **cesta** de produtos e serviços. Um rendimento só é ganho **real** quando passa da inflação; o número que aparece no extrato é o rendimento **nominal**.",
+    "en": "To measure inflation, an institute tracks the prices of a **basket** of goods and services. A return is only a **real** gain when it beats inflation; the number on the statement is the **nominal** return."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Inflação",
+     "en": "Inflation"
+    },
+    "def": {
+     "pt": "Alta geral e contínua dos preços, medida em % ao ano (ou ao mês).",
+     "en": "A general, ongoing rise in prices, measured in % a year (or a month)."
+    },
+    "dia": {
+     "pt": "Preços 5% mais altos que no ano passado: inflação de 5% no ano.",
+     "en": "Prices 5% higher than last year: 5% inflation for the year."
+    },
+    "porto": {
+     "pt": "O Instituto de Estatística do Porto publica a inflação todo mês.",
+     "en": "The Porto Statistics Institute publishes inflation every month."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Poder de compra",
+     "en": "Purchasing power"
+    },
+    "def": {
+     "pt": "Quanto o dinheiro consegue comprar. Cai quando os preços sobem mais que a renda ou o saldo.",
+     "en": "How much money can buy. It falls when prices rise faster than income or savings."
+    },
+    "dia": {
+     "pt": "Com ₳ 100 você comprava 10 kg de peixe; agora compra 9 kg.",
+     "en": "₳ 100 used to buy 10 kg of fish; now it buys 9 kg."
+    },
+    "porto": {
+     "pt": "A caixinha de Penguin cresceu, mas compra menos peixe.",
+     "en": "Penguin's savings pot grew, but buys less fish."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Rendimento real",
+     "en": "Real return"
+    },
+    "def": {
+     "pt": "O rendimento descontada a inflação: (1 + nominal) ÷ (1 + inflação) − 1.",
+     "en": "The return after inflation: (1 + nominal) ÷ (1 + inflation) − 1."
+    },
+    "dia": {
+     "pt": "Rendeu 10% com inflação de 4%: real ≈ 5,8%.",
+     "en": "It earned 10% with 4% inflation: real ≈ 5.8%."
+    },
+    "porto": {
+     "pt": "É o número que diz se Penguin ficou mais rico de verdade.",
+     "en": "It's the number that says whether Penguin really got richer."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Uma cesta custava ₳ 400 e agora custa ₳ 432. A caixinha de Téo rendeu 5% no mesmo ano.",
+    "en": "A basket cost ₳ 400 and now costs ₳ 432. Téo's savings pot earned 5% in the same year."
+   },
+   "passos": [
+    {
+     "pt": "Inflação da cesta: 432 ÷ 400 = 1,08 → **8%**.",
+     "en": "Basket inflation: 432 ÷ 400 = 1.08 → **8%**."
+    },
+    {
+     "pt": "Real: 1,05 ÷ 1,08 − 1 = **−2,8%**. O saldo subiu, mas compra 2,8% menos.",
+     "en": "Real: 1.05 ÷ 1.08 − 1 = **−2.8%**. The balance went up, but buys 2.8% less."
+    }
+   ],
+   "conclusao": {
+    "pt": "Rendimento nominal abaixo da inflação é perda real, mesmo com o saldo maior.",
+    "en": "A nominal return below inflation is a real loss, even with a bigger balance."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Os preços subiram 10% no ano. Uma nota de ₳ 100 guardada na gaveta agora compra…",
+    "en": "Prices rose 10% over the year. A ₳ 100 note kept in a drawer now buys…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "O mesmo que antes: continua sendo ₳ 100",
+      "en": "The same as before: it's still ₳ 100"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "O número na nota é o mesmo, mas os preços subiram: compra menos.",
+      "en": "The number on the note is the same, but prices rose: it buys less."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Menos: uns ₳ 91 em preços do ano passado",
+      "en": "Less: about ₳ 91 at last year's prices"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: 100 ÷ 1,10 ≈ 90,9.",
+      "en": "Right: 100 ÷ 1.10 ≈ 90.9."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Mais, porque o dinheiro guardado rende sozinho",
+      "en": "More, because saved money grows by itself"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Dinheiro na gaveta não rende nada.",
+      "en": "Money in a drawer earns nothing."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "penguin",
+   "pergunta": [
+    {
+     "pt": "Guardei a nota do mercado do ano passado. A mesma sacola: **peixe** ₳ 200 → ₳ 220, **pão** ₳ 50 → ₳ 52, **gás** ₳ 100 → ₳ 110, **frutas** ₳ 50 → ₳ 48.",
+     "en": "I kept last year's market receipt. The same bag: **fish** ₳ 200 → ₳ 220, **bread** ₳ 50 → ₳ 52, **gas** ₳ 100 → ₳ 110, **fruit** ₳ 50 → ₳ 48."
+    }
+   ],
+   "dados": {
+    "legenda": {
+     "pt": "A sacola de Penguin, um ano depois",
+     "en": "Penguin's bag, a year later"
+    },
+    "colunas": [
+     {
+      "pt": "item",
+      "en": "item"
+     },
+     {
+      "pt": "ano passado",
+      "en": "last year"
+     },
+     {
+      "pt": "hoje",
+      "en": "today"
+     }
+    ],
+    "linhas": [
+     [
+      {
+       "pt": "Peixe",
+       "en": "Fish"
+      },
+      "₳ 200",
+      "₳ 220"
+     ],
+     [
+      {
+       "pt": "Pão",
+       "en": "Bread"
+      },
+      "₳ 50",
+      "₳ 52"
+     ],
+     [
+      {
+       "pt": "Gás",
+       "en": "Gas"
+      },
+      "₳ 100",
+      "₳ 110"
+     ],
+     [
+      {
+       "pt": "Frutas",
+       "en": "Fruit"
+      },
+      "₳ 50",
+      "₳ 48"
+     ],
+     [
+      {
+       "pt": "Total",
+       "en": "Total"
+      },
+      "₳ 400",
+      "₳ 430"
+     ]
+    ]
+   },
+   "resposta": {
+    "tipo": "numero",
+    "pergunta": {
+     "pt": "Qual foi a inflação da sacola de Penguin, em %?",
+     "en": "What was the inflation of Penguin's bag, in %?"
+    },
+    "valor": 7.5,
+    "tol": 0.05,
+    "unidade": {
+     "pt": "%",
+     "en": "%"
+    },
+    "casas": 1,
+    "erros": [
+     {
+      "valor": 30,
+      "fb": {
+       "pt": "₳ 30 é quanto a sacola subiu em austrais. A inflação é essa alta dividida pelo preço antigo.",
+       "en": "₳ 30 is how much the bag went up in australs. Inflation is that rise divided by the old price."
+      }
+     },
+     {
+      "valor": 10,
+      "fb": {
+       "pt": "10% foi só o peixe (e o gás). A inflação olha a sacola inteira: as frutas até caíram.",
+       "en": "10% was just the fish (and the gas). Inflation looks at the whole bag: fruit even went down."
+      }
+     },
+     {
+      "valor": 107.5,
+      "fb": {
+       "pt": "Esse é o preço de hoje em % do antigo. A alta é o que passa de 100%.",
+       "en": "That's today's price as a % of the old one. The rise is what's above 100%."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Some a sacola nos dois anos: ₳ 400 e ₳ 430.",
+     "en": "Add up the bag in both years: ₳ 400 and ₳ 430."
+    },
+    {
+     "pt": "Inflação = (preço novo ÷ preço antigo) − 1.",
+     "en": "Inflation = (new price ÷ old price) − 1."
+    },
+    {
+     "pt": "Exemplo resolvido: 430 ÷ 400 = 1,075 → inflação de 7,5%.",
+     "en": "Worked example: 430 ÷ 400 = 1.075 → 7.5% inflation."
+    }
+   ],
+   "concluir": {
+    "pt": "Repare: nem tudo subiu igual. A inflação é uma média da cesta; a sua pode ser diferente da oficial.",
+    "en": "Notice: not everything rose equally. Inflation is an average of the basket; yours may differ from the official one."
+   },
+   "regra": {
+    "pt": "Inflação da cesta = (custo novo ÷ custo antigo) − 1.",
+    "en": "Basket inflation = (new cost ÷ old cost) − 1."
+   }
+  },
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Agora o tempo longo. A caixinha rende **6% ao ano**. Os preços sobem **8% ao ano**. Coloque ₳ 1.000 na caixinha e compare com o preço de uma cesta que hoje custa ₳ 1.000.",
+     "en": "Now the long run. The savings pot earns **6% a year**. Prices rise **8% a year**. Put ₳ 1,000 in the pot and compare it with the price of a basket that costs ₳ 1,000 today."
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Depois de 10 anos, o dinheiro da caixinha compra…",
+     "en": "After 10 years, the money in the pot buys…"
+    },
+    "opcoes": [
+     {
+      "pt": "mais de uma cesta: rendeu 79%",
+      "en": "more than one basket: it grew 79%"
+     },
+     {
+      "pt": "exatamente uma cesta",
+      "en": "exactly one basket"
+     },
+     {
+      "pt": "menos de uma cesta",
+      "en": "less than one basket"
+     }
+    ],
+    "certa": 2,
+    "explica": {
+     "pt": "A caixinha chega a ₳ 1.791, mas a cesta passa a custar ₳ 2.159. O saldo subiu e o poder de compra caiu.",
+     "en": "The pot reaches ₳ 1,791, but the basket now costs ₳ 2,159. The balance rose and purchasing power fell."
+    }
+   },
+   "bancada": {
+    "tipo": "juros",
+    "titulo": {
+     "pt": "Caixinha × preço da cesta",
+     "en": "Savings pot × basket price"
+    },
+    "taxa": 0.06,
+    "periodos": 1,
+    "principal": 1000,
+    "controles": [
+     "periodos"
+    ],
+    "limites": {
+     "periodos": [
+      1,
+      20
+     ]
+    },
+    "series": [
+     {
+      "nome": {
+       "pt": "Caixinha (6% ao ano)",
+       "en": "Savings pot (6% a year)"
+      },
+      "tipo": "composto"
+     },
+     {
+      "nome": {
+       "pt": "Preço da cesta (8% ao ano)",
+       "en": "Basket price (8% a year)"
+      },
+      "tipo": "composto",
+      "taxa": 0.08
+     }
+    ],
+    "instrucao": {
+     "pt": "Arraste os anos até **10** e compare as duas linhas.",
+     "en": "Drag the years to **10** and compare the two lines."
+    },
+    "meta": {
+     "condicoes": [
+      {
+       "stat": "periodos",
+       "op": ">=",
+       "valor": 10,
+       "texto": {
+        "pt": "Chegar a 10 anos",
+        "en": "Reach 10 years"
+       }
+      }
+     ]
+    },
+    "solucao": {
+     "periodos": 10
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Em 10 anos, o que aconteceu com o poder de compra da caixinha?",
+     "en": "In 10 years, what happened to the pot's purchasing power?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Subiu 79%, como o saldo",
+       "en": "It rose 79%, like the balance"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "O saldo subiu 79%, mas a cesta subiu 116%. Compare as duas linhas.",
+       "en": "The balance rose 79%, but the basket rose 116%. Compare the two lines."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Caiu: compra só uns 83% de uma cesta",
+       "en": "It fell: it buys only about 83% of a basket"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: 1.791 ÷ 2.159 ≈ 0,83. Rendeu, mas menos que os preços.",
+       "en": "Right: 1,791 ÷ 2,159 ≈ 0.83. It earned, but less than prices rose."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Ficou igual, porque os dois cresceram",
+       "en": "It stayed the same, because both grew"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Cresceram em ritmos diferentes: 6% contra 8% ao ano.",
+       "en": "They grew at different paces: 6% against 8% a year."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Use a faixa dos anos até 10.",
+     "en": "Use the years slider up to 10."
+    },
+    {
+     "pt": "Divida o saldo da caixinha pelo preço da cesta no mesmo ano.",
+     "en": "Divide the pot balance by the basket price in the same year."
+    },
+    {
+     "pt": "Exemplo resolvido: 1.790,85 ÷ 2.158,92 ≈ 0,83. O dinheiro compra 17% menos do que no começo.",
+     "en": "Worked example: 1,790.85 ÷ 2,158.92 ≈ 0.83. The money buys 17% less than at the start."
+    }
+   ],
+   "regra": {
+    "pt": "Compare sempre o rendimento com a inflação do mesmo período: o saldo pode subir e o poder de compra cair.",
+    "en": "Always compare the return with inflation over the same period: the balance can rise while purchasing power falls."
+   }
+  },
+  {
+   "quem": "penguin",
+   "pergunta": [
+    {
+     "pt": "Quero o número exato. A caixinha rendeu **6%** num ano em que a inflação foi **8%**.",
+     "en": "I want the exact number. The pot earned **6%** in a year when inflation was **8%**."
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "pergunta": {
+     "pt": "Qual foi o rendimento real da caixinha, em %? (use duas casas; negativo se perdeu)",
+     "en": "What was the pot's real return, in %? (two decimals; negative if it lost)"
+    },
+    "valor": -1.85,
+    "tol": 0.02,
+    "unidade": {
+     "pt": "%",
+     "en": "%"
+    },
+    "casas": 2,
+    "erros": [
+     {
+      "valor": -2,
+      "fb": {
+       "pt": "Subtrair (6 − 8) é uma boa aproximação, mas a conta exata divide: 1,06 ÷ 1,08 − 1.",
+       "en": "Subtracting (6 − 8) is a good approximation, but the exact sum divides: 1.06 ÷ 1.08 − 1."
+      }
+     },
+     {
+      "valor": 1.85,
+      "fb": {
+       "pt": "O tamanho está certo, mas o sinal não: a caixinha rendeu menos que a inflação, então é perda.",
+       "en": "The size is right, but not the sign: the pot earned less than inflation, so it's a loss."
+      }
+     },
+     {
+      "valor": 14,
+      "fb": {
+       "pt": "Inflação e rendimento não se somam: um come o outro.",
+       "en": "Inflation and return don't add up: one eats the other."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Real = (1 + nominal) ÷ (1 + inflação) − 1.",
+     "en": "Real = (1 + nominal) ÷ (1 + inflation) − 1."
+    },
+    {
+     "pt": "1,06 ÷ 1,08 = ?",
+     "en": "1.06 ÷ 1.08 = ?"
+    },
+    {
+     "pt": "Exemplo resolvido: 1,06 ÷ 1,08 = 0,9815 → −1,85% de rendimento real.",
+     "en": "Worked example: 1.06 ÷ 1.08 = 0.9815 → −1.85% real return."
+    }
+   ],
+   "regra": {
+    "pt": "Rendimento real = (1 + nominal) ÷ (1 + inflação) − 1. Subtrair é só uma aproximação.",
+    "en": "Real return = (1 + nominal) ÷ (1 + inflation) − 1. Subtracting is only an approximation."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "teo",
+  "pergunta": [
+   {
+    "pt": "O estaleiro onde eu faço bicos me deu **5% de reajuste** este ano. A inflação do ano foi **8%**. Meu patrão disse que eu \"ganhei aumento\".",
+    "en": "The dockyard where I do odd jobs gave me a **5% raise** this year. Inflation for the year was **8%**. My boss said I \"got a raise\"."
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "pergunta": {
+    "pt": "O que aconteceu com o poder de compra do salário de Téo?",
+    "en": "What happened to the purchasing power of Téo's pay?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Subiu 5%",
+      "en": "It rose 5%"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Esse é o reajuste nominal. Os preços subiram mais.",
+      "en": "That's the nominal raise. Prices rose more."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Caiu uns 2,8%",
+      "en": "It fell about 2.8%"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: 1,05 ÷ 1,08 − 1 ≈ −2,8%. O número subiu, o salário compra menos.",
+      "en": "Right: 1.05 ÷ 1.08 − 1 ≈ −2.8%. The number went up, the pay buys less."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Subiu 13%",
+      "en": "It rose 13%"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Reajuste e inflação não se somam: a inflação come o reajuste.",
+      "en": "Raise and inflation don't add up: inflation eats the raise."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "É a mesma conta do rendimento real, com o salário no lugar da caixinha.",
+    "en": "It's the same real-return sum, with pay instead of the pot."
+   },
+   {
+    "pt": "1,05 ÷ 1,08 − 1 = ?",
+    "en": "1.05 ÷ 1.08 − 1 = ?"
+   },
+   {
+    "pt": "Exemplo resolvido: 1,05 ÷ 1,08 = 0,972 → o salário compra 2,8% menos.",
+    "en": "Worked example: 1.05 ÷ 1.08 = 0.972 → the pay buys 2.8% less."
+   }
+  ],
+  "regra": {
+   "pt": "Reajuste abaixo da inflação é perda real de salário.",
+   "en": "A raise below inflation is a real pay cut."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "nara",
+   "pergunta": {
+    "pt": "Um investimento rendeu 10% num ano de inflação de 10%. O ganho real foi…",
+    "en": "An investment earned 10% in a year of 10% inflation. The real gain was…"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "10%",
+       "en": "10%"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Esse é o nominal. A inflação levou tudo.",
+       "en": "That's nominal. Inflation took it all."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Zero: só manteve o poder de compra",
+       "en": "Zero: it just kept purchasing power"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "1,10 ÷ 1,10 − 1 = 0.",
+       "en": "1.10 ÷ 1.10 − 1 = 0."
+      }
+     },
+     {
+      "texto": {
+       "pt": "20%",
+       "en": "20%"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Rendimento e inflação não se somam.",
+       "en": "Return and inflation don't add up."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Inflação é a alta geral dos preços, medida por uma cesta. Ela tira poder de compra de todo dinheiro parado ou que rende pouco. Rendimento nominal é o do extrato; o real desconta a inflação: (1 + nominal) ÷ (1 + inflação) − 1. Reajuste ou rendimento abaixo da inflação é perda real.",
+  "en": "Inflation is the general rise in prices, measured with a basket. It takes purchasing power from any money that sits still or earns little. The nominal return is on the statement; the real one takes inflation off: (1 + nominal) ÷ (1 + inflation) − 1. A raise or return below inflation is a real loss."
+ }
+}

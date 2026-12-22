@@ -1,7 +1,10 @@
 // Penguin.money: a cena viva de Porto Austral na tela inicial.
 // Céu polar com aurora, estrelas e lua; geleiras no horizonte; mar com ondas; neve caindo.
-// Os mundos do MVP são paradas em blocos de gelo ligadas por pedrinhas de gelo (a trilha):
-// 01 casa (orçamento), 02 cofre-iglu (metas e reserva), 03 farol (juros e tempo), 04 loja (crédito).
+// A cena mostra o ato da próxima missão: cada mundo é uma parada num bloco de gelo, ligada por pedrinhas (a trilha).
+// Ato I: 01 casa (orçamento), 02 cofre-iglu (metas), 03 farol (juros), 04 loja (crédito).
+// Ato II: 05 barraca do mercado (inflação), 06 escritório da cooperativa (dívidas), 07 torre de vigia (proteção),
+// 08 casa dos potes (poupança). Ato III: 09 bolsa do porto, 10 correio (a carta do Brasil), 11 guindaste do cais
+// estrangeiro, 12 prefeitura (impostos). Ato IV: 13 chalé à beira-mar (aposentadoria), 14 sala do conselho (plano final).
 // Parada concluída acende as janelas e ganha bandeira; parada ainda travada aparece só em contorno tracejado
 // (como os prédios por construir do Silk.web). O Penguin fica na parada da próxima missão.
 // Tudo é decorativo (aria-hidden): a legenda da figura diz o mesmo em texto.
@@ -9,6 +12,7 @@ import { s } from './ui.js';
 import { mascoteAnimado } from './mascote.js';
 
 const POS = [[128, 352], [298, 292], [474, 330], [632, 262]];
+const POS2 = [[210, 340], [520, 300]];
 const ESTRELAS = [[40, 30], [92, 64], [150, 22], [204, 52], [262, 18], [318, 70], [372, 34], [428, 60], [486, 20], [540, 48], [590, 26], [680, 40], [700, 92], [24, 104], [118, 120], [250, 104], [356, 116], [520, 102], [458, 132], [668, 140]];
 
 function defs() {
@@ -92,6 +96,63 @@ function predio(n, estado) {
     s('rect', { x: -10, y: -76, width: 20, height: 14, rx: 2, fill: LUZ[estado] === 'none' ? '#FFFFFF' : (estado === 'feito' ? '#FFE7A8' : '#9DBBD0') }),
     s('path', { d: 'M-13 -76L0 -88L13 -76Z', fill: '#2F6690' }), s('path', { d: 'M-18 -62H18', 'stroke-width': 2.4 }),
     s('path', { d: 'M-4 -2V-12H4V-2Z', fill: '#2F6690' }));
+  else if (n === '05') g = s('g', T, // barraca do mercado: toldo listrado, balcão e o peixe na balança
+    s('path', { d: 'M-30 -2V-34H30V-2Z', fill: '#F3E3CB' }),
+    s('path', { d: 'M-36 -34L-30 -50H30L36 -34Z', fill: '#FFFFFF' }),
+    s('path', { d: 'M-24 -50L-28 -34M-12 -50L-13 -34M0 -50V-34M12 -50L13 -34M24 -50L28 -34', fill: 'none', stroke: '#B3412E', 'stroke-width': 5 }),
+    s('path', { d: 'M-30 -14H30', 'stroke-width': 2.4 }),
+    s('path', { d: 'M-20 -22q8 -7 16 0q-8 7 -16 0ZM-4 -22l6 -5v10Z', fill: '#9FC2D9' }),
+    s('path', { d: 'M12 -30V-16M6 -24H18M6 -24l-3 6h6ZM18 -24l-3 6h6Z', fill: LUZ[estado] === 'none' ? '#FFFFFF' : '#FFD27A', 'stroke-width': 1.2 }));
+  else if (n === '06') g = s('g', T, // escritório da cooperativa: frontão, colunas e o papel do acordo
+    s('path', { d: 'M-32 -2V-40H32V-2Z', fill: '#F7FBFD' }),
+    s('path', { d: 'M-38 -40L0 -60L38 -40Z', fill: '#2F6690' }),
+    s('path', { d: 'M-22 -6V-36M-10 -6V-36M10 -6V-36M22 -6V-36', fill: 'none', stroke: '#9FC2D9', 'stroke-width': 3 }),
+    s('path', { d: 'M-36 -2H36', 'stroke-width': 2.4 }),
+    s('path', { d: 'M-6 -32H6V-16H-6Z', fill: LUZ[estado] === 'none' ? '#FFFFFF' : LUZ[estado] }), s('path', { d: 'M-3 -28H3M-3 -24H3M-3 -20H1', 'stroke-width': 1 }));
+  else if (n === '07') g = s('g', T, // torre de vigia com o escudo
+    s('path', { d: 'M-16 -2L-12 -64H12L16 -2Z', fill: '#F7FBFD' }),
+    s('path', { d: 'M-18 -64H18V-72H-18Z', fill: '#2F6690' }), s('path', { d: 'M-18 -72v-6h6v6m6 0v-6h6v6m6 0v-6h6v6', fill: '#2F6690' }),
+    s('path', { d: 'M0 -54l11 4v10c0 8 -5 13 -11 16c-6 -3 -11 -8 -11 -16v-10Z', fill: estado === 'feito' ? '#FFD27A' : '#E8A33D' }),
+    s('path', { d: 'M-5 -40l4 4l7 -8', fill: 'none', stroke: '#0E2A40', 'stroke-width': 2 }),
+    s('path', { d: 'M-4 -2V-14H4V-2Z', fill: '#2F6690' }));
+  else if (n === '08') g = s('g', T, // casa dos três potes (reserva, metas, longo prazo)
+    s('path', { d: 'M-32 -2V-36H32V-2Z', fill: '#F3E3CB' }),
+    s('path', { d: 'M-36 -36A36 22 0 0 1 36 -36Z', fill: '#2F6690' }),
+    neve('M-36 -36A36 22 0 0 1 36 -36Q28 -40 20 -37Q10 -42 0 -38Q-10 -42 -20 -37Q-28 -40 -36 -36Z'),
+    ...[-20, 0, 20].map((x, k) => s('path', { d: `M${x - 7} -28h14v4q2 2 2 6v10h-18v-10q0 -4 2 -6Z`, fill: LUZ[estado] === 'none' ? '#FFFFFF' : ['#FFD27A', '#9FC2D9', '#8FE9D0'][k], 'stroke-width': 1.3 })));
+  else if (n === '09') g = s('g', T, // bolsa do porto: o gráfico que sobe e desce na fachada
+    s('path', { d: 'M-34 -2V-46H34V-2Z', fill: '#F7FBFD' }),
+    s('path', { d: 'M-38 -46H38V-54H-38Z', fill: '#2F6690' }),
+    s('path', { d: 'M-26 -10H26V-38H-26Z', fill: LUZ[estado] === 'none' ? '#FFFFFF' : '#14324A' }),
+    s('path', { d: 'M-22 -16l9 -8l7 5l8 -12l6 4l8 -9', fill: 'none', stroke: estado === 'feito' ? '#8FE9D0' : '#9FC2D9', 'stroke-width': 2.4 }));
+  else if (n === '10') g = s('g', T, // correio: a carta que chegou do Brasil
+    s('path', { d: 'M-30 -2V-40H30V-2Z', fill: '#F3E3CB' }),
+    s('path', { d: 'M-36 -40L0 -60L36 -40Z', fill: '#2E7D5B' }),
+    neve('M-36 -40L0 -60L36 -40L30 -40Q22 -45 14 -42Q6 -48 0 -44Q-8 -48 -14 -42Q-22 -45 -30 -40Z'),
+    s('path', { d: 'M-18 -32H8V-16H-18Z', fill: LUZ[estado] === 'none' ? '#FFFFFF' : '#FFD27A' }), s('path', { d: 'M-18 -32l13 9l13 -9', fill: 'none', 'stroke-width': 1.4 }),
+    s('path', { d: 'M14 -2V-24H24V-2Z', fill: '#B36F12' }));
+  else if (n === '11') g = s('g', T, // cais estrangeiro: guindaste e contêiner
+    s('path', { d: 'M-30 -2V-20H10V-2Z', fill: '#E8A33D' }), s('path', { d: 'M-22 -4V-18M-14 -4V-18M-6 -4V-18M2 -4V-18', fill: 'none', 'stroke-width': 1.2 }),
+    s('path', { d: 'M20 -2V-72M20 -72H-24M20 -62L4 -72M20 -52L-6 -72', fill: 'none', stroke: '#2F6690', 'stroke-width': 3 }),
+    s('path', { d: 'M-18 -72V-46', fill: 'none', 'stroke-width': 1.4 }),
+    s('path', { d: 'M-24 -46H-12V-38H-24Z', fill: LUZ[estado] === 'none' ? '#FFFFFF' : '#FFD27A' }));
+  else if (n === '12') g = s('g', T, // prefeitura com o relógio (impostos e vigência)
+    s('path', { d: 'M-34 -2V-36H34V-2Z', fill: '#F7FBFD' }),
+    s('path', { d: 'M-12 -36V-62H12V-36Z', fill: '#F3E3CB' }), s('path', { d: 'M-16 -62L0 -74L16 -62Z', fill: '#2F6690' }),
+    s('circle', { cx: 0, cy: -50, r: 7, fill: LUZ[estado] === 'none' ? '#FFFFFF' : '#FFD27A' }), s('path', { d: 'M0 -50V-55M0 -50h4', 'stroke-width': 1.4 }),
+    jan(-28, -28), jan(16, -28), s('path', { d: 'M-6 -2V-20H6V-2Z', fill: '#B36F12' }));
+  else if (n === '13') g = s('g', T, // chalé à beira-mar, com o banco da varanda
+    s('path', { d: 'M-26 -2V-34H26V-2Z', fill: '#F3E3CB' }),
+    s('path', { d: 'M-34 -32L0 -58L34 -32Z', fill: '#B36F12' }),
+    neve('M-34 -32L0 -58L34 -32L28 -32Q20 -37 12 -34Q4 -40 -4 -35Q-12 -40 -20 -34Q-26 -37 -28 -32Z'),
+    s('circle', { cx: 0, cy: -22, r: 7, fill: LUZ[estado] === 'none' ? '#FFFFFF' : LUZ[estado] }),
+    s('path', { d: 'M30 -2V-12H48V-2M30 -12V-20', fill: 'none', stroke: '#7A5230', 'stroke-width': 2.4 }));
+  else if (n === '14') g = s('g', T, // sala do conselho: sino, bandeira e o plano pregado na porta
+    s('path', { d: 'M-34 -2V-38H34V-2Z', fill: '#F7FBFD' }),
+    s('path', { d: 'M-38 -38L0 -56L38 -38Z', fill: '#2F6690' }),
+    s('path', { d: 'M-8 -56V-72H8V-56Z', fill: '#F3E3CB' }), s('path', { d: 'M-4 -60a4 5 0 0 1 8 0Z', fill: '#E8A33D' }),
+    jan(-26, -30), jan(14, -30),
+    s('path', { d: 'M-8 -2V-24H8V-2Z', fill: '#B36F12' }), s('path', { d: 'M-5 -20H5V-12H-5Z', fill: LUZ[estado] === 'none' ? '#FFFFFF' : '#FFE7A8', 'stroke-width': 1 }));
   else g = s('g', T, // loja do crédito
     s('path', { d: 'M-30 -2V-40H30V-2Z', fill: '#F3E3CB' }),
     s('path', { d: 'M-34 -40H34V-52H-34Z', fill: '#2F6690' }),
@@ -126,18 +187,23 @@ function pedrinhas([x1, y1], [x2, y2], acesa) {
   return out;
 }
 
-// mundos: lista do conteúdo (C.mundos); feitos(m) = missões concluídas no mundo
-export function cenaPorto(mundos, feitos, falarAoChegar = false) {
+// mundos: lista do conteúdo (C.mundos); feitos(m) = missões concluídas no mundo; atos: C.atos (mundos de cada ato).
+// Mostra o ato onde está a próxima missão (o último, com tudo concluído). Devolve também o ato mostrado.
+export function cenaPorto(todos, feitos, falarAoChegar = false, atos = []) {
   const svg = s('svg', { viewBox: '0 0 720 430', preserveAspectRatio: 'xMidYMax meet', class: 'cena-porto', 'aria-hidden': 'true', focusable: 'false' }, defs(), ...ceu(), ...horizonte(), ...mar());
+  const proxGlobal = todos.find(m => feitos(m) !== m.missoes.length) || todos[todos.length - 1];
+  const ato = atos.find(a => a.mundos.includes(proxGlobal.numero)) || null;
+  const mundos = (ato ? todos.filter(m => ato.mundos.includes(m.numero)) : todos).slice(0, 4);
+  const posicoes = mundos.length <= 2 ? POS2 : POS;
   const estados = mundos.map(m => feitos(m) === m.missoes.length ? 'feito' : null);
   const prox = estados.findIndex(e => !e);
   mundos.forEach((m, k) => { if (!estados[k]) estados[k] = k === prox ? 'livre' : 'travado'; });
 
   // trilha de pedrinhas de gelo entre as paradas (acesa até onde você já chegou)
-  for (let k = 0; k < POS.length - 1 && k < mundos.length - 1; k++) svg.append(...pedrinhas(POS[k], POS[k + 1], estados[k] === 'feito'));
+  for (let k = 0; k < mundos.length - 1; k++) svg.append(...pedrinhas(posicoes[k], posicoes[k + 1], estados[k] === 'feito'));
 
   mundos.forEach((m, k) => {
-    const [x, y] = POS[k];
+    const [x, y] = posicoes[k];
     svg.append(bloco(x, y));
     if (k === prox) svg.append(s('ellipse', { class: 'aqui', cx: x, cy: y + 4, rx: 82, ry: 25, fill: 'none', stroke: '#F2B54E', 'stroke-width': 3 }));
     const p = predio(m.numero, estados[k]);
@@ -147,7 +213,7 @@ export function cenaPorto(mundos, feitos, falarAoChegar = false) {
 
   // o Penguin na parada da próxima missão (ou na última, com tudo concluído)
   const k = prox >= 0 ? prox : mundos.length - 1;
-  const [px, py] = POS[k];
+  const [px, py] = posicoes[k];
   const ave = mascoteAnimado({ tamanho: 'cena', chegar: true });
   ave.el.setAttribute('x', px - 132); ave.el.setAttribute('y', py - 116);
   ave.el.setAttribute('width', 140); ave.el.setAttribute('height', 122);
@@ -157,5 +223,5 @@ export function cenaPorto(mundos, feitos, falarAoChegar = false) {
   // neve caindo (desliga com "reduzir movimento")
   svg.append(s('g', { class: 'neve' }, ...Array.from({ length: 26 }, (_, i) =>
     s('circle', { class: `floco floco-${i % 5}`, cx: (i * 53 + 17) % 720, cy: -10 - (i * 37) % 120, r: 1.4 + (i % 3) * 0.8, fill: '#FFFFFF', opacity: 0.85 }))));
-  return { svg, ave };
+  return { svg, ave, ato };
 }

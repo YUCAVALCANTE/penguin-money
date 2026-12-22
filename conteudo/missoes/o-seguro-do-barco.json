@@ -1,0 +1,515 @@
+{
+ "id": "o-seguro-do-barco",
+ "mundo": "07",
+ "quem": "nara",
+ "titulo": {
+  "pt": "O seguro do barco",
+  "en": "The boat insurance"
+ },
+ "seo": {
+  "slug": "seguro-quando-vale-a-pena-premio-e-franquia",
+  "titulo": {
+   "pt": "Seguro: quando vale a pena? Prêmio, franquia e perda esperada (aula grátis)",
+   "en": "Insurance: when is it worth it? Premium, deductible and expected loss (free lesson)"
+  },
+  "descricao": {
+   "pt": "Entenda prêmio, franquia e perda esperada, e descubra quando um seguro protege de verdade e quando a reserva resolve. Aula grátis de educação financeira.",
+   "en": "Understand premium, deductible and expected loss, and find out when insurance really protects you and when savings do the job. Free personal finance lesson."
+  }
+ },
+ "abertura": {
+  "pt": "Penguin juntou dinheiro com Téo e os dois compraram um **barco de trabalho** de ₳ 15.000 para pescar e levar mergulhadores. Um corretor oferece seguro. Na mesma semana, a loja oferece \"garantia estendida\" para um fone de ₳ 120.",
+  "en": "Penguin pooled money with Téo and the two bought a ₳ 15,000 **work boat** to fish and carry divers. A broker offers insurance. The same week, the shop offers an \"extended warranty\" for ₳ 120 headphones."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Seguro é dividir um risco com muita gente: cada um paga um **prêmio** pequeno e certo para não arcar sozinho com uma perda grande e incerta.",
+    "en": "Insurance is sharing a risk with many people: each pays a small, certain **premium** so as not to bear a large, uncertain loss alone."
+   },
+   {
+    "pt": "Em média, o prêmio custa **mais** que a perda esperada (a seguradora tem custos e lucro). Por isso seguro vale para perdas que você **não conseguiria pagar**; perdas pequenas, a reserva cobre melhor.",
+    "en": "On average, the premium costs **more** than the expected loss (the insurer has costs and profit). So insurance is worth it for losses you **couldn't pay**; small losses are better covered by savings."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Prêmio",
+     "en": "Premium"
+    },
+    "def": {
+     "pt": "O que você paga à seguradora pelo seguro, por mês ou por ano.",
+     "en": "What you pay the insurer for the cover, monthly or yearly."
+    },
+    "dia": {
+     "pt": "₳ 450 por ano para segurar o barco.",
+     "en": "₳ 450 a year to insure the boat."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Franquia",
+     "en": "Deductible"
+    },
+    "def": {
+     "pt": "A parte do prejuízo que fica com você antes de a seguradora pagar.",
+     "en": "The part of the loss you pay before the insurer pays."
+    },
+    "dia": {
+     "pt": "Conserto de ₳ 4.000 com franquia de ₳ 1.000: a seguradora paga ₳ 3.000.",
+     "en": "A ₳ 4,000 repair with a ₳ 1,000 deductible: the insurer pays ₳ 3,000."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Perda esperada",
+     "en": "Expected loss"
+    },
+    "def": {
+     "pt": "Chance de a perda acontecer × valor da perda. É o custo médio do risco por ano.",
+     "en": "The chance the loss happens × the size of the loss. It's the risk's average cost per year."
+    },
+    "dia": {
+     "pt": "2% de chance de perder ₳ 15.000: ₳ 300 por ano.",
+     "en": "A 2% chance of losing ₳ 15,000: ₳ 300 a year."
+    },
+    "porto": {
+     "pt": "O risco de o barco afundar ou ser roubado.",
+     "en": "The risk of the boat sinking or being stolen."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Uma bicicleta de ₳ 1.000 tem 10% de chance de ser roubada no ano. O seguro custa ₳ 140 por ano.",
+    "en": "A ₳ 1,000 bike has a 10% chance of being stolen in a year. Insurance costs ₳ 140 a year."
+   },
+   "passos": [
+    {
+     "pt": "Perda esperada: 10% × 1.000 = **₳ 100** por ano.",
+     "en": "Expected loss: 10% × 1,000 = **₳ 100** a year."
+    },
+    {
+     "pt": "O prêmio (₳ 140) passa da perda esperada. Se ₳ 1.000 cabem na reserva, guardar costuma sair mais barato.",
+     "en": "The premium (₳ 140) beats the expected loss. If ₳ 1,000 fits in the savings, saving usually comes out cheaper."
+    }
+   ],
+   "conclusao": {
+    "pt": "Pergunte: se a perda acontecer, eu consigo pagar sem me afundar? Se não, o seguro faz sentido.",
+    "en": "Ask: if the loss happens, can I pay without sinking? If not, insurance makes sense."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Seguro faz mais sentido para…",
+    "en": "Insurance makes most sense for…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "perdas pequenas e frequentes, como um fone",
+      "en": "small, frequent losses, like headphones"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Essas a reserva cobre, sem pagar a margem da seguradora.",
+      "en": "Savings cover those, without paying the insurer's margin."
+     }
+    },
+    {
+     "texto": {
+      "pt": "perdas grandes que você não conseguiria pagar",
+      "en": "large losses you couldn't pay"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: é aí que dividir o risco protege a vida.",
+      "en": "Right: that's where sharing the risk protects your life."
+     }
+    },
+    {
+     "texto": {
+      "pt": "qualquer compra acima de ₳ 100",
+      "en": "any purchase over ₳ 100"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "O valor sozinho não decide: o que importa é se a perda te derrubaria.",
+      "en": "The amount alone doesn't decide: what matters is whether the loss would knock you down."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Pelos registros da capitania, um barco como o de vocês tem **2% de chance** por ano de afundar ou ser roubado. O barco vale **₳ 15.000**.",
+     "en": "By the harbour master's records, a boat like yours has a **2% chance** a year of sinking or being stolen. The boat is worth **₳ 15,000**."
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "pergunta": {
+     "pt": "Qual é a perda esperada por ano?",
+     "en": "What is the expected loss per year?"
+    },
+    "valor": 300,
+    "tol": 0.5,
+    "unidade": {
+     "pt": "₳",
+     "en": "₳"
+    },
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 3000,
+      "fb": {
+       "pt": "2% de 15.000 não é 3.000: confira a vírgula (0,02 × 15.000).",
+       "en": "2% of 15,000 isn't 3,000: check the decimal point (0.02 × 15,000)."
+      }
+     },
+     {
+      "valor": 15000,
+      "fb": {
+       "pt": "Esse é o prejuízo se acontecer. A perda esperada multiplica pela chance.",
+       "en": "That's the loss if it happens. Expected loss multiplies by the chance."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Perda esperada = chance × valor da perda.",
+     "en": "Expected loss = chance × size of the loss."
+    },
+    {
+     "pt": "0,02 × 15.000 = ?",
+     "en": "0.02 × 15,000 = ?"
+    },
+    {
+     "pt": "Exemplo resolvido: 0,02 × 15.000 = ₳ 300 por ano.",
+     "en": "Worked example: 0.02 × 15,000 = ₳ 300 a year."
+    }
+   ],
+   "regra": {
+    "pt": "Perda esperada = chance × valor. É o custo médio do risco.",
+    "en": "Expected loss = chance × amount. It's the risk's average cost."
+   }
+  },
+  {
+   "quem": "penguin",
+   "pergunta": [
+    {
+     "pt": "O seguro do barco custa **₳ 450 por ano**, mais que os ₳ 300 da perda esperada. Então é dinheiro jogado fora, né?",
+     "en": "The boat insurance costs **₳ 450 a year**, more than the ₳ 300 expected loss. So it's money thrown away, right?"
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Para Penguin e Téo, o seguro do barco…",
+     "en": "For Penguin and Téo, the boat insurance…"
+    },
+    "opcoes": [
+     {
+      "pt": "não vale: custa mais que a perda esperada",
+      "en": "isn't worth it: it costs more than the expected loss"
+     },
+     {
+      "pt": "pode valer: perder o barco seria um rombo que eles não pagariam",
+      "en": "may be worth it: losing the boat would be a hole they couldn't pay"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "Na média, o prêmio custa mais. Mas sem o barco, os dois perdem o trabalho e ₳ 15.000 que não têm. Seguro é para isso.",
+     "en": "On average, the premium costs more. But without the boat, both lose their work and ₳ 15,000 they don't have. That's what insurance is for."
+    }
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Por que um seguro pode valer a pena mesmo custando mais que a perda esperada?",
+     "en": "Why can insurance be worth it even when it costs more than the expected loss?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Porque troca uma perda grande e incerta por um custo pequeno e certo",
+       "en": "Because it swaps a large, uncertain loss for a small, certain cost"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: protege contra o rombo que derrubaria o orçamento e o trabalho.",
+       "en": "Right: it protects against the hole that would knock down the budget and the work."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Porque a seguradora sempre perde dinheiro",
+       "en": "Because the insurer always loses money"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Na média ela ganha: o prêmio passa da perda esperada.",
+       "en": "On average it wins: the premium beats the expected loss."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Porque todo seguro é obrigatório",
+       "en": "Because all insurance is mandatory"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Alguns são obrigatórios por lei; este é escolha.",
+       "en": "Some are required by law; this one is a choice."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Pense no pior caso: o barco some. O que acontece com os dois?",
+     "en": "Think of the worst case: the boat is gone. What happens to the two?"
+    },
+    {
+     "pt": "Eles têm ₳ 15.000 na reserva?",
+     "en": "Do they have ₳ 15,000 in savings?"
+    },
+    {
+     "pt": "Exemplo resolvido: ₳ 450 por ano é chato mas cabe; perder ₳ 15.000 e o trabalho não cabe. Seguro faz sentido.",
+     "en": "Worked example: ₳ 450 a year is annoying but fits; losing ₳ 15,000 and the work doesn't. Insurance makes sense."
+    }
+   ],
+   "regra": {
+    "pt": "Seguro vale para perdas grandes que você não conseguiria pagar, mesmo custando acima da perda esperada.",
+    "en": "Insurance is worth it for large losses you couldn't pay, even costing above the expected loss."
+   }
+  },
+  {
+   "quem": "teo",
+   "pergunta": [
+    {
+     "pt": "E o resto das ofertas? Me ajuda a separar o que vale segurar e o que a reserva cobre melhor.",
+     "en": "And the other offers? Help me sort what's worth insuring and what savings cover better."
+    }
+   ],
+   "bancada": {
+    "tipo": "classificar",
+    "titulo": {
+     "pt": "Seguro ou reserva?",
+     "en": "Insurance or savings?"
+    },
+    "categorias": [
+     {
+      "id": "seguro",
+      "texto": {
+       "pt": "Faz sentido segurar",
+       "en": "Worth insuring"
+      }
+     },
+     {
+      "id": "reserva",
+      "texto": {
+       "pt": "A reserva cobre melhor",
+       "en": "Savings cover it better"
+      }
+     }
+    ],
+    "itens": [
+     {
+      "texto": {
+       "pt": "O barco de trabalho de ₳ 15.000",
+       "en": "The ₳ 15,000 work boat"
+      },
+      "certa": "seguro"
+     },
+     {
+      "texto": {
+       "pt": "Garantia estendida de um fone de ₳ 120",
+       "en": "Extended warranty on ₳ 120 headphones"
+      },
+      "certa": "reserva",
+      "fb": {
+       "pt": "Se o fone quebrar, a reserva paga outro sem dor.",
+       "en": "If the headphones break, savings buy another painlessly."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Danos que o barco cause a outro barco ou a um mergulhador",
+       "en": "Damage the boat causes to another boat or a diver"
+      },
+      "certa": "seguro",
+      "fb": {
+       "pt": "Responsabilidade por terceiros pode passar de qualquer reserva.",
+       "en": "Liability to third parties can exceed any savings."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Óculos de ₳ 200",
+       "en": "₳ 200 glasses"
+      },
+      "certa": "reserva"
+     },
+     {
+      "texto": {
+       "pt": "Acidente que impeça Penguin de mergulhar por meses",
+       "en": "An accident that keeps Penguin from diving for months"
+      },
+      "certa": "seguro",
+      "fb": {
+       "pt": "Perder a renda por meses é um rombo grande.",
+       "en": "Losing income for months is a big hole."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Garantia estendida de uma chaleira de ₳ 90",
+       "en": "Extended warranty on a ₳ 90 kettle"
+      },
+      "certa": "reserva"
+     }
+    ],
+    "instrucao": {
+     "pt": "Separe e confira.",
+     "en": "Sort them, then check."
+    }
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "Pergunte: se acontecer, a reserva paga sem me derrubar?",
+     "en": "Ask: if it happens, can savings pay without knocking me down?"
+    },
+    {
+     "pt": "Coisas baratas: reserva. Perdas grandes, renda e danos a outras pessoas: seguro.",
+     "en": "Cheap things: savings. Large losses, income and harm to others: insurance."
+    },
+    {
+     "pt": "Exemplo resolvido: seguro = barco, danos a terceiros, acidente que tira a renda. Reserva = fone, óculos, chaleira.",
+     "en": "Worked example: insurance = boat, third-party damage, accident that takes the income. Savings = headphones, glasses, kettle."
+    }
+   ],
+   "regra": {
+    "pt": "Segure o que te derrubaria; deixe para a reserva o que ela paga sem dor.",
+    "en": "Insure what would knock you down; leave to savings what they pay painlessly."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "nara",
+  "pergunta": [
+   {
+    "pt": "Uma tempestade amassou o casco: o conserto custa **₳ 4.000**. A apólice tem **franquia de ₳ 1.000**.",
+    "en": "A storm dented the hull: the repair costs **₳ 4,000**. The policy has a **₳ 1,000 deductible**."
+   }
+  ],
+  "resposta": {
+   "tipo": "numero",
+   "pergunta": {
+    "pt": "Quanto a seguradora paga?",
+    "en": "How much does the insurer pay?"
+   },
+   "valor": 3000,
+   "tol": 0.5,
+   "unidade": {
+    "pt": "₳",
+    "en": "₳"
+   },
+   "casas": 0,
+   "erros": [
+    {
+     "valor": 4000,
+     "fb": {
+      "pt": "A franquia fica com o segurado: tire os ₳ 1.000.",
+      "en": "The deductible stays with the policyholder: take off the ₳ 1,000."
+     }
+    },
+    {
+     "valor": 1000,
+     "fb": {
+      "pt": "₳ 1.000 é a parte de Penguin e Téo. A seguradora paga o resto.",
+      "en": "₳ 1,000 is Penguin and Téo's part. The insurer pays the rest."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "A franquia é a parte do prejuízo que fica com vocês.",
+    "en": "The deductible is the part of the loss you keep."
+   },
+   {
+    "pt": "Seguradora paga = prejuízo − franquia.",
+    "en": "Insurer pays = loss − deductible."
+   },
+   {
+    "pt": "Exemplo resolvido: 4.000 − 1.000 = ₳ 3.000. Os ₳ 1.000 saem da reserva.",
+    "en": "Worked example: 4,000 − 1,000 = ₳ 3,000. The ₳ 1,000 come out of savings."
+   }
+  ],
+  "regra": {
+   "pt": "Com franquia, a seguradora paga o prejuízo menos a franquia; a reserva cobre a franquia.",
+   "en": "With a deductible, the insurer pays the loss minus the deductible; savings cover the deductible."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "penguin",
+   "pergunta": {
+    "pt": "Comprei um produto com defeito e a loja não resolve. Qual é o caminho?",
+    "en": "I bought a faulty product and the shop won't fix it. What's the path?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Desistir: quem comprou assumiu o risco",
+       "en": "Give up: the buyer took the risk"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Quem compra tem direitos: produto com defeito tem conserto, troca ou devolução previstos.",
+       "en": "Buyers have rights: faulty products have repair, exchange or refund remedies."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Registrar a reclamação na empresa, guardar o protocolo e, sem solução, ir ao órgão de defesa do consumidor",
+       "en": "Complain to the company, keep the reference number and, with no fix, go to the consumer protection agency"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: canal oficial e registro de tudo.",
+       "en": "Right: official channel and a record of everything."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Postar a nota fiscal e os dados do cartão para provar",
+       "en": "Post the receipt and card details to prove it"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Nunca exponha dados do cartão.",
+       "en": "Never expose card details."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Seguro divide um risco: prêmio pequeno e certo contra perda grande e incerta. Perda esperada = chance × valor; o prêmio costuma passar dela, então segure o que te derrubaria e deixe o pequeno para a reserva. Com franquia, a seguradora paga o prejuízo menos a franquia.",
+  "en": "Insurance shares a risk: a small, certain premium against a large, uncertain loss. Expected loss = chance × amount; the premium usually beats it, so insure what would knock you down and leave the small stuff to savings. With a deductible, the insurer pays the loss minus the deductible."
+ }
+}

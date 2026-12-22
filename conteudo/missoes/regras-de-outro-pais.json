@@ -1,0 +1,523 @@
+{
+ "id": "regras-de-outro-pais",
+ "mundo": "11",
+ "quem": "nara",
+ "titulo": {
+  "pt": "Regras de outro país",
+  "en": "Another country's rules"
+ },
+ "seo": {
+  "slug": "apr-juros-anuais-e-regras-financeiras-de-outros-paises",
+  "titulo": {
+   "pt": "APR, juros anuais e regras financeiras de outros países: aula grátis",
+   "en": "APR, annual interest and other countries' financial rules: free lesson"
+  },
+  "descricao": {
+   "pt": "Entenda a APR, a diferença entre taxa nominal e efetiva, e por que regras como 401(k) ou FDIC valem só no país delas. Aula grátis de educação financeira, com fontes.",
+   "en": "Understand APR, the gap between nominal and effective rates, and why rules like the 401(k) or FDIC only apply in their own country. Free personal finance lesson, with sources."
+  }
+ },
+ "abertura": {
+  "pt": "Em Porto Boreal, Penguin vê anúncios com siglas que nunca viu: \"APR\", \"índice\", contas de aposentadoria com nome de número. Nara avisa: **cada país tem suas regras**, e copiar uma dica de fora pode dar errado em casa.",
+  "en": "In Porto Boreal, Penguin sees ads with acronyms he's never seen: \"APR\", \"index\", retirement accounts named after numbers. Nara warns: **each country has its own rules**, and copying a tip from abroad can go wrong at home."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Em vários países, o crédito é anunciado pela **APR** (annual percentage rate): uma taxa **anual** que soma juros e custos, calculada como a taxa do período × número de períodos no ano. O custo real no ano, com juros sobre juros, é um pouco maior: a taxa **efetiva**.",
+    "en": "In several countries, credit is advertised by its **APR** (annual percentage rate): a **yearly** rate including interest and costs, worked out as the period rate × periods per year. The real yearly cost, with compounding, is a bit higher: the **effective** rate."
+   },
+   {
+    "pt": "Instrumentos com o mesmo nome podem não existir, ou ter outra regra, em outro país. Nos Estados Unidos, por exemplo, há contas de aposentadoria como a **401(k)** e a **IRA**, e a garantia de depósitos é a **FDIC**. No Brasil, nada disso vale: lá há FGTS, Tesouro Direto e FGC.",
+    "en": "Instruments with the same name may not exist, or follow another rule, in another country. In the United States, for example, there are retirement accounts like the **401(k)** and the **IRA**, and the deposit guarantee is the **FDIC**. In Brazil, none of that applies: there it's FGTS, Tesouro Direto and the FGC."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "APR",
+     "en": "APR"
+    },
+    "def": {
+     "pt": "Taxa anual que inclui juros e custos, usada para anunciar crédito em vários países. É nominal: taxa do mês × 12.",
+     "en": "A yearly rate including interest and costs, used to advertise credit in several countries. It's nominal: monthly rate × 12."
+    },
+    "dia": {
+     "pt": "2% ao mês → APR de 24%.",
+     "en": "2% a month → 24% APR."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Taxa efetiva anual",
+     "en": "Effective annual rate"
+    },
+    "def": {
+     "pt": "O custo real em um ano, com juros sobre juros: (1 + taxa do mês)¹² − 1.",
+     "en": "The real cost over a year, with compounding: (1 + monthly rate)¹² − 1."
+    },
+    "dia": {
+     "pt": "2% ao mês → 26,8% ao ano.",
+     "en": "2% a month → 26.8% a year."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Fundo de índice",
+     "en": "Index fund"
+    },
+    "def": {
+     "pt": "Fundo que copia uma cesta de ações ou títulos (um índice), em geral com taxa baixa. Existe em muitos países, com regras locais.",
+     "en": "A fund that copies a basket of shares or bonds (an index), usually at a low fee. It exists in many countries, under local rules."
+    },
+    "dia": {
+     "pt": "Um fundo que segue as 100 maiores empresas de um país.",
+     "en": "A fund that tracks a country's 100 largest companies."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Um cartão em Porto Boreal cobra 1,5% ao mês.",
+    "en": "A Porto Boreal card charges 1.5% a month."
+   },
+   "passos": [
+    {
+     "pt": "APR (nominal): 1,5 × 12 = **18%**.",
+     "en": "APR (nominal): 1.5 × 12 = **18%**."
+    },
+    {
+     "pt": "Efetiva: 1,015¹² − 1 ≈ **19,6%** ao ano.",
+     "en": "Effective: 1.015¹² − 1 ≈ **19.6%** a year."
+    }
+   ],
+   "conclusao": {
+    "pt": "A APR ajuda a comparar ofertas no mesmo país; o custo real no ano é a efetiva.",
+    "en": "APR helps compare offers in the same country; the real yearly cost is the effective rate."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Um vídeo estrangeiro recomenda uma \"conta de aposentadoria com benefício fiscal\" do país dele. Ela vale para quem mora em outro país?",
+    "en": "A foreign video recommends a \"tax-advantaged retirement account\" from its country. Does it apply to someone living elsewhere?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Sim: dica de finanças vale em qualquer lugar",
+      "en": "Yes: money tips apply anywhere"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Benefício fiscal é regra do país que o criou.",
+      "en": "A tax benefit is a rule of the country that created it."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Em geral não: regras e benefícios são do país de origem; confira a regra de onde você mora",
+      "en": "Usually not: rules and benefits belong to the country of origin; check the rules where you live"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso.",
+      "en": "Right."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Só se o vídeo for recente",
+      "en": "Only if the video is recent"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Mesmo recente, a regra é de outro país.",
+      "en": "Even if recent, it's another country's rule."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Um crédito em Porto Boreal cobra **2% ao mês**. No anúncio, eles mostram a APR.",
+     "en": "A Porto Boreal loan charges **2% a month**. The ad shows the APR."
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "pergunta": {
+     "pt": "Qual é a APR anunciada, em %?",
+     "en": "What's the advertised APR, in %?"
+    },
+    "valor": 24,
+    "tol": 0.05,
+    "unidade": {
+     "pt": "% ao ano",
+     "en": "% a year"
+    },
+    "casas": 1,
+    "erros": [
+     {
+      "valor": 26.82,
+      "tol": 0.05,
+      "fb": {
+       "pt": "Essa é a taxa efetiva (com juros compostos). A APR é nominal: 2 × 12.",
+       "en": "That's the effective rate (compounded). APR is nominal: 2 × 12."
+      }
+     },
+     {
+      "valor": 2,
+      "fb": {
+       "pt": "Essa é a taxa do mês. A APR é anual.",
+       "en": "That's the monthly rate. APR is yearly."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "APR = taxa do período × períodos no ano.",
+     "en": "APR = period rate × periods per year."
+    },
+    {
+     "pt": "2% × 12 = ?",
+     "en": "2% × 12 = ?"
+    },
+    {
+     "pt": "Exemplo resolvido: 2 × 12 = 24% de APR.",
+     "en": "Worked example: 2 × 12 = 24% APR."
+    }
+   ],
+   "regra": {
+    "pt": "APR = taxa do mês × 12 (nominal). Serve para comparar crédito no mesmo país.",
+    "en": "APR = monthly rate × 12 (nominal). It's for comparing credit in the same country."
+   }
+  },
+  {
+   "quem": "penguin",
+   "pergunta": [
+    {
+     "pt": "Mas se os juros são cobrados todo mês sobre o saldo, quanto pesa de verdade em um ano?",
+     "en": "But if interest is charged every month on the balance, how much does it really weigh in a year?"
+    }
+   ],
+   "bancada": {
+    "tipo": "juros",
+    "titulo": {
+     "pt": "2% ao mês, por 12 meses",
+     "en": "2% a month, for 12 months"
+    },
+    "unidade": "mes",
+    "taxa": 0.02,
+    "periodos": 12,
+    "principal": 1000,
+    "controles": [],
+    "series": [
+     {
+      "nome": {
+       "pt": "Juros compostos (o que acontece)",
+       "en": "Compound interest (what happens)"
+      },
+      "tipo": "composto"
+     },
+     {
+      "nome": {
+       "pt": "Juros simples (a conta da APR)",
+       "en": "Simple interest (the APR sum)"
+      },
+      "tipo": "simples"
+     }
+    ],
+    "instrucao": {
+     "pt": "Veja ₳ 1.000 devidos por 12 meses, sem pagar nada.",
+     "en": "Look at ₳ 1,000 owed for 12 months, with nothing paid."
+    }
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Qual é o custo efetivo em um ano?",
+     "en": "What's the effective cost over a year?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "24%, igual à APR",
+       "en": "24%, the same as APR"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "A APR ignora os juros sobre juros: a linha composta termina acima.",
+       "en": "APR ignores compounding: the compound line ends higher."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Uns 26,8%",
+       "en": "About 26.8%"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: 1,02¹² − 1 ≈ 26,8%; ₳ 1.000 viram ₳ 1.268.",
+       "en": "Right: 1.02¹² − 1 ≈ 26.8%; ₳ 1,000 becomes ₳ 1,268."
+      }
+     },
+     {
+      "texto": {
+       "pt": "2%",
+       "en": "2%"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Isso é só um mês.",
+       "en": "That's just one month."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Olhe o saldo final da linha de juros compostos.",
+     "en": "Look at the compound line's final balance."
+    },
+    {
+     "pt": "(saldo final ÷ 1.000) − 1.",
+     "en": "(final balance ÷ 1,000) − 1."
+    },
+    {
+     "pt": "Exemplo resolvido: 1.268,24 ÷ 1.000 − 1 = 26,8% ao ano.",
+     "en": "Worked example: 1,268.24 ÷ 1,000 − 1 = 26.8% a year."
+    }
+   ],
+   "regra": {
+    "pt": "Efetiva anual = (1 + taxa do mês)¹² − 1; é sempre maior que a APR quando há juros sobre juros.",
+    "en": "Effective annual = (1 + monthly rate)¹² − 1; it's always above APR when interest compounds."
+   }
+  },
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Para não misturar países: cada instrumento com o seu lugar. (Regras reais, conferidas em dezembro de 2026 nas fontes oficiais: gov.br, fgc.org.br, fdic.gov, irs.gov.)",
+     "en": "So as not to mix countries: each instrument in its place. (Real rules, checked in December 2026 at the official sources: gov.br, fgc.org.br, fdic.gov, irs.gov.)"
+    }
+   ],
+   "bancada": {
+    "tipo": "classificar",
+    "titulo": {
+     "pt": "Brasil ou Estados Unidos?",
+     "en": "Brazil or the United States?"
+    },
+    "categorias": [
+     {
+      "id": "br",
+      "texto": {
+       "pt": "Brasil",
+       "en": "Brazil"
+      }
+     },
+     {
+      "id": "eua",
+      "texto": {
+       "pt": "Estados Unidos",
+       "en": "United States"
+      }
+     }
+    ],
+    "itens": [
+     {
+      "texto": {
+       "pt": "FGTS",
+       "en": "FGTS"
+      },
+      "certa": "br"
+     },
+     {
+      "texto": {
+       "pt": "401(k), conta de aposentadoria ligada ao emprego",
+       "en": "401(k), employer-linked retirement account"
+      },
+      "certa": "eua"
+     },
+     {
+      "texto": {
+       "pt": "Tesouro Direto",
+       "en": "Tesouro Direto"
+      },
+      "certa": "br"
+     },
+     {
+      "texto": {
+       "pt": "IRA, conta individual de aposentadoria",
+       "en": "IRA, individual retirement account"
+      },
+      "certa": "eua"
+     },
+     {
+      "texto": {
+       "pt": "FDIC, garantia de depósitos de até US$ 250 mil por depositante, por banco, por categoria de conta",
+       "en": "FDIC, deposit insurance up to US$ 250k per depositor, per bank, per ownership category"
+      },
+      "certa": "eua"
+     },
+     {
+      "texto": {
+       "pt": "FGC, garantia de até R$ 250 mil por CPF por instituição",
+       "en": "FGC, guarantee up to R$ 250k per taxpayer per institution"
+      },
+      "certa": "br"
+     }
+    ],
+    "instrucao": {
+     "pt": "Separe e confira.",
+     "en": "Sort them, then check."
+    }
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "Siglas com R$ ou CPF são do Brasil; com US$, dos Estados Unidos.",
+     "en": "Acronyms with R$ or CPF are Brazil's; with US$, the United States'."
+    },
+    {
+     "pt": "FGTS e Tesouro Direto você viu no mundo 10.",
+     "en": "You saw FGTS and Tesouro Direto in world 10."
+    },
+    {
+     "pt": "Exemplo resolvido: Brasil = FGTS, Tesouro Direto, FGC. Estados Unidos = 401(k), IRA, FDIC.",
+     "en": "Worked example: Brazil = FGTS, Tesouro Direto, FGC. United States = 401(k), IRA, FDIC."
+    }
+   ],
+   "regra": {
+    "pt": "Cada instrumento e cada garantia valem no seu país, com as regras de lá. Não misture cenários.",
+    "en": "Each instrument and guarantee applies in its own country, under its rules. Don't mix scenarios."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "teo",
+  "pergunta": [
+   {
+    "pt": "Vi um blog estrangeiro dizendo: \"coloque tudo na conta de aposentadoria X, o governo devolve 20%\". Moro em Porto Austral e nunca morei fora.",
+    "en": "I saw a foreign blog saying: \"put everything in retirement account X, the government gives back 20%\". I live in Porto Austral and have never lived abroad."
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "pergunta": {
+    "pt": "O que Téo deve fazer com essa dica?",
+    "en": "What should Téo do with this tip?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Seguir, porque o blog é famoso",
+      "en": "Follow it, because the blog is famous"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Fama não muda as regras do país de Téo.",
+      "en": "Fame doesn't change the rules of Téo's country."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Entender que é regra de outro país e procurar o equivalente nas fontes oficiais de onde ele mora",
+      "en": "Understand it's another country's rule and look for the equivalent at the official sources where he lives"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: benefício fiscal vale para quem está no sistema daquele país.",
+      "en": "Right: a tax benefit applies to those in that country's system."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Abrir a conta X pela internet mesmo assim",
+      "en": "Open account X online anyway"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Normalmente nem é possível, e pode criar obrigações fiscais em dois países.",
+      "en": "It's usually not even possible, and may create tax obligations in two countries."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "De que país é a regra do blog?",
+    "en": "Which country's rule is the blog's?"
+   },
+   {
+    "pt": "Téo paga imposto e se aposenta em que sistema?",
+    "en": "In which system does Téo pay tax and retire?"
+   },
+   {
+    "pt": "Exemplo resolvido: a dica é do sistema de outro país. Téo procura, nas fontes oficiais de Porto Austral, se existe algo parecido e quais são as regras.",
+    "en": "Worked example: the tip belongs to another country's system. Téo checks Porto Austral's official sources for something similar and its rules."
+   }
+  ],
+  "regra": {
+   "pt": "Dica de finanças de outro país: confira se a regra existe e vale onde você mora.",
+   "en": "A money tip from another country: check whether the rule exists and applies where you live."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "nara",
+   "pergunta": {
+    "pt": "A garantia de depósitos dos Estados Unidos (FDIC) cobre, segundo fdic.gov…",
+    "en": "The United States deposit insurance (FDIC) covers, according to fdic.gov…"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "até US$ 250 mil por depositante, por banco, por categoria de conta",
+       "en": "up to US$ 250k per depositor, per bank, per ownership category"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso, e é regra dos Estados Unidos, não do Brasil.",
+       "en": "Right, and it's a United States rule, not Brazil's."
+      }
+     },
+     {
+      "texto": {
+       "pt": "até R$ 250 mil por CPF",
+       "en": "up to R$ 250k per CPF"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Essa é a do FGC, no Brasil.",
+       "en": "That's the FGC's, in Brazil."
+      }
+     },
+     {
+      "texto": {
+       "pt": "qualquer valor",
+       "en": "any amount"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Há limite.",
+       "en": "There's a limit."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "APR é a taxa anual nominal (taxa do mês × 12) usada para anunciar crédito em vários países; a efetiva, com juros sobre juros, é maior: (1 + taxa do mês)¹² − 1. Cada país tem seus instrumentos e garantias (EUA: 401(k), IRA, FDIC; Brasil: FGTS, Tesouro Direto, FGC). Dica de fora: confira se a regra vale onde você mora.",
+  "en": "APR is the nominal annual rate (monthly rate × 12) used to advertise credit in several countries; the effective rate, with compounding, is higher: (1 + monthly rate)¹² − 1. Each country has its own instruments and guarantees (US: 401(k), IRA, FDIC; Brazil: FGTS, Tesouro Direto, FGC). A tip from abroad: check whether the rule applies where you live."
+ }
+}

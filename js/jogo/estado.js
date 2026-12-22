@@ -130,3 +130,15 @@ export function diasNaSemana(d = hoje()) {
   const ini = inicioDaSemana(d);
   return E.dias.filter(x => x >= ini && x <= d).length;
 }
+
+// Explicações escritas pela pessoa (desafios dos atos e projeto final). Ficam só neste aparelho, numa chave
+// separada do progresso: não vão para a nuvem junto com a conta.
+const CHAVE_TEXTOS = 'penguin-money:textos';
+export function textos() {
+  try { return JSON.parse(localStorage.getItem(CHAVE_TEXTOS) || '{}'); } catch { return {}; }
+}
+export function salvarTexto(id, indice, texto) {
+  const tudo = textos();
+  tudo[`${id}:${indice}`] = { texto: String(texto).slice(0, 4000), em: Date.now() };
+  try { localStorage.setItem(CHAVE_TEXTOS, JSON.stringify(tudo)); } catch { /* sem armazenamento: segue sem guardar */ }
+}

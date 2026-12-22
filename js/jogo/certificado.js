@@ -1,4 +1,4 @@
-// Penguin.money: certificado do MVP (mundos 01 a 04), com código de validação e QR pela base comum do hub
+// Penguin.money: certificado do curso completo (os 14 mundos e o projeto final), com código de validação e QR pela base comum do hub
 // (docs/certificados.md da Code Fauna: sigla PMN, emissão só para quem entrou e concluiu, conferida no banco).
 // Sem conta, o certificado aparece sem código, com o aviso de que só o emitido pela conta é validável.
 import { t, tx, L, getLang } from './i18n.js';
@@ -96,7 +96,7 @@ export function telaCertificado(C, raiz) {
     h('p', { class: 'cert-marca' }, 'Code Fauna · Penguin.money'),
     h('h2', { id: 'cert-h' }, L('Certificado de conclusão', 'Certificate of completion')),
     h('p', { class: 'cert-texto' }, L('Certificamos que', 'This certifies that'), ' ', nomeTxt, ' ',
-      L(`concluiu as ${total} missões dos quatro primeiros mundos de Penguin.money · Educação financeira, montando orçamentos, planejando metas e reserva, prevendo o efeito dos juros e comparando ofertas de crédito pelo custo total, e resolvendo cada caso novo.`, `completed all ${total} missions in the first four worlds of Penguin.money · Personal finance, building budgets, planning goals and an emergency fund, predicting the effect of interest and comparing credit offers by total cost, and solving each new case.`)),
+      L(`concluiu as ${total} missões dos 14 mundos de Penguin.money · Educação financeira, do orçamento e da reserva aos juros, crédito, dívidas, proteção, investimentos, impostos e aposentadoria, e entregou o projeto final: um plano financeiro de 12 meses avaliado por rubrica.`, `completed all ${total} missions across the 14 worlds of Penguin.money · Personal finance, from budgeting and emergency funds to interest, credit, debt, protection, investing, taxes and retirement, and delivered the final project: a 12-month financial plan assessed by a rubric.`)),
     h('ul', { class: 'cert-labs' }, C.mundos.map(m => h('li', {}, h('b', {}, L(`Mundo ${m.numero}`, `World ${m.numero}`)), ' · ', h('span', { lang: 'en' }, m.nome), ` · ${tx(m.tema)}`))),
     carga,
     conquistas.length ? h('div', { class: 'cert-selos' }, conquistas.map(c => h('span', { class: 'selo' }, seloSVG(c, true), h('small', {}, L(c.nome.pt, c.nome.en))))) : null,

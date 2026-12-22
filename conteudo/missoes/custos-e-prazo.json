@@ -1,0 +1,545 @@
+{
+ "id": "custos-e-prazo",
+ "mundo": "09",
+ "quem": "nara",
+ "titulo": {
+  "pt": "Custos e prazo",
+  "en": "Costs and horizon"
+ },
+ "seo": {
+  "slug": "taxa-de-administracao-prazo-e-perfil-de-investidor",
+  "titulo": {
+   "pt": "Taxa de administração, prazo e perfil de investidor: aula grátis",
+   "en": "Management fees, time horizon and investor profile: free lesson"
+  },
+  "descricao": {
+   "pt": "Veja quanto uma taxa de administração come em 20 anos, combine o prazo de cada objetivo com o risco e entenda o perfil de investidor. Aula grátis, sem recomendação.",
+   "en": "See how much a management fee eats in 20 years, match each goal's horizon with risk and understand investor profiles. Free lesson, no advice."
+  }
+ },
+ "abertura": {
+  "pt": "Dois fundos do porto investem em quase as mesmas coisas. Um cobra **0,5% ao ano** de taxa; o outro, **2%**, e tem um folheto bonito dizendo que \"rendeu 20% no ano passado\". Penguin quer entender o que pesa mais no longo prazo.",
+  "en": "Two harbour funds invest in almost the same things. One charges a **0.5% a year** fee; the other, **2%**, with a glossy leaflet saying it \"returned 20% last year\". Penguin wants to understand what weighs most in the long run."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Fundos e serviços cobram **taxas** todo ano sobre o saldo. Parecem pequenas, mas são certas e compõem como juros, só que contra você. O retorno futuro é incerto; a taxa, não.",
+    "en": "Funds and services charge **fees** every year on the balance. They look small, but they're certain and they compound like interest, just against you. Future returns are uncertain; the fee isn't."
+   },
+   {
+    "pt": "Cada objetivo tem um **prazo**: quanto mais longo, mais oscilação dá para aguentar. E cada pessoa tem um **perfil**: o quanto aceita ver o saldo cair sem largar o plano.",
+    "en": "Each goal has a **horizon**: the longer it is, the more swing you can bear. And each person has a **profile**: how much they accept seeing the balance fall without abandoning the plan."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Taxa de administração",
+     "en": "Management fee"
+    },
+    "def": {
+     "pt": "Percentual cobrado por ano sobre o saldo de um fundo, faça chuva ou faça sol.",
+     "en": "A yearly percentage charged on a fund's balance, rain or shine."
+    },
+    "dia": {
+     "pt": "2% ao ano sobre ₳ 10.000: ₳ 200 no primeiro ano.",
+     "en": "2% a year on ₳ 10,000: ₳ 200 in the first year."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Horizonte",
+     "en": "Time horizon"
+    },
+    "def": {
+     "pt": "Quando o dinheiro vai ser usado.",
+     "en": "When the money will be used."
+    },
+    "dia": {
+     "pt": "A aposentadoria de Penguin: daqui a 35 anos.",
+     "en": "Penguin's retirement: 35 years away."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Perfil de investidor",
+     "en": "Investor profile"
+    },
+    "def": {
+     "pt": "O quanto a pessoa tolera perdas temporárias, pelo seu prazo, objetivo e jeito. Instituições costumam aplicar um questionário antes de oferecer produtos.",
+     "en": "How much a person tolerates temporary losses, given their horizon, goal and temperament. Institutions usually run a questionnaire before offering products."
+    },
+    "dia": {
+     "pt": "Quem perde o sono com quedas tem perfil mais conservador.",
+     "en": "Someone who loses sleep over drops has a more conservative profile."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "₳ 10.000 num fundo que rende 8% ao ano antes da taxa. Taxa de 2% ao ano.",
+    "en": "₳ 10,000 in a fund earning 8% a year before the fee. A 2% yearly fee."
+   },
+   "passos": [
+    {
+     "pt": "Sobra para você: 8% − 2% = **6% ao ano** (aproximadamente).",
+     "en": "What's left for you: 8% − 2% = **6% a year** (approximately)."
+    },
+    {
+     "pt": "A taxa leva 1/4 do rendimento todo ano, e essa diferença também deixaria de render juros.",
+     "en": "The fee takes 1/4 of the return every year, and that gap also stops earning interest."
+    }
+   ],
+   "conclusao": {
+    "pt": "Taxa alta precisa de um motivo muito forte. Retorno passado não é esse motivo.",
+    "en": "A high fee needs a very strong reason. Past returns aren't that reason."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Um fundo rendeu 20% no ano passado. Isso garante…",
+    "en": "A fund returned 20% last year. That guarantees…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Que vai render bem este ano",
+      "en": "That it'll do well this year"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Retorno passado não garante retorno futuro.",
+      "en": "Past returns don't guarantee future returns."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Nada sobre o futuro: a taxa, sim, é certa",
+      "en": "Nothing about the future: the fee, though, is certain"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso.",
+      "en": "Right."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Que a taxa vale a pena",
+      "en": "That the fee is worth it"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Um ano bom pode ser sorte; a taxa é cobrada todos os anos.",
+      "en": "A good year can be luck; the fee is charged every year."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Os dois fundos rendem **8% ao ano antes da taxa**. O Fundo Farol cobra 0,5% (sobra **7,5%**); o Fundo Estrela cobra 2% (sobra **6%**). Penguin deixaria **₳ 10.000** por **20 anos**.",
+     "en": "Both funds earn **8% a year before the fee**. Lighthouse Fund charges 0.5% (leaving **7.5%**); Star Fund charges 2% (leaving **6%**). Penguin would leave **₳ 10,000** for **20 years**."
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Em 20 anos, a diferença de 1,5 ponto por ano de taxa custa uns…",
+     "en": "In 20 years, the 1.5-point yearly fee gap costs about…"
+    },
+    "opcoes": [
+     {
+      "pt": "₳ 300 (1,5% de 10.000, uma vez)",
+      "en": "₳ 300 (1.5% of 10,000, once)"
+     },
+     {
+      "pt": "₳ 3.000",
+      "en": "₳ 3,000"
+     },
+     {
+      "pt": "mais de ₳ 10.000",
+      "en": "over ₳ 10,000"
+     }
+    ],
+    "certa": 2,
+    "explica": {
+     "pt": "A taxa é cobrada todo ano, e o que ela leva deixa de render juros: a diferença passa de ₳ 10.000, o valor inteiro aplicado.",
+     "en": "The fee is charged every year, and what it takes stops earning interest: the gap passes ₳ 10,000, the whole amount invested."
+    }
+   },
+   "bancada": {
+    "tipo": "juros",
+    "titulo": {
+     "pt": "Mesmo fundo, taxas diferentes",
+     "en": "Same fund, different fees"
+    },
+    "taxa": 0.075,
+    "periodos": 20,
+    "principal": 10000,
+    "controles": [],
+    "series": [
+     {
+      "nome": {
+       "pt": "Fundo Farol (taxa 0,5%)",
+       "en": "Lighthouse Fund (0.5% fee)"
+      },
+      "tipo": "composto"
+     },
+     {
+      "nome": {
+       "pt": "Fundo Estrela (taxa 2%)",
+       "en": "Star Fund (2% fee)"
+      },
+      "tipo": "composto",
+      "taxa": 0.06
+     }
+    ],
+    "instrucao": {
+     "pt": "Compare os saldos finais.",
+     "en": "Compare the final balances."
+    }
+   },
+   "resposta": {
+    "tipo": "numero",
+    "pergunta": {
+     "pt": "Quanto o Fundo Farol tem a mais no fim de 20 anos? (em ₳, sem centavos)",
+     "en": "How much more does Lighthouse Fund have after 20 years? (in ₳, no cents)"
+    },
+    "valor": 10407,
+    "tol": 2,
+    "unidade": {
+     "pt": "₳",
+     "en": "₳"
+    },
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 3000,
+      "tol": 5,
+      "fb": {
+       "pt": "Isso seria 1,5% × 10.000 × 20, sem juros sobre juros. Use os saldos do painel.",
+       "en": "That would be 1.5% × 10,000 × 20, with no compounding. Use the panel's balances."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "O painel mostra o saldo final de cada fundo.",
+     "en": "The panel shows each fund's final balance."
+    },
+    {
+     "pt": "Diferença = Farol − Estrela.",
+     "en": "Difference = Lighthouse − Star."
+    },
+    {
+     "pt": "Exemplo resolvido: 42.478,51 − 32.071,35 ≈ ₳ 10.407.",
+     "en": "Worked example: 42,478.51 − 32,071.35 ≈ ₳ 10,407."
+    }
+   ],
+   "regra": {
+    "pt": "Taxa pequena por ano vira diferença grande no longo prazo: compare custos antes do retorno passado.",
+    "en": "A small yearly fee becomes a big gap over the long run: compare costs before past returns."
+   }
+  },
+  {
+   "quem": "penguin",
+   "pergunta": [
+    {
+     "pt": "Cada dinheiro meu tem um prazo. Quais aguentam oscilar e quais precisam de estabilidade?",
+     "en": "Each of my money has a horizon. Which can bear swings and which need stability?"
+    }
+   ],
+   "bancada": {
+    "tipo": "classificar",
+    "titulo": {
+     "pt": "Prazo e oscilação",
+     "en": "Horizon and swings"
+    },
+    "categorias": [
+     {
+      "id": "estavel",
+      "texto": {
+       "pt": "Precisa de estabilidade",
+       "en": "Needs stability"
+      }
+     },
+     {
+      "id": "oscila",
+      "texto": {
+       "pt": "Pode oscilar (prazo longo)",
+       "en": "Can swing (long horizon)"
+      }
+     }
+    ],
+    "itens": [
+     {
+      "texto": {
+       "pt": "Reserva de emergência",
+       "en": "Emergency fund"
+      },
+      "certa": "estavel"
+     },
+     {
+      "texto": {
+       "pt": "Motor do barco, no ano que vem",
+       "en": "Boat engine, next year"
+      },
+      "certa": "estavel",
+      "fb": {
+       "pt": "Um ano é pouco para recuperar uma queda.",
+       "en": "A year is too short to recover from a drop."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Aposentadoria, daqui a 35 anos",
+       "en": "Retirement, 35 years away"
+      },
+      "certa": "oscila"
+     },
+     {
+      "texto": {
+       "pt": "Entrada de uma casa, daqui a 6 meses",
+       "en": "A house deposit, 6 months away"
+      },
+      "certa": "estavel"
+     },
+     {
+      "texto": {
+       "pt": "Dinheiro que só será usado daqui a 25 anos",
+       "en": "Money not needed for 25 years"
+      },
+      "certa": "oscila"
+     },
+     {
+      "texto": {
+       "pt": "A viagem do mês que vem",
+       "en": "Next month's trip"
+      },
+      "certa": "estavel"
+     }
+    ],
+    "instrucao": {
+     "pt": "Separe e confira.",
+     "en": "Sort them, then check."
+    }
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "Pergunte: se cair 20% logo antes de eu precisar, dá tempo de recuperar?",
+     "en": "Ask: if it drops 20% just before I need it, is there time to recover?"
+    },
+    {
+     "pt": "Menos de uns 5 anos: estabilidade. Décadas: dá para oscilar.",
+     "en": "Under about 5 years: stability. Decades: it can swing."
+    },
+    {
+     "pt": "Exemplo resolvido: estabilidade = reserva, motor, entrada da casa, viagem. Pode oscilar = aposentadoria e os 25 anos.",
+     "en": "Worked example: stability = fund, engine, house deposit, trip. Can swing = retirement and the 25 years."
+    }
+   ],
+   "regra": {
+    "pt": "Prazo curto pede estabilidade; prazo longo aceita oscilação em troca de mais retorno esperado.",
+    "en": "A short horizon needs stability; a long one accepts swings for higher expected return."
+   }
+  },
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Penguin me disse: \"Quero o maior retorno, mas no ano passado, quando a carteira caiu 8%, eu quase vendi tudo de madrugada.\"",
+     "en": "Penguin told me: \"I want the highest return, but last year, when the portfolio fell 8%, I nearly sold everything in the middle of the night.\""
+    }
+   ],
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "O que esse relato diz sobre a carteira de longo prazo de Penguin?",
+     "en": "What does this say about Penguin's long-term portfolio?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Que ele deve ir para o mais arriscado, para compensar",
+       "en": "That he should go riskier, to make up for it"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Se uma queda de 8% quase fez Penguin vender, uma de 20% faria.",
+       "en": "If an 8% drop nearly made Penguin sell, a 20% one would."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Que a carteira precisa oscilar menos, para ele conseguir segui-la",
+       "en": "That the portfolio needs to swing less, so he can stick with it"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: vender na baixa transforma queda temporária em perda real. O plano tem de caber no perfil.",
+       "en": "Right: selling at the bottom turns a temporary drop into a real loss. The plan must fit the profile."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Que o perfil não importa, só o prazo",
+       "en": "That the profile doesn't matter, only the horizon"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Os dois importam: o melhor plano no papel não serve se a pessoa larga no meio.",
+       "en": "Both matter: the best plan on paper is no use if the person quits halfway."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "O que acontece quando alguém vende no pior momento?",
+     "en": "What happens when someone sells at the worst moment?"
+    },
+    {
+     "pt": "Prazo diz quanto o dinheiro aguenta; perfil diz quanto a pessoa aguenta.",
+     "en": "The horizon says how much the money can bear; the profile says how much the person can bear."
+    },
+    {
+     "pt": "Exemplo resolvido: mais renda fixa e menos ações, mesmo rendendo menos: um plano que ele segue vence um plano que ele abandona.",
+     "en": "Worked example: more fixed income and fewer shares, even earning less: a plan he follows beats one he abandons."
+    }
+   ],
+   "regra": {
+    "pt": "A melhor carteira é a que cabe no prazo e no perfil da pessoa.",
+    "en": "The best portfolio fits both the person's horizon and profile."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "teo",
+  "pergunta": [
+   {
+    "pt": "Para os meus 30 anos de aposentadoria, estou entre dois fundos de índice que seguem as mesmas empresas: o **Índice Porto**, taxa **0,3%**, e o **Estrela Plus**, taxa **2,5%**, que \"rendeu 20% no ano passado\".",
+    "en": "For my 30-year retirement, I'm choosing between two index funds that track the same companies: **Porto Index**, **0.3%** fee, and **Star Plus**, **2.5%** fee, which \"returned 20% last year\"."
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "pergunta": {
+    "pt": "O que deve pesar mais na comparação?",
+    "en": "What should weigh most in the comparison?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Os 20% do ano passado",
+      "en": "Last year's 20%"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Retorno passado não garante o futuro, e os dois seguem as mesmas empresas.",
+      "en": "Past returns don't guarantee the future, and both track the same companies."
+     }
+    },
+    {
+     "texto": {
+      "pt": "A taxa: mesma carteira, custo certo 2,2 pontos menor por ano, por 30 anos",
+      "en": "The fee: same portfolio, a certain cost 2.2 points lower a year, for 30 years"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: se o que está dentro é o mesmo, o custo decide.",
+      "en": "Right: if what's inside is the same, cost decides."
+     }
+    },
+    {
+     "texto": {
+      "pt": "O folheto mais bonito",
+      "en": "The nicer leaflet"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Marketing não rende juros.",
+      "en": "Marketing doesn't earn interest."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "Os dois fundos compram as mesmas empresas. O que muda entre eles?",
+    "en": "Both funds buy the same companies. What differs between them?"
+   },
+   {
+    "pt": "Lembre o laboratório: 1,5 ponto em 20 anos já passava de ₳ 10.000.",
+    "en": "Remember the lab: 1.5 points over 20 years already passed ₳ 10,000."
+   },
+   {
+    "pt": "Exemplo resolvido: mesma carteira, taxa 0,3% contra 2,5%: o Índice Porto tende a deixar bem mais para Téo em 30 anos.",
+    "en": "Worked example: same portfolio, 0.3% against 2.5% fee: Porto Index tends to leave far more for Téo in 30 years."
+   }
+  ],
+  "regra": {
+   "pt": "Com o mesmo conteúdo, o custo menor ganha. Retorno passado não é promessa.",
+   "en": "With the same contents, the lower cost wins. Past returns aren't a promise."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "nara",
+   "pergunta": {
+    "pt": "Para um dinheiro que será usado em 6 meses, o mais importante é…",
+    "en": "For money needed in 6 months, what matters most is…"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "o maior retorno médio",
+       "en": "the highest average return"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Média precisa de tempo para aparecer.",
+       "en": "An average needs time to show up."
+      }
+     },
+     {
+      "texto": {
+       "pt": "estabilidade",
+       "en": "stability"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: prazo curto não aguenta queda.",
+       "en": "Right: a short horizon can't bear a drop."
+      }
+     },
+     {
+      "texto": {
+       "pt": "a taxa mais alta, sinal de qualidade",
+       "en": "the highest fee, a sign of quality"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Taxa alta não é sinal de qualidade.",
+       "en": "A high fee isn't a sign of quality."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Taxas são certas e compõem contra você: 1,5 ponto por ano em 20 anos pode custar mais que o valor aplicado. Retorno passado não garante o futuro. Prazo curto pede estabilidade; prazo longo aceita oscilar. A melhor carteira cabe no prazo e no perfil da pessoa.",
+  "en": "Fees are certain and compound against you: 1.5 points a year over 20 years can cost more than the amount invested. Past returns don't guarantee the future. A short horizon needs stability; a long one can swing. The best portfolio fits the person's horizon and profile."
+ }
+}

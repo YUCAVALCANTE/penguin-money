@@ -8,7 +8,9 @@ import { h, s, anunciar, limpar, rico, tabelaDados } from './ui.js';
 import * as M from './logica.js';
 
 const COR = { glacial: '#2F6690', marinho: '#14324A', ambar: '#E8A33D', ambarTx: '#8C5A0B', gelo: '#EEF5F8', mar: '#2E7D5B', alerta: '#B3412E', linha: 'rgba(20,50,74,.22)', nevoa: '#9FC2D9' };
-const $ = (x, casas) => M.moeda(x, getLang(), casas);
+// Símbolo da moeda do laboratório atual: ₳ em Porto Austral; R$ nos laboratórios do mundo Brasil
+let SIMB = '₳';
+const $ = (x, casas) => M.moeda(x, getLang(), casas, SIMB);
 const pc = (x, c = 0) => M.pct(x, getLang(), c);
 const f = (x, c = 1) => M.fmt(x, c, getLang());
 let serial = 0;
@@ -23,12 +25,17 @@ const NOME = {
   cobertos: () => L('Imprevistos cobertos pela reserva', 'Surprises covered by savings'),
   final: () => L('Saldo final', 'Final balance'), juros: () => L('Juros ganhos', 'Interest earned'), vezes: () => L('Vezes o valor inicial', 'Times the starting amount'),
   reveladas: () => L('Ofertas calculadas', 'Offers worked out'), totalJuros: () => L('Juros pagos', 'Interest paid'),
+  soma: () => L('Carteira somando', 'Portfolio adds up to'), pior: () => L('Pior cenário', 'Worst scenario'), melhor: () => L('Melhor cenário', 'Best scenario'),
+  media: () => L('Média dos cenários', 'Average of scenarios'), amplitude: () => L('Distância entre o pior e o melhor', 'Gap between worst and best'),
+  imposto: () => L('Imposto do ano', "The year's tax"), efetiva: () => L('Alíquota efetiva', 'Effective rate'), marginal: () => L('Alíquota marginal', 'Marginal rate'),
+  renda: () => L('Renda tributável', 'Taxable income'),
 };
-const FORMATO = { 'pct-desejos': 'pct', 'pct-reserva': 'pct', 'pct-necessidades': 'pct', meses: 'n', cobertos: 'n', vezes: 'x', reveladas: 'n' };
+const FORMATO = { soma: 'pp', pior: 'pct', melhor: 'pct', media: 'pct', amplitude: 'pct', efetiva: 'pct', marginal: 'pct', 'pct-desejos': 'pct', 'pct-reserva': 'pct', 'pct-necessidades': 'pct', meses: 'n', cobertos: 'n', vezes: 'x', reveladas: 'n' };
 const nomeStat = k => (NOME[k] || (() => k))();
 function valorStat(k, v) {
   const fm = FORMATO[k];
-  if (fm === 'pct') return pc(v);
+  if (fm === 'pct') return pc(v, Math.abs(v * 100 - Math.round(v * 100)) > 1e-9 ? 1 : 0);
+  if (fm === 'pp') return `${f(v, 0)}%`;
   if (fm === 'n') return Number.isFinite(v) ? f(v, 0) : '∞';
   if (fm === 'x') return `${f(v, 1)}×`;
   return $(v);
@@ -49,7 +56,8 @@ function painelStats(lista) {
 }
 // Selo exigido pelo GDD: simulação educativa, sem aconselhamento nem empresa real
 const seloSim = () => h('p', { class: 'selo-sim' }, h('span', { 'aria-hidden': 'true' }, '◇ '),
-  L('Simulação educativa: valores fictícios em austrais (₳), sem empresa real e sem recomendação pessoal.', 'Educational simulation: made-up amounts in australs (₳), no real company and no personal advice.'));
+  SIMB === '₳' ? L('Simulação educativa: valores fictícios em austrais (₳), sem empresa real e sem recomendação pessoal.', 'Educational simulation: made-up amounts in australs (₳), no real company and no personal advice.')
+    : L('Simulação educativa com regras do Brasil conferidas em dezembro de 2026 e taxas hipotéticas, em reais (R$). Não é recomendação pessoal.', 'Educational simulation with Brazilian rules checked in December 2026 and hypothetical rates, in reais (R$). Not personal advice.'));
 
 // Controle deslizante nativo, com rótulo e valor ao lado (teclado: setas, Page Up/Down, Home/End)
 function faixa({ rotulo, min, max, passo, valor, formato = $, aoMudar, classe = '', chave = '' }) {
@@ -291,7 +299,7 @@ function juros(def, ctx) {
   const tracos = [null, '8 6', '2 5'];
   let ultimo = 0;
   function calcular() {
-    return series.map(sr => M.serie({ principal: sr.principal ?? v.principal, taxa: v.taxa, periodos: v.periodos, aporte: sr.aporte ?? v.aporte, inicio: sr.inicio ?? 0, fim: sr.fim ?? Infinity, tipo: sr.tipo || 'composto' }));
+    return series.map(sr => M.serie({ principal: sr.principal ?? v.principal, taxa: sr.taxa ?? v.taxa, periodos: v.periodos, aporte: sr.aporte ?? v.aporte, inicio: sr.inicio ?? 0, fim: sr.fim ?? Infinity, tipo: sr.tipo || 'composto' }));
   }
   function desenhar(falar) {
     const rs = calcular();
@@ -439,11 +447,114 @@ function divida(def, ctx) {
   };
 }
 
-const TIPOS = { tabela, classificar, orcamento, meta, juros, credito, divida };
+// =====================================================================
+// 8. Carteira: dividir o dinheiro entre ativos e ver o resultado em cada cenário (pior, médio, melhor)
+// =====================================================================
+function carteira(def, ctx) {
+  const conds = def.meta?.condicoes || [];
+  let feita = !conds.length;
+  const aloc = Object.fromEntries(def.ativos.map(a => [a.id, def.alocacao?.[a.id] ?? 0]));
+  const ncen = def.cenarios.length;
+  const controles = def.ativos.map(a => faixa({ rotulo: a.texto, min: 0, max: 100, passo: def.passo || 10, valor: aloc[a.id], chave: a.id, formato: x => `${f(x, 0)}%`,
+    aoMudar: x => { aloc[a.id] = x; desenhar(true); } }).el);
+  const grafico = h('div', { class: 'grafico-moldura' });
+  const painel = h('div', { class: 'dist-painel', 'aria-live': 'polite' });
+  const metas = h('div', { class: 'dist-metas' });
+  let ultimo = 0;
+  function desenhar(falar) {
+    const st = M.carteira(def.ativos, aloc, ncen);
+    const rets = def.cenarios.map((_, k) => st[`cen:${k}`]);
+    const lo = Math.min(-0.2, ...rets) * 1.15, hi = Math.max(0.2, ...rets) * 1.15;
+    const W = 600, linha = 54, H = ncen * linha + 40, E = 150, D = 20;
+    const X = escala(lo, hi, E, W - D);
+    const svg = s('svg', { viewBox: `0 0 ${W} ${H}`, class: 'grafico', role: 'img' });
+    const g = s('g', { 'aria-hidden': 'true' });
+    g.append(s('line', { x1: X(0), x2: X(0), y1: 8, y2: H - 26, stroke: COR.marinho, 'stroke-width': 1.4 }),
+      s('text', { x: X(0), y: H - 8, 'text-anchor': 'middle', class: 'g-num' }, '0%'));
+    rets.forEach((r, k) => {
+      const y = 16 + k * linha;
+      const x0 = Math.min(X(0), X(r)), larg = Math.max(2, Math.abs(X(r) - X(0)));
+      g.append(s('text', { x: E - 10, y: y + 22, 'text-anchor': 'end', class: 'g-rot' }, tx(def.cenarios[k])),
+        s('rect', { x: x0, y, width: larg, height: 32, rx: 5, fill: r < 0 ? COR.alerta : COR.mar }),
+        // negativo: o número vai à direita do zero, para não encostar no nome do cenário
+        s('text', { x: r < 0 ? X(0) + 6 : x0 + larg + 6, y: y + 21, 'text-anchor': 'start', class: 'g-num' }, pc(r, 1)));
+    });
+    svg.append(g);
+    const descr = def.cenarios.map((c, k) => `${tx(c)}: ${pc(rets[k], 1)} (${$(def.capital * (1 + rets[k]))})`).join('. ') + '.';
+    svg.setAttribute('aria-label', descr);
+    limpar(grafico).append(svg);
+    const lista = def.cenarios.map((c, k) => [tx(c), `${$(def.capital * (1 + rets[k]))} · ${pc(rets[k], 1)}`, rets[k] < 0 ? 'alerta' : '']);
+    lista.push([nomeStat('soma'), `${f(st.soma, 0)}%`, st.soma === 100 ? 'destaque' : 'destaque alerta']);
+    limpar(painel).append(painelStats(lista),
+      st.soma !== 100 ? h('p', { class: 'orc-alerta' }, L(`A carteira soma ${f(st.soma, 0)}%: ajuste até dar 100% de ${$(def.capital)}.`, `The portfolio adds up to ${f(st.soma, 0)}%: adjust until it's 100% of ${$(def.capital)}.`)) : null);
+    if (conds.length) limpar(metas).append(h('p', { class: 'metas-tit' }, L('Meta do laboratório', 'Lab goal')), blocoMeta(conds, st));
+    if (falar && Date.now() - ultimo > 700) { ultimo = Date.now(); anunciar(descr); }
+    if (!feita && conds.length && M.cumpreTodas(st, conds)) { feita = true; anunciar(t('metaFeita')); ctx.aoMeta(); }
+  }
+  desenhar(false);
+  const alt = tabelaAlternativa(P_('Retorno de cada ativo em cada cenário', 'Return of each asset in each scenario'), [P_('ativo', 'asset'), ...def.cenarios],
+    def.ativos.map(a => [tx(a.texto), ...a.retornos.map(r => pc(r, 1))]));
+  return {
+    el: h('div', { class: 'bancada-carteira' }, seloSim(),
+      h('p', { class: 'small' }, L('Dinheiro para dividir: ', 'Money to split: '), h('b', {}, $(def.capital))),
+      h('div', { class: 'orc-controles' }, controles), grafico, painel, alt, metas),
+    pronta: () => feita,
+  };
+}
+
+// =====================================================================
+// 9. Imposto por faixas: cada fatia da renda paga a alíquota da sua faixa (marginal × efetiva)
+// =====================================================================
+function imposto(def, ctx) {
+  const conds = def.meta?.condicoes || [];
+  let feita = !conds.length;
+  let renda = def.renda.valor;
+  const ctrl = faixa({ rotulo: def.renda.rotulo || P_('Renda tributável do ano', 'Taxable income for the year'), min: def.renda.min, max: def.renda.max, passo: def.renda.passo || 1000, valor: renda, chave: 'renda',
+    aoMudar: x => { renda = x; desenhar(true); } }).el;
+  const barra = h('div', { class: 'orc-barra imp-barra', 'aria-hidden': 'true' });
+  const painel = h('div', { class: 'dist-painel', 'aria-live': 'polite' });
+  const tabela = h('div');
+  const metas = h('div', { class: 'dist-metas' });
+  let ultimo = 0;
+  function desenhar(falar) {
+    const r = M.impostoFaixas(renda, def.faixas);
+    const st = { imposto: r.imposto, efetiva: r.efetiva, marginal: r.marginal, renda };
+    limpar(barra);
+    r.fatias.forEach((fx, k) => {
+      if (fx.fatia <= 0) return;
+      const seg = h('span', { class: `orc-seg imp-f${k % 5}` }, h('b', {}, pc(fx.aliquota, 0)));
+      seg.style.flexGrow = String(fx.fatia);
+      barra.append(seg);
+    });
+    let de = 0;
+    const linhas = def.faixas.map((fx, k) => {
+      const ate = fx.ate ?? null;
+      const nome = ate == null ? L(`acima de ${$(de)}`, `above ${$(de)}`) : L(`${$(de)} a ${$(ate)}`, `${$(de)} to ${$(ate)}`);
+      de = ate ?? de;
+      return [nome, pc(fx.aliquota, 1), $(r.fatias[k].fatia), $(r.fatias[k].imposto)];
+    });
+    limpar(tabela).append(tabelaDados({ legenda: P_('Faixa por faixa', 'Bracket by bracket'), colunas: [P_('faixa', 'bracket'), P_('alíquota', 'rate'), P_('parte da renda', 'part of income'), P_('imposto', 'tax')], linhas }));
+    limpar(painel).append(painelStats([
+      [nomeStat('renda'), $(renda)], [nomeStat('imposto'), $(r.imposto), 'destaque'],
+      [nomeStat('efetiva'), pc(r.efetiva, 1)], [nomeStat('marginal'), pc(r.marginal, 0)],
+    ]));
+    if (conds.length) limpar(metas).append(h('p', { class: 'metas-tit' }, L('Meta do laboratório', 'Lab goal')), blocoMeta(conds, st));
+    if (falar && Date.now() - ultimo > 700) { ultimo = Date.now(); anunciar(L(`Renda ${$(renda)}: imposto ${$(r.imposto)}, alíquota efetiva ${pc(r.efetiva, 1)}.`, `Income ${$(renda)}: tax ${$(r.imposto)}, effective rate ${pc(r.efetiva, 1)}.`)); }
+    if (!feita && conds.length && M.cumpreTodas(st, conds)) { feita = true; anunciar(t('metaFeita')); ctx.aoMeta(); }
+  }
+  desenhar(false);
+  return {
+    el: h('div', { class: 'bancada-imposto' }, seloSim(), h('div', { class: 'orc-controles' }, ctrl), barra, painel, tabela, metas),
+    pronta: () => feita,
+  };
+}
+
+const TIPOS = { tabela, classificar, orcamento, meta, juros, credito, divida, carteira, imposto };
 export const tiposBancada = Object.keys(TIPOS);
 
 export function criarBancada(def, ctx = {}) {
   const fn = TIPOS[def.tipo];
+  if (def.tipo !== 'tabela') SIMB = def.moeda || '₳';
   if (!fn) throw new Error(`laboratório desconhecido: ${def.tipo}`);
   const b = fn(def, { aoMeta: () => {}, ...ctx });
   b.el.classList.add('bancada-corpo');

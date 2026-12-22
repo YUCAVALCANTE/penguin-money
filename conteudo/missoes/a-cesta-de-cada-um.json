@@ -1,0 +1,481 @@
+{
+ "id": "a-cesta-de-cada-um",
+ "mundo": "05",
+ "quem": "teo",
+ "titulo": {
+  "pt": "A cesta de cada um",
+  "en": "Everyone's own basket"
+ },
+ "seo": {
+  "slug": "inflacao-pessoal-e-metas-corrigidas",
+  "titulo": {
+   "pt": "Inflação pessoal e metas corrigidas pela inflação: aula grátis",
+   "en": "Personal inflation and inflation-adjusted goals: free lesson"
+  },
+  "descricao": {
+   "pt": "Calcule a sua inflação pessoal com pesos da cesta e corrija o valor de uma meta futura pela inflação. Aula grátis de educação financeira, com laboratório.",
+   "en": "Work out your personal inflation with basket weights and adjust a future goal for inflation. Free personal finance lesson, with a lab."
+  }
+ },
+ "abertura": {
+  "pt": "Téo jura que a vida dele ficou mais cara do que diz a inflação oficial. Penguin, por sua vez, quer comprar um **motor de barco** daqui a três anos. Os dois precisam da mesma ideia: o preço de amanhã não é o de hoje.",
+  "en": "Téo swears his life got pricier than official inflation says. Penguin, meanwhile, wants to buy a **boat engine** three years from now. Both need the same idea: tomorrow's price isn't today's."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "O índice oficial usa uma cesta média. A **sua** inflação depende do que pesa no **seu** gasto: quem gasta metade com comida sente mais quando a comida sobe.",
+    "en": "The official index uses an average basket. **Your** inflation depends on what weighs in **your** spending: someone who spends half on food feels it more when food goes up."
+   },
+   {
+    "pt": "Uma meta para daqui a alguns anos precisa ser **corrigida pela inflação**: o motor que hoje custa ₳ 6.000 vai custar mais quando você for comprar.",
+    "en": "A goal several years away has to be **adjusted for inflation**: the engine that costs ₳ 6,000 today will cost more when you go to buy it."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Peso na cesta",
+     "en": "Basket weight"
+    },
+    "def": {
+     "pt": "A fatia do gasto total que vai para cada grupo (comida, moradia, transporte).",
+     "en": "The share of total spending that goes to each group (food, housing, transport)."
+    },
+    "dia": {
+     "pt": "Gasta ₳ 500 de ₳ 1.000 com comida: peso de 50%.",
+     "en": "Spends ₳ 500 of ₳ 1,000 on food: a 50% weight."
+    },
+    "porto": {
+     "pt": "Na cesta de Téo, a comida pesa metade.",
+     "en": "In Téo's basket, food weighs half."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Inflação pessoal",
+     "en": "Personal inflation"
+    },
+    "def": {
+     "pt": "A média das altas de preço de cada grupo, ponderada pelo peso dele no seu gasto.",
+     "en": "The average of each group's price rise, weighted by its share of your spending."
+    },
+    "dia": {
+     "pt": "Comida +10% com peso 50% conta 5 pontos.",
+     "en": "Food +10% with a 50% weight counts 5 points."
+    },
+    "porto": {
+     "pt": "A de Téo passou da oficial.",
+     "en": "Téo's beat the official one."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Valor corrigido",
+     "en": "Adjusted amount"
+    },
+    "def": {
+     "pt": "O valor de hoje levado para o futuro pela inflação: valor × (1 + inflação)^anos.",
+     "en": "Today's amount carried into the future by inflation: amount × (1 + inflation)^years."
+    },
+    "dia": {
+     "pt": "₳ 100 com 10% ao ano, em 2 anos: ₳ 121.",
+     "en": "₳ 100 at 10% a year, in 2 years: ₳ 121."
+    },
+    "porto": {
+     "pt": "O motor de Penguin daqui a 3 anos.",
+     "en": "Penguin's engine 3 years from now."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Nara gasta 40% com moradia (subiu 5%) e 60% com o resto (subiu 10%).",
+    "en": "Nara spends 40% on housing (up 5%) and 60% on everything else (up 10%)."
+   },
+   "passos": [
+    {
+     "pt": "Moradia: 0,4 × 5 = 2 pontos. Resto: 0,6 × 10 = 6 pontos.",
+     "en": "Housing: 0.4 × 5 = 2 points. The rest: 0.6 × 10 = 6 points."
+    },
+    {
+     "pt": "Inflação pessoal de Nara: 2 + 6 = **8%**.",
+     "en": "Nara's personal inflation: 2 + 6 = **8%**."
+    }
+   ],
+   "conclusao": {
+    "pt": "Cada alta entra na conta com o peso que tem no seu orçamento.",
+    "en": "Each rise enters the sum with the weight it has in your budget."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Uma meta de ₳ 1.000 para daqui a 2 anos, com inflação de 10% ao ano, deve mirar em…",
+    "en": "A ₳ 1,000 goal 2 years away, with 10% inflation a year, should aim for…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "₳ 1.000",
+      "en": "₳ 1,000"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Daqui a 2 anos, o mesmo item vai custar mais.",
+      "en": "In 2 years, the same item will cost more."
+     }
+    },
+    {
+     "texto": {
+      "pt": "₳ 1.200",
+      "en": "₳ 1,200"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Quase: é composta. O 2º ano sobe 10% sobre 1.100.",
+      "en": "Close: it compounds. Year 2 rises 10% on 1,100."
+     }
+    },
+    {
+     "texto": {
+      "pt": "₳ 1.210",
+      "en": "₳ 1,210"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "1.000 × 1,1 × 1,1 = 1.210.",
+      "en": "1,000 × 1.1 × 1.1 = 1,210."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "teo",
+   "pergunta": [
+    {
+     "pt": "Olha o meu gasto: **comida** é 50% e subiu **10%**; **aluguel** é 30% e subiu **4%**; **transporte** é 20% e subiu **5%**.",
+     "en": "Look at my spending: **food** is 50% and rose **10%**; **rent** is 30% and rose **4%**; **transport** is 20% and rose **5%**."
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "A inflação pessoal de Téo fica…",
+     "en": "Téo's personal inflation comes to…"
+    },
+    "opcoes": [
+     {
+      "pt": "uns 6%, a média simples",
+      "en": "about 6%, the simple average"
+     },
+     {
+      "pt": "uns 7%",
+      "en": "about 7%"
+     },
+     {
+      "pt": "19%, a soma",
+      "en": "19%, the sum"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "A comida, que subiu mais, pesa metade do gasto: puxa a inflação de Téo para 7,2%, acima da média simples (6,3%).",
+     "en": "Food, which rose most, is half the spending: it pulls Téo's inflation up to 7.2%, above the simple average (6.3%)."
+    }
+   },
+   "resposta": {
+    "tipo": "numero",
+    "pergunta": {
+     "pt": "Qual é a inflação pessoal de Téo, em %?",
+     "en": "What is Téo's personal inflation, in %?"
+    },
+    "valor": 7.2,
+    "tol": 0.05,
+    "unidade": {
+     "pt": "%",
+     "en": "%"
+    },
+    "casas": 1,
+    "erros": [
+     {
+      "valor": 6.33,
+      "tol": 0.05,
+      "fb": {
+       "pt": "Essa é a média simples (10 + 4 + 5) ÷ 3. Falta usar os pesos: a comida pesa mais.",
+       "en": "That's the simple average (10 + 4 + 5) ÷ 3. Use the weights: food weighs more."
+      }
+     },
+     {
+      "valor": 19,
+      "fb": {
+       "pt": "Somar as altas não funciona: cada uma vale só a fatia do gasto.",
+       "en": "Adding the rises doesn't work: each counts only for its share of spending."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Multiplique cada alta pelo peso: 0,5 × 10, 0,3 × 4, 0,2 × 5.",
+     "en": "Multiply each rise by its weight: 0.5 × 10, 0.3 × 4, 0.2 × 5."
+    },
+    {
+     "pt": "Some os três resultados.",
+     "en": "Add the three results."
+    },
+    {
+     "pt": "Exemplo resolvido: 5 + 1,2 + 1 = 7,2%.",
+     "en": "Worked example: 5 + 1.2 + 1 = 7.2%."
+    }
+   ],
+   "regra": {
+    "pt": "Inflação pessoal = soma de (peso no gasto × alta de preço) de cada grupo.",
+    "en": "Personal inflation = sum of (share of spending × price rise) for each group."
+   }
+  },
+  {
+   "quem": "penguin",
+   "pergunta": [
+    {
+     "pt": "Meu motor de barco custa **₳ 6.000 hoje**. Vou comprar daqui a **3 anos**, e os preços sobem uns **8% ao ano**.",
+     "en": "My boat engine costs **₳ 6,000 today**. I'll buy it in **3 years**, and prices rise about **8% a year**."
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "pergunta": {
+     "pt": "Quanto o motor deve custar daqui a 3 anos? (em ₳, sem centavos)",
+     "en": "How much should the engine cost in 3 years? (in ₳, no cents)"
+    },
+    "valor": 7558,
+    "tol": 1,
+    "unidade": {
+     "pt": "₳",
+     "en": "₳"
+    },
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 7440,
+      "fb": {
+       "pt": "Você somou 8% três vezes sobre ₳ 6.000 (juros simples). A inflação é composta: cada ano sobe sobre o preço do ano anterior.",
+       "en": "You added 8% three times on ₳ 6,000 (simple). Inflation compounds: each year rises on the previous year's price."
+      }
+     },
+     {
+      "valor": 6480,
+      "fb": {
+       "pt": "Esse é só o primeiro ano. Faltam mais dois.",
+       "en": "That's just the first year. Two more to go."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Ano a ano: 6.000 × 1,08, depois × 1,08 de novo, e mais uma vez.",
+     "en": "Year by year: 6,000 × 1.08, then × 1.08 again, and once more."
+    },
+    {
+     "pt": "6.000 × 1,08³ = 6.000 × 1,2597.",
+     "en": "6,000 × 1.08³ = 6,000 × 1.2597."
+    },
+    {
+     "pt": "Exemplo resolvido: 6.480 → 6.998 → 7.558.",
+     "en": "Worked example: 6,480 → 6,998 → 7,558."
+    }
+   ],
+   "regra": {
+    "pt": "Meta no futuro = preço de hoje × (1 + inflação)^anos.",
+    "en": "Future goal = today's price × (1 + inflation)^years."
+   }
+  },
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Com a meta corrigida (uns **₳ 7.560**), quanto Penguin precisa guardar por mês para chegar em **36 meses**?",
+     "en": "With the adjusted goal (about **₳ 7,560**), how much does Penguin need to save a month to get there in **36 months**?"
+    }
+   ],
+   "bancada": {
+    "tipo": "meta",
+    "modo": "prazo",
+    "titulo": {
+     "pt": "Motor de barco, meta corrigida",
+     "en": "Boat engine, adjusted goal"
+    },
+    "alvo": 7560,
+    "porMes": {
+     "min": 100,
+     "max": 400,
+     "passo": 10,
+     "valor": 170
+    },
+    "limite": 48,
+    "instrucao": {
+     "pt": "Com ₳ 170 por mês (6.000 ÷ 36, a meta sem inflação), veja onde chega. Depois ajuste até alcançar a meta corrigida em **até 36 meses**.",
+     "en": "At ₳ 170 a month (6,000 ÷ 36, the goal without inflation), see where it ends. Then adjust until you reach the adjusted goal in **36 months or less**."
+    },
+    "meta": {
+     "condicoes": [
+      {
+       "stat": "meses",
+       "op": "<=",
+       "valor": 36
+      }
+     ]
+    },
+    "solucao": {
+     "porMes": 210
+    }
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "A meta sem inflação dava ₳ 167 por mês. A corrigida pede mais.",
+     "en": "The goal without inflation came to ₳ 167 a month. The adjusted one needs more."
+    },
+    {
+     "pt": "7.560 ÷ 36 = ?",
+     "en": "7,560 ÷ 36 = ?"
+    },
+    {
+     "pt": "Exemplo resolvido: ₳ 210 por mês × 36 = ₳ 7.560.",
+     "en": "Worked example: ₳ 210 a month × 36 = ₳ 7,560."
+    }
+   ],
+   "concluir": {
+    "pt": "Planejar pelo preço de hoje deixaria Penguin uns ₳ 1.500 curto no dia da compra.",
+    "en": "Planning on today's price would leave Penguin about ₳ 1,500 short on purchase day."
+   },
+   "regra": {
+    "pt": "Meta de longo prazo: corrija pela inflação antes de dividir pelos meses.",
+    "en": "Long-term goal: adjust for inflation before dividing by the months."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "nara",
+  "pergunta": [
+   {
+    "pt": "O contrato de aluguel de Penguin (₳ 650) é reajustado uma vez por ano pelo índice oficial de preços. Este ano o índice foi **6%**.",
+    "en": "Penguin's rental contract (₳ 650) is adjusted once a year by the official price index. This year the index was **6%**."
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "pergunta": {
+    "pt": "Qual passa a ser o aluguel?",
+    "en": "What does the rent become?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "₳ 656",
+      "en": "₳ 656"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Isso seria somar 6 austrais. São 6%.",
+      "en": "That would be adding 6 australs. It's 6%."
+     }
+    },
+    {
+     "texto": {
+      "pt": "₳ 689",
+      "en": "₳ 689"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "650 × 1,06 = 689.",
+      "en": "650 × 1.06 = 689."
+     }
+    },
+    {
+     "texto": {
+      "pt": "₳ 1.040",
+      "en": "₳ 1,040"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Isso seria somar 60% de uma vez.",
+      "en": "That would add 60% at once."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "Reajuste pelo índice = valor × (1 + índice).",
+    "en": "Adjustment by the index = amount × (1 + index)."
+   },
+   {
+    "pt": "6% de 650 = ?",
+    "en": "6% of 650 = ?"
+   },
+   {
+    "pt": "Exemplo resolvido: 6% de 650 = 39 → 650 + 39 = 689.",
+    "en": "Worked example: 6% of 650 = 39 → 650 + 39 = 689."
+   }
+  ],
+  "regra": {
+   "pt": "Contrato reajustado por índice: novo valor = valor × (1 + índice do período).",
+   "en": "Index-linked contract: new amount = amount × (1 + the period's index)."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "teo",
+   "pergunta": {
+    "pt": "Por que a sua inflação pode ser diferente da oficial?",
+    "en": "Why can your inflation differ from the official one?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Porque o índice oficial está errado",
+       "en": "Because the official index is wrong"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Ele mede uma cesta média, de muita gente. Não é erro.",
+       "en": "It measures an average basket for many people. It's not a mistake."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Porque o peso de cada grupo no seu gasto é diferente da cesta média",
+       "en": "Because each group's weight in your spending differs from the average basket"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: quem gasta mais com o que subiu sente mais.",
+       "en": "Right: whoever spends more on what rose feels it more."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Porque inflação só vale para empresas",
+       "en": "Because inflation only applies to companies"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Inflação mexe com o preço de tudo o que as pessoas compram.",
+       "en": "Inflation affects the price of everything people buy."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Sua inflação depende dos pesos do seu gasto: some peso × alta de cada grupo. Metas de longo prazo precisam ser corrigidas pela inflação (preço × (1 + inflação)^anos) antes de dividir pelos meses. Contratos com reajuste por índice sobem pelo índice do período.",
+  "en": "Your inflation depends on the weights of your spending: add up weight × rise for each group. Long-term goals must be adjusted for inflation (price × (1 + inflation)^years) before dividing by the months. Index-linked contracts rise by the period's index."
+ }
+}

@@ -1,0 +1,586 @@
+{
+ "id": "a-onda-de-golpes",
+ "mundo": "07",
+ "quem": "nara",
+ "titulo": {
+  "pt": "A onda de golpes",
+  "en": "The wave of scams"
+ },
+ "seo": {
+  "slug": "como-reconhecer-golpes-financeiros",
+  "titulo": {
+   "pt": "Como reconhecer golpes financeiros: pirâmide, falso atendente e comprovante falso",
+   "en": "How to spot financial scams: pyramids, fake agents and fake receipts"
+  },
+  "descricao": {
+   "pt": "Aprenda os sinais dos golpes financeiros mais comuns, por que toda pirâmide quebra e o que fazer ao receber uma ligação suspeita. Aula grátis de educação financeira.",
+   "en": "Learn the signs of the most common financial scams, why every pyramid collapses and what to do when a suspicious call comes in. Free personal finance lesson."
+  }
+ },
+ "abertura": {
+  "pt": "Uma onda de golpes chegou ao cais. A peixaria perdeu uma venda com um comprovante falso, um vizinho entrou num \"clube de investimento\" e a tia de Téo recebeu uma ligação \"do banco\". Nara monta uma investigação com Penguin.",
+  "en": "A wave of scams has hit the dock. The fishmonger lost a sale to a fake receipt, a neighbour joined an \"investment club\" and Téo's aunt got a call \"from the bank\". Nara sets up an investigation with Penguin."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Golpes financeiros mudam de roupa, mas usam quase sempre os mesmos ganchos: **pressa**, **promessa boa demais**, **segredo** e **pedido de dados ou dinheiro**.",
+    "en": "Financial scams change clothes, but almost always use the same hooks: **rush**, **a promise too good to be true**, **secrecy** and **a request for data or money**."
+   },
+   {
+    "pt": "A defesa é simples e funciona: **pare, desligue e confira por um canal oficial** que você mesmo procurou (o número no verso do cartão, o aplicativo, a agência). Nunca pelo contato que veio na mensagem.",
+    "en": "The defence is simple and it works: **stop, hang up and check through an official channel** you looked up yourself (the number on the back of the card, the app, the branch). Never through the contact that came in the message."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Pirâmide financeira",
+     "en": "Pyramid scheme"
+    },
+    "def": {
+     "pt": "Esquema que paga os de cima com o dinheiro de quem entra depois. Precisa de gente nova sem fim, por isso sempre quebra.",
+     "en": "A scheme that pays those at the top with newcomers' money. It needs endless new people, so it always collapses."
+    },
+    "dia": {
+     "pt": "\"Traga 5 amigos e receba 30% ao mês.\"",
+     "en": "\"Bring 5 friends and get 30% a month.\""
+    },
+    "porto": {
+     "pt": "O \"clube de investimento\" do vizinho.",
+     "en": "The neighbour's \"investment club\"."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Falso atendente",
+     "en": "Fake agent"
+    },
+    "def": {
+     "pt": "Golpista que se passa pelo banco ou pela loja para pedir senha, código ou transferência.",
+     "en": "A scammer posing as the bank or shop to ask for a password, a code or a transfer."
+    },
+    "dia": {
+     "pt": "\"Detectamos uma compra suspeita, confirme seu código.\"",
+     "en": "\"We detected a suspicious purchase, confirm your code.\""
+    },
+    "porto": {
+     "pt": "A ligação que a tia de Téo recebeu.",
+     "en": "The call Téo's aunt got."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Canal oficial",
+     "en": "Official channel"
+    },
+    "def": {
+     "pt": "Contato que você procura por conta própria: aplicativo, site digitado por você, número do verso do cartão.",
+     "en": "A contact you look up yourself: the app, a site you typed, the number on the back of the card."
+    },
+    "dia": {
+     "pt": "Desligar e ligar para o número do cartão.",
+     "en": "Hang up and call the number on the card."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Mensagem: \"Sua conta será bloqueada hoje! Clique no link e confirme seus dados.\"",
+    "en": "Message: \"Your account will be blocked today! Click the link and confirm your details.\""
+   },
+   "passos": [
+    {
+     "pt": "Ganchos: **pressa** (hoje!) e **pedido de dados** (confirme).",
+     "en": "Hooks: **rush** (today!) and **a data request** (confirm)."
+    },
+    {
+     "pt": "Defesa: não clicar; abrir o aplicativo do banco por conta própria e ver se há algum aviso.",
+     "en": "Defence: don't click; open the bank app yourself and see if there's any notice."
+    }
+   ],
+   "conclusao": {
+    "pt": "Um gancho já pede atenção. Dois ou mais juntos: trate como golpe até provar o contrário.",
+    "en": "One hook already calls for care. Two or more together: treat it as a scam until proven otherwise."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Alguém liga dizendo ser do seu banco e pede o código que chegou por mensagem. O que fazer?",
+    "en": "Someone calls saying they're from your bank and asks for the code that came by text. What do you do?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Passar o código, já que sabem seu nome",
+      "en": "Give the code, since they know your name"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Golpistas compram listas com nomes. Banco não pede código.",
+      "en": "Scammers buy lists with names. Banks don't ask for codes."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Desligar e ligar para o número oficial do banco",
+      "en": "Hang up and call the bank's official number"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: canal que você mesmo procurou.",
+      "en": "Right: a channel you looked up yourself."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Pedir o nome do atendente e passar o código",
+      "en": "Ask for the agent's name and give the code"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Nome não prova nada. Não passe o código.",
+      "en": "A name proves nothing. Don't give the code."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Juntamos as mensagens que os vizinhos receberam. Quais têm cara de golpe e quais parecem legítimas?",
+     "en": "We gathered the messages the neighbours received. Which look like scams and which seem legitimate?"
+    }
+   ],
+   "bancada": {
+    "tipo": "classificar",
+    "titulo": {
+     "pt": "Golpe ou legítimo?",
+     "en": "Scam or legitimate?"
+    },
+    "categorias": [
+     {
+      "id": "golpe",
+      "texto": {
+       "pt": "Sinal de golpe",
+       "en": "Scam sign"
+      }
+     },
+     {
+      "id": "legitimo",
+      "texto": {
+       "pt": "Parece legítimo",
+       "en": "Seems legitimate"
+      }
+     }
+    ],
+    "itens": [
+     {
+      "texto": {
+       "pt": "“Ganhe 30% ao mês garantido. Traga 5 amigos e ganhe bônus!”",
+       "en": "“Earn a guaranteed 30% a month. Bring 5 friends for a bonus!”"
+      },
+      "certa": "golpe",
+      "fb": {
+       "pt": "Retorno garantido alto + recrutar gente = pirâmide.",
+       "en": "A high guaranteed return + recruiting people = pyramid."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Fatura do cartão no aplicativo do banco, com o valor que você reconhece",
+       "en": "The card bill in the bank app, with an amount you recognise"
+      },
+      "certa": "legitimo"
+     },
+     {
+      "texto": {
+       "pt": "“Aqui é do banco. Para cancelar a compra suspeita, me diga o código que chegou”",
+       "en": "“This is the bank. To cancel the suspicious purchase, tell me the code you got”"
+      },
+      "certa": "golpe",
+      "fb": {
+       "pt": "Banco não pede código nem senha por telefone.",
+       "en": "Banks don't ask for codes or passwords on the phone."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Comprovante de pagamento mostrado no celular do cliente, sem o dinheiro na sua conta",
+       "en": "A payment receipt shown on the customer's phone, with no money in your account"
+      },
+      "certa": "golpe",
+      "fb": {
+       "pt": "Comprovante pode ser falso ou agendado. Vale o dinheiro na sua conta.",
+       "en": "A receipt can be fake or scheduled. What counts is the money in your account."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Aviso de reajuste do aluguel com o índice e o cálculo, mandado pelo dono que você conhece",
+       "en": "A rent adjustment notice with the index and the sum, sent by the landlord you know"
+      },
+      "certa": "legitimo"
+     },
+     {
+      "texto": {
+       "pt": "“Seu prêmio está liberado! Pague só a taxa de ₳ 90 para receber”",
+       "en": "“Your prize is released! Just pay the ₳ 90 fee to receive it”"
+      },
+      "certa": "golpe",
+      "fb": {
+       "pt": "Prêmio que cobra para ser recebido é golpe.",
+       "en": "A prize that charges you to receive it is a scam."
+      }
+     }
+    ],
+    "instrucao": {
+     "pt": "Marque cada mensagem e confira.",
+     "en": "Mark each message, then check."
+    }
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "Procure os ganchos: pressa, promessa boa demais, segredo, pedido de código, senha ou taxa.",
+     "en": "Look for the hooks: rush, too-good promise, secrecy, a request for a code, password or fee."
+    },
+    {
+     "pt": "Legítimo costuma vir por um canal que você já conhece, com números que você consegue conferir.",
+     "en": "Legitimate usually comes through a channel you already know, with numbers you can check."
+    },
+    {
+     "pt": "Exemplo resolvido: golpe = 30% garantido, pedido de código, comprovante sem dinheiro, taxa do prêmio. Legítimo = fatura no aplicativo e aviso de reajuste do dono.",
+     "en": "Worked example: scam = 30% guaranteed, code request, receipt with no money, prize fee. Legitimate = bill in the app and the landlord's adjustment notice."
+    }
+   ],
+   "regra": {
+    "pt": "Pressa, promessa boa demais, segredo e pedido de código, senha ou taxa: sinais de golpe.",
+    "en": "Rush, a too-good promise, secrecy and a request for a code, password or fee: scam signs."
+   }
+  },
+  {
+   "quem": "penguin",
+   "pergunta": [
+    {
+     "pt": "O \"clube\" do vizinho promete que cada pessoa traz **5 novas**. O fundador está no nível 0; os 5 dele são o nível 1; os 25 deles, o nível 2… Porto Austral tem uns **200 mil** moradores.",
+     "en": "The neighbour's \"club\" promises each person brings **5 new ones**. The founder is level 0; their 5 are level 1; those 25, level 2… Porto Austral has about **200,000** residents."
+    }
+   ],
+   "dados": {
+    "legenda": {
+     "pt": "Pessoas novas em cada nível (5 elevado ao nível)",
+     "en": "New people at each level (5 to the power of the level)"
+    },
+    "colunas": [
+     {
+      "pt": "nível",
+      "en": "level"
+     },
+     {
+      "pt": "pessoas novas",
+      "en": "new people"
+     }
+    ],
+    "linhas": [
+     [
+      "1",
+      "5"
+     ],
+     [
+      "2",
+      "25"
+     ],
+     [
+      "3",
+      "125"
+     ],
+     [
+      "4",
+      "625"
+     ],
+     [
+      "5",
+      "3.125"
+     ],
+     [
+      "6",
+      "15.625"
+     ],
+     [
+      "7",
+      "?"
+     ],
+     [
+      "8",
+      "?"
+     ]
+    ]
+   },
+   "previsao": {
+    "pergunta": {
+     "pt": "A partir de que nível o clube precisaria de mais gente nova do que a cidade inteira?",
+     "en": "From which level would the club need more new people than the whole city?"
+    },
+    "opcoes": [
+     {
+      "pt": "lá pelo nível 20",
+      "en": "around level 20"
+     },
+     {
+      "pt": "lá pelo nível 50",
+      "en": "around level 50"
+     },
+     {
+      "pt": "antes do nível 10",
+      "en": "before level 10"
+     }
+    ],
+    "certa": 2,
+    "explica": {
+     "pt": "Crescimento de 5 em 5 explode: o nível 8 já pede 390.625 pessoas, quase o dobro da cidade.",
+     "en": "Growing fivefold explodes: level 8 already needs 390,625 people, almost twice the city."
+    }
+   },
+   "resposta": {
+    "tipo": "numero",
+    "pergunta": {
+     "pt": "Em que nível o clube passa a precisar de mais de 200 mil pessoas novas?",
+     "en": "At what level does the club need more than 200,000 new people?"
+    },
+    "valor": 8,
+    "tol": 0,
+    "unidade": {
+     "pt": "nível",
+     "en": "level"
+    },
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 7,
+      "fb": {
+       "pt": "O nível 7 pede 5 × 15.625 = 78.125: ainda cabe na cidade. Faça mais um.",
+       "en": "Level 7 needs 5 × 15,625 = 78,125: still fits in the city. Do one more."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Cada nível é 5 vezes o anterior.",
+     "en": "Each level is 5 times the one before."
+    },
+    {
+     "pt": "Nível 7: 15.625 × 5. Nível 8: o resultado × 5.",
+     "en": "Level 7: 15,625 × 5. Level 8: that result × 5."
+    },
+    {
+     "pt": "Exemplo resolvido: nível 7 = 78.125; nível 8 = 390.625, mais que os 200 mil moradores.",
+     "en": "Worked example: level 7 = 78,125; level 8 = 390,625, more than the 200,000 residents."
+    }
+   ],
+   "concluir": {
+    "pt": "Quando falta gente nova, os pagamentos param, e quem entrou por último (a maioria) perde.",
+    "en": "When new people run out, payments stop, and those who joined last (the majority) lose."
+   },
+   "regra": {
+    "pt": "Pirâmide precisa de gente nova sem fim; como a cidade acaba, ela sempre quebra, e a maioria perde.",
+    "en": "A pyramid needs endless new people; since the city runs out, it always collapses, and most people lose."
+   }
+  },
+  {
+   "quem": "teo",
+   "pergunta": [
+    {
+     "pt": "Minha tia recebeu a ligação: \"Aqui é da Central do Banco Cais. Houve uma compra de ₳ 2.000 no seu cartão. Para cancelar, transfira o saldo para uma conta de segurança\".",
+     "en": "My aunt got the call: \"This is Cais Bank Central. There was a ₳ 2,000 purchase on your card. To cancel it, transfer your balance to a safety account\"."
+    }
+   ],
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "O que a tia de Téo deve fazer?",
+     "en": "What should Téo's aunt do?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Transferir rápido, antes que a compra passe",
+       "en": "Transfer quickly, before the purchase goes through"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "A pressa é o gancho. Banco nenhum pede para transferir para \"conta de segurança\".",
+       "en": "Rush is the hook. No bank asks you to transfer to a \"safety account\"."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Desligar e ligar ela mesma para o número do verso do cartão",
+       "en": "Hang up and call the number on the back of the card herself"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: se houver mesmo compra estranha, o banco resolve por ali.",
+       "en": "Right: if there really is an odd purchase, the bank sorts it out there."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Pedir o nome e o número do atendente e então transferir",
+       "en": "Ask for the agent's name and number, then transfer"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Nome e número inventados não provam nada.",
+       "en": "A made-up name and number prove nothing."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Quais ganchos aparecem na ligação?",
+     "en": "Which hooks show up in the call?"
+    },
+    {
+     "pt": "Quem escolheu o canal: a tia ou quem ligou?",
+     "en": "Who chose the channel: the aunt or the caller?"
+    },
+    {
+     "pt": "Exemplo resolvido: pressa + pedido de transferência = golpe do falso atendente. Desligar e ligar para o número oficial.",
+     "en": "Worked example: rush + transfer request = fake agent scam. Hang up and call the official number."
+    }
+   ],
+   "regra": {
+    "pt": "Desligue e confira por um canal que você mesmo procurou. Banco não pede senha, código nem transferência para \"proteger\" dinheiro.",
+    "en": "Hang up and check through a channel you looked up yourself. Banks don't ask for passwords, codes or transfers to \"protect\" money."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "penguin",
+  "pergunta": [
+   {
+    "pt": "Na peixaria, um cliente leva ₳ 380 em peixe e mostra no celular: \"já paguei, olha o comprovante\". O dinheiro ainda não aparece na conta da peixaria.",
+    "en": "At the fishmonger's, a customer takes ₳ 380 of fish and shows their phone: \"I've paid, look at the receipt\". The money isn't in the shop's account yet."
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "pergunta": {
+    "pt": "O que a peixaria deve fazer antes de entregar o peixe?",
+    "en": "What should the shop do before handing over the fish?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Aceitar o comprovante: tem até o logotipo do banco",
+      "en": "Accept the receipt: it even has the bank's logo"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Logotipo se copia. Comprovante pode ser falso ou de um pagamento só agendado.",
+      "en": "A logo can be copied. A receipt can be fake or for a payment only scheduled."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Conferir no próprio aplicativo se o dinheiro entrou",
+      "en": "Check in its own app that the money arrived"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: o que vale é o saldo da peixaria, não a tela do cliente.",
+      "en": "Right: what counts is the shop's balance, not the customer's screen."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Tirar foto do comprovante e liberar",
+      "en": "Take a photo of the receipt and let it go"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "A foto guarda a prova do golpe, mas o peixe já foi.",
+      "en": "The photo keeps proof of the scam, but the fish is gone."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "De quem é a tela que está sendo mostrada?",
+    "en": "Whose screen is being shown?"
+   },
+   {
+    "pt": "Agendar um pagamento gera um comprovante, mas o dinheiro só sai na data marcada (ou nunca).",
+    "en": "Scheduling a payment creates a receipt, but the money only leaves on the set date (or never)."
+   },
+   {
+    "pt": "Exemplo resolvido: abrir o aplicativo da peixaria e ver os ₳ 380 no extrato. Só então entregar.",
+    "en": "Worked example: open the shop's app and see the ₳ 380 in the statement. Only then hand over."
+   }
+  ],
+  "regra": {
+   "pt": "Quem recebe confere na própria conta. Comprovante na tela de outra pessoa não é dinheiro.",
+   "en": "Whoever receives checks their own account. A receipt on someone else's screen isn't money."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "nara",
+   "pergunta": {
+    "pt": "Por que toda pirâmide financeira quebra?",
+    "en": "Why does every pyramid scheme collapse?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Porque o governo fecha todas",
+       "en": "Because the government shuts them all"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Algumas são fechadas antes, mas o motivo de fundo é matemático.",
+       "en": "Some are shut first, but the underlying reason is mathematical."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Porque precisa de gente nova sem fim e a gente acaba",
+       "en": "Because it needs endless new people and people run out"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: de 5 em 5, a cidade acaba no nível 8.",
+       "en": "Right: fivefold, the city runs out at level 8."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Porque os fundadores sempre perdem dinheiro",
+       "en": "Because the founders always lose money"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Os de cima costumam ganhar; quem perde é a maioria, que entrou depois.",
+       "en": "Those at the top usually win; the majority, who joined later, lose."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Golpes usam pressa, promessa boa demais, segredo e pedido de código, senha, taxa ou transferência. Pare, desligue e confira por um canal oficial que você mesmo procurou. Pirâmide precisa de gente nova sem fim e sempre quebra. Quem recebe confere o dinheiro na própria conta, não no comprovante dos outros.",
+  "en": "Scams use rush, a too-good promise, secrecy and a request for a code, password, fee or transfer. Stop, hang up and check through an official channel you looked up yourself. A pyramid needs endless new people and always collapses. Whoever receives checks the money in their own account, not in someone else's receipt."
+ }
+}
