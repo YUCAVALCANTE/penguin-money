@@ -1,0 +1,493 @@
+{
+ "id": "os-vieses",
+ "mundo": "14",
+ "quem": "nara",
+ "titulo": {
+  "pt": "Os vieses",
+  "en": "The biases"
+ },
+ "seo": {
+  "slug": "vieses-de-comportamento-financeiro-e-cenarios",
+  "titulo": {
+   "pt": "Vieses de comportamento financeiro: ancoragem, manada e viés do presente",
+   "en": "Behavioural money biases: anchoring, herd effect and present bias"
+  },
+  "descricao": {
+   "pt": "Reconheça os vieses que atrapalham decisões com dinheiro, planeje com cenários e divida custos em família de forma justa. Aula grátis de educação financeira.",
+   "en": "Recognise the biases that get in the way of money decisions, plan with scenarios and split family costs fairly. Free personal finance lesson."
+  }
+ },
+ "abertura": {
+  "pt": "Penguin já sabe fazer as contas. Mas Nara repara: às vezes ele faz a conta certa e escolhe errado mesmo assim. **O problema não é a matemática, é o cérebro.** Hoje os dois vão caçar os vieses.",
+  "en": "Penguin can do the sums now. But Nara notices: sometimes he does the right sum and still chooses wrong. **The problem isn't maths, it's the brain.** Today the two go hunting for biases."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "**Vieses** são atalhos do pensamento que funcionam bem no dia a dia e atrapalham decisões com dinheiro: preferir o agora ao depois, se prender ao primeiro número, fugir de perdas a qualquer custo, seguir a multidão.",
+    "en": "**Biases** are mental shortcuts that work well day to day and get in the way of money decisions: preferring now to later, sticking to the first number, avoiding losses at any cost, following the crowd."
+   },
+   {
+    "pt": "Não dá para desligar um viés, mas dá para **montar o ambiente**: decidir antes (aporte automático), esperar um dia antes de comprar, planejar com **cenários** em vez de um número só.",
+    "en": "You can't switch a bias off, but you can **shape the setting**: decide in advance (automatic deposits), wait a day before buying, plan with **scenarios** instead of a single number."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Viés do presente",
+     "en": "Present bias"
+    },
+    "def": {
+     "pt": "Dar peso demais ao agora e de menos ao futuro.",
+     "en": "Giving too much weight to now and too little to the future."
+    },
+    "dia": {
+     "pt": "\"Começo a guardar mês que vem\", todo mês.",
+     "en": "\"I'll start saving next month\", every month."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Ancoragem",
+     "en": "Anchoring"
+    },
+    "def": {
+     "pt": "Julgar um valor pelo primeiro número visto, mesmo que ele seja inventado.",
+     "en": "Judging a value by the first number you saw, even if it's made up."
+    },
+    "dia": {
+     "pt": "\"De ₳ 900 por ₳ 450\": parece barato por causa dos ₳ 900.",
+     "en": "\"Was ₳ 900, now ₳ 450\": it looks cheap because of the ₳ 900."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Aversão à perda",
+     "en": "Loss aversion"
+    },
+    "def": {
+     "pt": "Perder dói mais do que ganhar a mesma quantia alegra; leva a decisões para fugir da dor.",
+     "en": "Losing hurts more than gaining the same amount pleases; it drives decisions to dodge the pain."
+    },
+    "dia": {
+     "pt": "Segurar um investimento ruim para \"não realizar o prejuízo\".",
+     "en": "Holding a bad investment to \"avoid locking in the loss\"."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Penguin vê o anúncio: \"Roupa de mergulho de ₳ 1.200 por ₳ 700, só hoje!\". Ele não estava procurando uma.",
+    "en": "Penguin sees the ad: \"Diving suit was ₳ 1,200, now ₳ 700, today only!\". He wasn't looking for one."
+   },
+   "passos": [
+    {
+     "pt": "Vieses em ação: **ancoragem** (os ₳ 1.200) e **pressa** (só hoje).",
+     "en": "Biases at work: **anchoring** (the ₳ 1,200) and **rush** (today only)."
+    },
+    {
+     "pt": "A pergunta certa: \"eu pagaria ₳ 700 por isso se nunca tivesse visto o ₳ 1.200, e cabe no orçamento deste mês?\"",
+     "en": "The right question: \"would I pay ₳ 700 for this if I'd never seen the ₳ 1,200, and does it fit this month's budget?\""
+    }
+   ],
+   "conclusao": {
+    "pt": "Desconto grande sobre algo que você não ia comprar não é economia: é gasto.",
+    "en": "A big discount on something you weren't going to buy isn't a saving: it's spending."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Qual atitude ajuda contra o viés do presente?",
+    "en": "Which habit helps against present bias?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Decidir todo mês, na hora, quanto guardar",
+      "en": "Deciding each month, on the spot, how much to save"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Na hora, o presente costuma ganhar.",
+      "en": "On the spot, the present usually wins."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Deixar o aporte automático no dia do salário",
+      "en": "Making the deposit automatic on payday"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: a decisão é tomada uma vez, com calma.",
+      "en": "Right: the decision is made once, calmly."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Esperar sobrar dinheiro no fim do mês",
+      "en": "Waiting for money to be left at month end"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Raramente sobra: o mês se ajusta ao que tem.",
+      "en": "It rarely is: the month adjusts to what there is."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Junte cada cena do cais ao viés que está agindo nela.",
+     "en": "Match each dock scene to the bias at work in it."
+    }
+   ],
+   "bancada": {
+    "tipo": "classificar",
+    "titulo": {
+     "pt": "Que viés é esse?",
+     "en": "Which bias is this?"
+    },
+    "categorias": [
+     {
+      "id": "presente",
+      "texto": {
+       "pt": "Viés do presente",
+       "en": "Present bias"
+      }
+     },
+     {
+      "id": "ancora",
+      "texto": {
+       "pt": "Ancoragem",
+       "en": "Anchoring"
+      }
+     },
+     {
+      "id": "perda",
+      "texto": {
+       "pt": "Aversão à perda",
+       "en": "Loss aversion"
+      }
+     },
+     {
+      "id": "manada",
+      "texto": {
+       "pt": "Efeito manada",
+       "en": "Herd effect"
+      }
+     }
+    ],
+    "itens": [
+     {
+      "texto": {
+       "pt": "Téo adia a reserva \"só mais este mês\" pela sexta vez",
+       "en": "Téo puts off the fund \"just this month\" for the sixth time"
+      },
+      "certa": "presente"
+     },
+     {
+      "texto": {
+       "pt": "A loja mostra o preço \"de\" ₳ 900 antes do \"por\" ₳ 450",
+       "en": "The shop shows the \"was\" ₳ 900 price before the \"now\" ₳ 450"
+      },
+      "certa": "ancora"
+     },
+     {
+      "texto": {
+       "pt": "Um vizinho não vende ações que só caem, para \"não perder\"",
+       "en": "A neighbour won't sell shares that keep falling, to \"not lose\""
+      },
+      "certa": "perda"
+     },
+     {
+      "texto": {
+       "pt": "Todo o cais entra no Clube Tridente porque \"todo mundo está entrando\"",
+       "en": "The whole dock joins the Trident Club because \"everyone is joining\""
+      },
+      "certa": "manada"
+     },
+     {
+      "texto": {
+       "pt": "Penguin acha caro um barco de ₳ 8.000 só porque o primeiro que viu custava ₳ 5.000",
+       "en": "Penguin thinks an ₳ 8,000 boat is expensive just because the first one he saw cost ₳ 5,000"
+      },
+      "certa": "ancora",
+      "fb": {
+       "pt": "O primeiro número virou a régua, sem comparar o que cada barco oferece.",
+       "en": "The first number became the yardstick, without comparing what each boat offers."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Comprar hoje o celular novo em 12 vezes e deixar a meta para depois",
+       "en": "Buying the new phone today in 12 payments and leaving the goal for later"
+      },
+      "certa": "presente"
+     }
+    ],
+    "instrucao": {
+     "pt": "Marque um viés para cada cena e confira.",
+     "en": "Mark one bias per scene, then check."
+    }
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "Presente: agora contra depois. Ancoragem: um primeiro número. Perda: fugir de perder. Manada: seguir os outros.",
+     "en": "Present: now against later. Anchoring: a first number. Loss: dodging a loss. Herd: following others."
+    },
+    {
+     "pt": "Procure a palavra-chave de cada cena: \"adia\", \"de… por\", \"não perder\", \"todo mundo\".",
+     "en": "Look for each scene's keyword: \"puts off\", \"was… now\", \"not lose\", \"everyone\"."
+    },
+    {
+     "pt": "Exemplo resolvido: presente = Téo adiando e o celular parcelado. Ancoragem = preço \"de\" e o barco de ₳ 5.000. Perda = não vender. Manada = o Clube Tridente.",
+     "en": "Worked example: present = Téo putting off and the phone in instalments. Anchoring = the \"was\" price and the ₳ 5,000 boat. Loss = not selling. Herd = the Trident Club."
+    }
+   ],
+   "regra": {
+    "pt": "Dê nome ao viés: reconhecer o atalho é o primeiro passo para não ser levado por ele.",
+    "en": "Name the bias: recognising the shortcut is the first step to not being carried off by it."
+   }
+  },
+  {
+   "quem": "penguin",
+   "pergunta": [
+    {
+     "pt": "Vou planejar o próximo mês com cenários. Pescaria fraca: sobram **₳ 150** (chance de 25%). Normal: **₳ 300** (50%). Pescaria boa: **₳ 450** (25%).",
+     "en": "I'll plan next month with scenarios. Poor fishing: **₳ 150** left (25% chance). Normal: **₳ 300** (50%). Good fishing: **₳ 450** (25%)."
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "pergunta": {
+     "pt": "Qual é a sobra média esperada, pesando cada cenário pela chance?",
+     "en": "What's the expected average surplus, weighting each scenario by its chance?"
+    },
+    "valor": 300,
+    "tol": 0.5,
+    "unidade": {
+     "pt": "₳",
+     "en": "₳"
+    },
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 900,
+      "fb": {
+       "pt": "Essa é a soma dos três. Cada um entra multiplicado pela chance.",
+       "en": "That's the sum of the three. Each one counts multiplied by its chance."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Média esperada = soma de (valor × chance).",
+     "en": "Expected average = sum of (value × chance)."
+    },
+    {
+     "pt": "0,25 × 150 + 0,5 × 300 + 0,25 × 450.",
+     "en": "0.25 × 150 + 0.5 × 300 + 0.25 × 450."
+    },
+    {
+     "pt": "Exemplo resolvido: 37,5 + 150 + 112,5 = ₳ 300. Mas compromisso fixo se planeja pelo pessimista: ₳ 150.",
+     "en": "Worked example: 37.5 + 150 + 112.5 = ₳ 300. But fixed commitments are planned on the pessimistic case: ₳ 150."
+    }
+   ],
+   "concluir": {
+    "pt": "A média orienta; o compromisso fixo (como uma parcela) tem de caber no cenário pessimista, igual à renda variável de Téo no mundo 01.",
+    "en": "The average guides; a fixed commitment (like an instalment) must fit the pessimistic case, just like Téo's variable income in world 01."
+   },
+   "regra": {
+    "pt": "Planeje com cenários: a média orienta, o pessimista protege os compromissos fixos.",
+    "en": "Plan with scenarios: the average guides, the pessimistic case protects fixed commitments."
+   }
+  },
+  {
+   "quem": "teo",
+   "pergunta": [
+    {
+     "pt": "Penguin e eu vamos dividir uma casa maior: aluguel de **₳ 1.000**. Ele ganha **₳ 2.400** e eu **₳ 1.600**. Combinamos dividir **pela renda**, não meio a meio.",
+     "en": "Penguin and I are sharing a bigger house: **₳ 1,000** rent. He earns **₳ 2,400** and I earn **₳ 1,600**. We agreed to split **by income**, not half and half."
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "pergunta": {
+     "pt": "Quanto Penguin paga do aluguel?",
+     "en": "How much of the rent does Penguin pay?"
+    },
+    "valor": 600,
+    "tol": 0.5,
+    "unidade": {
+     "pt": "₳",
+     "en": "₳"
+    },
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 500,
+      "fb": {
+       "pt": "Isso é meio a meio. Pela renda, Penguin, que ganha mais, paga uma fatia maior.",
+       "en": "That's half and half. By income, Penguin, who earns more, pays a bigger share."
+      }
+     },
+     {
+      "valor": 400,
+      "fb": {
+       "pt": "Essa é a parte de Téo.",
+       "en": "That's Téo's part."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Fatia de Penguin = renda dele ÷ renda dos dois.",
+     "en": "Penguin's share = his income ÷ both incomes."
+    },
+    {
+     "pt": "2.400 ÷ 4.000 = 60%.",
+     "en": "2,400 ÷ 4,000 = 60%."
+    },
+    {
+     "pt": "Exemplo resolvido: 60% de 1.000 = ₳ 600 para Penguin; ₳ 400 para Téo. Os dois comprometem 25% da renda.",
+     "en": "Worked example: 60% of 1,000 = ₳ 600 for Penguin; ₳ 400 for Téo. Both commit 25% of income."
+    }
+   ],
+   "regra": {
+    "pt": "Em casa, dividir pela renda faz cada um comprometer a mesma fatia do que ganha. O combinado vale mais que a fórmula.",
+    "en": "At home, splitting by income makes each commit the same share of what they earn. The agreement matters more than the formula."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "nara",
+  "pergunta": [
+   {
+    "pt": "No cais, um vendedor anuncia: \"Motor de popa: **de ₳ 9.000 por ₳ 6.500**! Só até amanhã\". Em outras três lojas, motores parecidos custam entre **₳ 5.800 e ₳ 6.200**.",
+    "en": "At the dock, a seller advertises: \"Outboard motor: **was ₳ 9,000, now ₳ 6,500**! Until tomorrow only\". At three other shops, similar motors cost between **₳ 5,800 and ₳ 6,200**."
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "pergunta": {
+    "pt": "O que a comparação mostra?",
+    "en": "What does the comparison show?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Que é uma pechincha de ₳ 2.500",
+      "en": "That it's a ₳ 2,500 bargain"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Os ₳ 9.000 são a âncora. Comparado ao mercado, está caro.",
+      "en": "The ₳ 9,000 is the anchor. Compared with the market, it's expensive."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Que a âncora de ₳ 9.000 esconde um preço acima do mercado",
+      "en": "That the ₳ 9,000 anchor hides a price above the market"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: ₳ 300 a ₳ 700 mais caro que as outras lojas, com pressa de brinde.",
+      "en": "Right: ₳ 300 to ₳ 700 dearer than the other shops, with rush thrown in."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Que precisa comprar hoje",
+      "en": "That you must buy today"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "A pressa é outro gancho.",
+      "en": "Rush is another hook."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "Ignore o \"de ₳ 9.000\": compare ₳ 6.500 com as outras lojas.",
+    "en": "Ignore the \"was ₳ 9,000\": compare ₳ 6,500 with the other shops."
+   },
+   {
+    "pt": "₳ 6.500 está acima ou abaixo de ₳ 5.800–6.200?",
+    "en": "Is ₳ 6,500 above or below ₳ 5,800–6,200?"
+   },
+   {
+    "pt": "Exemplo resolvido: acima. O desconto é sobre um preço inventado; a referência certa é o mercado.",
+    "en": "Worked example: above. The discount is off a made-up price; the right reference is the market."
+   }
+  ],
+  "regra": {
+   "pt": "Contra a ancoragem: compare com o mercado, não com o preço \"de\".",
+   "en": "Against anchoring: compare with the market, not with the \"was\" price."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "nara",
+   "pergunta": {
+    "pt": "\"Todo mundo está comprando, então deve ser bom.\" Esse é o…",
+    "en": "\"Everyone is buying, so it must be good.\" That's the…"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "efeito manada",
+       "en": "herd effect"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso.",
+       "en": "Right."
+      }
+     },
+     {
+      "texto": {
+       "pt": "viés do presente",
+       "en": "present bias"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Esse é preferir o agora.",
+       "en": "That's preferring now."
+      }
+     },
+     {
+      "texto": {
+       "pt": "aversão à perda",
+       "en": "loss aversion"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Essa é fugir de perder.",
+       "en": "That's dodging a loss."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Vieses (presente, ancoragem, aversão à perda, manada) atrapalham mesmo quem sabe a conta: dê nome a eles e monte o ambiente (aporte automático, esperar um dia, comparar com o mercado). Planeje com cenários: a média orienta, o pessimista protege os compromissos fixos. Em casa, dividir pela renda iguala o esforço.",
+  "en": "Biases (present, anchoring, loss aversion, herd) trip up even people who know the sums: name them and shape the setting (automatic deposits, wait a day, compare with the market). Plan with scenarios: the average guides, the pessimistic case protects fixed commitments. At home, splitting by income evens out the effort."
+ }
+}

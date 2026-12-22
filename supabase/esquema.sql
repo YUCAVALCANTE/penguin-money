@@ -50,7 +50,7 @@ grant execute on function public.apagar_minha_conta() to authenticated;
 ------------------------------------------------------------------------------------------
 -- 3. Certificado com código (base comum do hub, docs/certificados.md). As tabelas e funções já existem
 --    (code-fauna-tudo.sql). O Penguin.money guarda as missões como objeto { id: { concluida: true, ... } }
---    em dados.missoes; o curso fecha com as 8 missões do MVP (mundos 01 a 04). Ao acrescentar missões, suba o mínimo.
+--    em dados.missoes; o curso fecha com as 28 missões dos 14 mundos. Ao acrescentar missões, suba o mínimo.
 ------------------------------------------------------------------------------------------
 -- O check de certificado_cursos.tabela só aceita tabelas conhecidas. Em vez de reescrever a lista (outros jogos
 -- entram ao mesmo tempo), lê a lista atual do próprio check e acrescenta progresso_money, se faltar.
@@ -73,7 +73,7 @@ begin
 end;
 $$;
 insert into public.certificado_cursos (jogo, sigla, curso_pt, curso_en, tabela, chave, campo_ok, minimo)
-values ('money', 'PMN', 'Penguin.money · Educação financeira', 'Penguin.money · Personal finance', 'progresso_money', 'missoes', 'concluida', 8)
+values ('money', 'PMN', 'Penguin.money · Educação financeira', 'Penguin.money · Personal finance', 'progresso_money', 'missoes', 'concluida', 28)
 on conflict (jogo) do update set curso_pt = excluded.curso_pt, curso_en = excluded.curso_en,
   tabela = excluded.tabela, chave = excluded.chave, campo_ok = excluded.campo_ok, minimo = excluded.minimo;
 

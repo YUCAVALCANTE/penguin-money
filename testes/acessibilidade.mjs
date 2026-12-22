@@ -103,9 +103,19 @@ for (const [modo, opts] of [
     await p.locator('.previsao .opcao').first().click(); await p.locator('.previsao .certeza-2').click(); await p.locator('.previsao .btn.primario').click();
     await auditar(p, 'missão: bancada depois da previsão');
   }
-  for (const [id, nome] of [['o-mes-que-fecha', 'laboratório de orçamento'], ['meta-com-data', 'laboratório de meta'], ['juros-sobre-juros', 'laboratório de juros'], ['duas-ofertas', 'laboratório de crédito'], ['o-minimo-do-cartao', 'laboratório de dívida']]) {
+  for (const [id, nome] of [['o-mes-que-fecha', 'laboratório de orçamento'], ['meta-com-data', 'laboratório de meta'], ['juros-sobre-juros', 'laboratório de juros'], ['duas-ofertas', 'laboratório de crédito'], ['o-minimo-do-cartao', 'laboratório de dívida'], ['risco-e-retorno', 'laboratório de carteira'], ['a-primeira-declaracao', 'laboratório de imposto por faixas'], ['selic-cdi-e-titulos', 'laboratório de juros em R$']]) {
     await p.evaluate(([s, id, ids]) => { const t = JSON.parse(JSON.stringify(s)); ids.slice(0, ids.indexOf(id)).forEach(x => { t.missoes[x] = t.missoes[x] || { etapas: {}, transf: null, concluida: false, passo: 0, previsoes: {}, erros: [], pulada: true }; }); t.licoes[id] = true; t.missoes[id] = { etapas: {}, transf: null, concluida: false, passo: 0, previsoes: { 0: { op: 0, conf: 2, certa: false } }, erros: [] }; localStorage.setItem('penguin-money:v1', JSON.stringify(t)); }, [S, id, IDS]);
     await p.goto(`${BASE}?t=${Date.now()}#/missao/${id}`); await p.reload(); await p.waitForSelector('.etapa-rotulo'); await auditar(p, `missão: ${nome}`);
+  }
+  // projeto final: explicação com rubrica (texto curto, depois entregue com a resposta-modelo)
+  {
+    const id = 'o-plano-de-12-meses', i = DEF[id].etapas.findIndex(e => e.resposta?.tipo === 'explicar');
+    await p.evaluate(([s, id, ids, i]) => { const t = JSON.parse(JSON.stringify(s)); ids.slice(0, ids.indexOf(id)).forEach(x => { t.missoes[x] = t.missoes[x] || { etapas: {}, transf: null, concluida: false, passo: 0, previsoes: {}, erros: [], pulada: true }; }); t.licoes[id] = true; t.missoes[id] = { etapas: {}, transf: null, concluida: false, passo: i, previsoes: {}, erros: [] }; localStorage.setItem('penguin-money:v1', JSON.stringify(t)); }, [S, id, IDS, i]);
+    await p.goto(`${BASE}?t=${Date.now()}#/missao/${id}`); await p.reload(); await p.waitForSelector('.explicar-campo'); await auditar(p, 'projeto final: explicação com rubrica');
+    await p.fill('.explicar-campo', 'Curto.'); await p.click('.explicar-entregar'); await auditar(p, 'projeto final: aviso de texto curto');
+    await p.fill('.explicar-campo', 'Meu plano separa ₳ 250 por mês para a reserva, corta lanches e lazer, e testa três cenários. '.repeat(5));
+    for (const c of await p.locator('.criterios input').all()) await c.check();
+    await p.click('.explicar-entregar'); await p.waitForSelector('.modelo-resposta'); await auditar(p, 'projeto final: resposta-modelo');
   }
   // retorno de erro e acerto numa etapa de escolha
   const comEscolha = IDS.slice(0, 5).find(id => DEF[id].etapas.some(e => e.resposta?.tipo === 'escolha' && !e.bancada && !e.previsao));

@@ -1,0 +1,628 @@
+{
+ "id": "a-regra-ainda-vale",
+ "mundo": "12",
+ "quem": "nara",
+ "titulo": {
+  "pt": "A regra ainda vale?",
+  "en": "Is the rule still in force?"
+ },
+ "seo": {
+  "slug": "imposto-de-renda-sobre-investimentos-e-vigencia-das-regras",
+  "titulo": {
+   "pt": "Imposto de renda sobre investimentos e como checar se uma regra ainda vale",
+   "en": "Income tax on investments and how to check whether a rule still applies"
+  },
+  "descricao": {
+   "pt": "Calcule o IR da tabela regressiva da renda fixa no Brasil, entenda o come-cotas e aprenda a conferir se uma regra de imposto ainda vale. Aula grátis, com fontes.",
+   "en": "Work out Brazil's regressive fixed-income tax, understand come-cotas and learn to check whether a tax rule still applies. Free lesson, with sources."
+  }
+ },
+ "abertura": {
+  "pt": "A prima de Nara, no Brasil, recebeu no grupo da família três mensagens sobre imposto de investimentos, cada uma dizendo uma coisa. Uma delas é de 2019. Nara decide ensinar a pergunta mais importante do imposto: **essa regra ainda vale?**",
+  "en": "Nara's cousin, in Brazil, got three messages on the family group about investment tax, each saying something different. One is from 2019. Nara decides to teach the most important tax question: **is this rule still in force?**"
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Regras de imposto mudam por **lei** e têm data para começar a valer (**vigência**). Uma proposta (como uma medida provisória) pode mudar algo por um tempo e perder a validade se não for aprovada. Antes de usar uma regra: **quem publicou, quando, e ainda vale?**",
+    "en": "Tax rules change by **law** and have a start date (**effective date**). A proposal (such as a provisional measure) can change something for a while and lapse if not approved. Before using a rule: **who published it, when, and is it still in force?**"
+   },
+   {
+    "pt": "No Brasil, a renda fixa (como CDB e Tesouro) segue uma **tabela regressiva**: quanto mais tempo o dinheiro fica, menor a alíquota sobre o ganho: 22,5% até 180 dias, 20% até 360, 17,5% até 720 e 15% acima. Em 2025, a MP 1.303 propôs trocar isso por uma alíquota única de 17,5%, mas **perdeu a validade** em outubro de 2025 sem ser votada: a tabela regressiva continuou.",
+    "en": "In Brazil, fixed income (such as CDBs and Treasury bonds) follows a **regressive table**: the longer the money stays, the lower the rate on the gain: 22.5% up to 180 days, 20% up to 360, 17.5% up to 720 and 15% beyond. In 2025, Provisional Measure 1,303 proposed a flat 17.5% instead, but it **lapsed** in October 2025 without a vote: the regressive table stayed."
+   },
+   {
+    "pt": "Fontes oficiais (conferidas em dezembro de 2026): Banco Central do Brasil (bcb.gov.br), Tesouro Direto (tesourodireto.com.br), Fundo Garantidor de Créditos (fgc.org.br), Caixa (FGTS), INSS (gov.br/inss) e Receita Federal (gov.br/receitafederal). Regras mudam: confira sempre a data.",
+    "en": "Official sources (checked in December 2026): Central Bank of Brazil (bcb.gov.br), Tesouro Direto (tesourodireto.com.br), the Credit Guarantee Fund (fgc.org.br), Caixa (FGTS), INSS (gov.br/inss) and the Federal Revenue (gov.br/receitafederal). Rules change: always check the date."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Vigência",
+     "en": "Effective period"
+    },
+    "def": {
+     "pt": "O período em que uma regra vale: da data de início até ser mudada ou revogada.",
+     "en": "The period a rule applies: from its start date until it's changed or revoked."
+    },
+    "dia": {
+     "pt": "Uma lei que vale a partir de 1º de janeiro de 2026.",
+     "en": "A law in force from 1 January 2026."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Tabela regressiva",
+     "en": "Regressive table"
+    },
+    "def": {
+     "pt": "No Brasil, IR da renda fixa que cai com o prazo: 22,5% (até 180 dias), 20% (181 a 360), 17,5% (361 a 720), 15% (acima de 720). Incide só sobre o ganho.",
+     "en": "In Brazil, fixed-income tax that falls with time: 22.5% (up to 180 days), 20% (181 to 360), 17.5% (361 to 720), 15% (over 720). It applies only to the gain."
+    },
+    "dia": {
+     "pt": "CDB resgatado após 400 dias: 17,5% do ganho.",
+     "en": "A CDB withdrawn after 400 days: 17.5% of the gain."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Come-cotas",
+     "en": "Come-cotas"
+    },
+    "def": {
+     "pt": "No Brasil, cobrança antecipada de IR em muitos fundos, em maio e novembro, reduzindo a quantidade de cotas.",
+     "en": "In Brazil, an advance income tax charge on many funds, in May and November, reducing the number of units."
+    },
+    "dia": {
+     "pt": "O saldo do fundo cai um pouco em maio e novembro.",
+     "en": "The fund balance dips a little in May and November."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Um CDB rendeu R$ 1.000 e foi resgatado depois de 200 dias.",
+    "en": "A CDB earned R$ 1,000 and was withdrawn after 200 days."
+   },
+   "passos": [
+    {
+     "pt": "200 dias está na faixa de 181 a 360: **20%**.",
+     "en": "200 days is in the 181–360 band: **20%**."
+    },
+    {
+     "pt": "IR = 20% × 1.000 = **R$ 200**. O imposto é só sobre o ganho, não sobre o valor aplicado.",
+     "en": "Tax = 20% × 1,000 = **R$ 200**. Tax is only on the gain, not the amount invested."
+    }
+   ],
+   "conclusao": {
+    "pt": "Na renda fixa brasileira, o prazo muda a alíquota; confira a tabela vigente na Receita Federal.",
+    "en": "In Brazilian fixed income, the term changes the rate; check the current table at the Federal Revenue."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Antes de usar uma regra de imposto que você leu, a primeira pergunta é…",
+    "en": "Before using a tax rule you read, the first question is…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Quantas pessoas compartilharam?",
+      "en": "How many people shared it?"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Compartilhamento não é fonte.",
+      "en": "Shares aren't a source."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Quem publicou, quando, e ainda vale?",
+      "en": "Who published it, when, and is it still in force?"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: fonte oficial e data.",
+      "en": "Right: official source and date."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Ela me favorece?",
+      "en": "Does it favour me?"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Gostar da regra não faz ela valer.",
+      "en": "Liking a rule doesn't make it valid."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "A prima resgatou um CDB depois de **400 dias**. O ganho foi de **R$ 2.000**. Use a tabela regressiva vigente.",
+     "en": "The cousin withdrew a CDB after **400 days**. The gain was **R$ 2,000**. Use the current regressive table."
+    }
+   ],
+   "dados": {
+    "legenda": {
+     "pt": "IR sobre renda fixa no Brasil (vigente em dezembro de 2026; fonte: Receita Federal)",
+     "en": "Income tax on fixed income in Brazil (in force in December 2026; source: Federal Revenue)"
+    },
+    "colunas": [
+     {
+      "pt": "prazo",
+      "en": "term"
+     },
+     {
+      "pt": "alíquota sobre o ganho",
+      "en": "rate on the gain"
+     }
+    ],
+    "linhas": [
+     [
+      {
+       "pt": "até 180 dias",
+       "en": "up to 180 days"
+      },
+      "22,5%"
+     ],
+     [
+      {
+       "pt": "de 181 a 360 dias",
+       "en": "181 to 360 days"
+      },
+      "20%"
+     ],
+     [
+      {
+       "pt": "de 361 a 720 dias",
+       "en": "361 to 720 days"
+      },
+      "17,5%"
+     ],
+     [
+      {
+       "pt": "acima de 720 dias",
+       "en": "over 720 days"
+      },
+      "15%"
+     ]
+    ]
+   },
+   "resposta": {
+    "tipo": "numero",
+    "pergunta": {
+     "pt": "Quanto de IR a prima paga?",
+     "en": "How much tax does the cousin pay?"
+    },
+    "valor": 350,
+    "tol": 0.5,
+    "unidade": {
+     "pt": "R$",
+     "en": "R$"
+    },
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 450,
+      "fb": {
+       "pt": "22,5% é para até 180 dias. 400 dias está em outra faixa.",
+       "en": "22.5% is for up to 180 days. 400 days is in another band."
+      }
+     },
+     {
+      "valor": 300,
+      "fb": {
+       "pt": "15% é para mais de 720 dias.",
+       "en": "15% is for over 720 days."
+      }
+     },
+     {
+      "valor": 400,
+      "fb": {
+       "pt": "20% é de 181 a 360 dias. 400 já passou.",
+       "en": "20% is for 181 to 360 days. 400 is past that."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Em que faixa estão 400 dias?",
+     "en": "Which band do 400 days fall into?"
+    },
+    {
+     "pt": "361 a 720 dias: 17,5% sobre o ganho.",
+     "en": "361 to 720 days: 17.5% on the gain."
+    },
+    {
+     "pt": "Exemplo resolvido: 17,5% × 2.000 = R$ 350.",
+     "en": "Worked example: 17.5% × 2,000 = R$ 350."
+    }
+   ],
+   "regra": {
+    "pt": "Na renda fixa brasileira, o IR incide só sobre o ganho, com alíquota pelo prazo (tabela regressiva).",
+    "en": "In Brazilian fixed income, tax applies only to the gain, at a rate set by the term (regressive table)."
+   }
+  },
+  {
+   "quem": "penguin",
+   "pergunta": [
+    {
+     "pt": "Vamos separar as fontes que a prima recebeu: quais dá para usar direto e quais precisam ser conferidas?",
+     "en": "Let's sort the sources the cousin got: which can be used directly and which need checking?"
+    }
+   ],
+   "bancada": {
+    "tipo": "classificar",
+    "titulo": {
+     "pt": "Fonte confiável e datada?",
+     "en": "Reliable, dated source?"
+    },
+    "categorias": [
+     {
+      "id": "ok",
+      "texto": {
+       "pt": "Fonte oficial e datada",
+       "en": "Official and dated"
+      }
+     },
+     {
+      "id": "conferir",
+      "texto": {
+       "pt": "Precisa conferir",
+       "en": "Needs checking"
+      }
+     }
+    ],
+    "itens": [
+     {
+      "texto": {
+       "pt": "Página da Receita Federal sobre o assunto, atualizada em 2026",
+       "en": "A Federal Revenue page on the topic, updated in 2026"
+      },
+      "certa": "ok"
+     },
+     {
+      "texto": {
+       "pt": "Vídeo de 2019 explicando a alíquota",
+       "en": "A 2019 video explaining the rate"
+      },
+      "certa": "conferir",
+      "fb": {
+       "pt": "Pode estar certo, mas é antigo: confira se a regra mudou.",
+       "en": "It may be right, but it's old: check whether the rule changed."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Post sem data dizendo \"nova regra de imposto!\"",
+       "en": "An undated post saying \"new tax rule!\""
+      },
+      "certa": "conferir",
+      "fb": {
+       "pt": "Sem data e sem fonte, não dá para saber se vale.",
+       "en": "With no date and no source, you can't tell if it applies."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Texto da lei no site do Planalto, com número e data",
+       "en": "The text of the law on the Planalto site, with its number and date"
+      },
+      "certa": "ok"
+     },
+     {
+      "texto": {
+       "pt": "Print no grupo da família",
+       "en": "A screenshot in the family group"
+      },
+      "certa": "conferir"
+     },
+     {
+      "texto": {
+       "pt": "Notícia de 2025 sobre uma medida provisória que mudaria a tabela",
+       "en": "A 2025 news story about a provisional measure that would change the table"
+      },
+      "certa": "conferir",
+      "fb": {
+       "pt": "Medida provisória pode caducar: confira se virou lei. A MP 1.303 perdeu a validade.",
+       "en": "A provisional measure can lapse: check whether it became law. MP 1,303 lapsed."
+      }
+     }
+    ],
+    "instrucao": {
+     "pt": "Separe e confira.",
+     "en": "Sort them, then check."
+    }
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "Fonte oficial: governo, lei, órgão responsável.",
+     "en": "Official source: government, law, responsible agency."
+    },
+    {
+     "pt": "Datada e atual: dá para saber quando foi publicada e se ainda vale.",
+     "en": "Dated and current: you can tell when it was published and whether it still applies."
+    },
+    {
+     "pt": "Exemplo resolvido: ok = página da Receita de 2026 e texto da lei no Planalto. Conferir = vídeo de 2019, post sem data, print e notícia da MP.",
+     "en": "Worked example: ok = 2026 Revenue page and the law on Planalto. Check = 2019 video, undated post, screenshot and the MP story."
+    }
+   ],
+   "regra": {
+    "pt": "Regra de imposto: fonte oficial, com data, e conferir se ainda vale.",
+    "en": "Tax rule: official source, dated, and check it still applies."
+   }
+  },
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "A notícia de 2025 dizia: \"a partir de 2026, toda a renda fixa pagará 17,5%\". Era sobre a **MP 1.303/2025**, que **não foi votada a tempo** e perdeu a validade em outubro de 2025.",
+     "en": "The 2025 story said: \"from 2026, all fixed income will pay 17.5%\". It was about **MP 1,303/2025**, which **wasn't voted in time** and lapsed in October 2025."
+    }
+   ],
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Qual regra vale para o CDB da prima?",
+     "en": "Which rule applies to the cousin's CDB?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "A alíquota única de 17,5% da MP",
+       "en": "The MP's flat 17.5%"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "A MP perdeu a validade: a mudança não aconteceu.",
+       "en": "The MP lapsed: the change didn't happen."
+      }
+     },
+     {
+      "texto": {
+       "pt": "A tabela regressiva, que continuou valendo",
+       "en": "The regressive table, which stayed in force"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: proposta que caduca não muda a regra.",
+       "en": "Right: a lapsed proposal doesn't change the rule."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Nenhuma: sem MP, o CDB fica isento",
+       "en": "None: without the MP, the CDB is tax-free"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "A regra anterior continua; não vira isenção.",
+       "en": "The previous rule stays; it doesn't become an exemption."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "O que acontece com uma medida provisória que não é votada no prazo?",
+     "en": "What happens to a provisional measure not voted in time?"
+    },
+    {
+     "pt": "Se a mudança não vingou, qual regra continua?",
+     "en": "If the change didn't stick, which rule continues?"
+    },
+    {
+     "pt": "Exemplo resolvido: a MP 1.303 caducou; a tabela regressiva (22,5% a 15%) segue valendo. Fonte: Receita Federal.",
+     "en": "Worked example: MP 1,303 lapsed; the regressive table (22.5% to 15%) still applies. Source: Federal Revenue."
+    }
+   ],
+   "regra": {
+    "pt": "Proposta não é lei: confira se foi aprovada e desde quando vale.",
+    "en": "A proposal isn't law: check whether it was approved and since when it applies."
+   }
+  },
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "**Desafio do Ato III.** Penguin tem ₳ 20.000 em Porto Austral e dois objetivos: o **motor do barco em 2 anos** e a **aposentadoria em 35**. Três propostas chegaram:",
+     "en": "**Act III challenge.** Penguin has ₳ 20,000 in Porto Austral and two goals: the **boat engine in 2 years** and **retirement in 35**. Three proposals came in:"
+    },
+    {
+     "pt": "**1. Depósito a Prazo Maré**: 0,9% ao mês, vence em 24 meses, coberto pela garantia até ₳ 25.000, ganho tributado em 15%. **2. Fundo Índice Porto**: ações de várias empresas do porto, média de 9% ao ano mas com anos de −20%, taxa de 0,3%. **3. Clube Tridente**: \"6% ao mês garantido\", sem documento, vagas \"só hoje\".",
+     "en": "**1. Maré Term Deposit**: 0.9% a month, matures in 24 months, covered by the guarantee up to ₳ 25,000, gain taxed at 15%. **2. Porto Index Fund**: shares in many harbour companies, 9% a year on average but with −20% years, 0.3% fee. **3. Trident Club**: \"6% a month guaranteed\", no documents, places \"today only\"."
+    }
+   ],
+   "resposta": {
+    "tipo": "explicar",
+    "titulo": {
+     "pt": "Desafio do Ato III: as três propostas",
+     "en": "Act III challenge: the three proposals"
+    },
+    "minimo": 160,
+    "pergunta": {
+     "pt": "Explique que proposta combina com cada objetivo, comparando **risco, custo, imposto e prazo**, e diga o que fazer com a terceira. Cite de onde viriam as regras que você usou (fonte e data).",
+     "en": "Explain which proposal fits each goal, comparing **risk, cost, tax and term**, and say what to do with the third. Mention where the rules you used would come from (source and date)."
+    },
+    "criterios": [
+     {
+      "pt": "liga cada objetivo a um prazo e a um nível de oscilação aceitável",
+      "en": "links each goal to a horizon and an acceptable level of swing"
+     },
+     {
+      "pt": "compara risco e custo (garantia, oscilação, taxa)",
+      "en": "compares risk and cost (guarantee, swings, fee)"
+     },
+     {
+      "pt": "considera o imposto sobre o ganho",
+      "en": "takes the tax on the gain into account"
+     },
+     {
+      "pt": "explica por que a terceira proposta é sinal de golpe",
+      "en": "explains why the third proposal is a scam sign"
+     },
+     {
+      "pt": "diz de qual fonte e de quando viriam as regras",
+      "en": "says which source and date the rules would come from"
+     }
+    ],
+    "modelo": {
+     "pt": "Motor em 2 anos: prazo curto, não aguenta um ano de −20%; o Depósito Maré vence na data, tem garantia até ₳ 25.000 e paga 15% sobre o ganho, o que ainda deixa um rendimento previsível. Aposentadoria em 35 anos: dá tempo de atravessar anos ruins, então parte pode ir para o Fundo Índice Porto, diversificado e com taxa baixa (0,3% ao ano pesa pouco em décadas). O Clube Tridente promete 6% ao mês garantido, sem documento e com pressa: retorno alto sem risco não existe, é sinal de golpe; fica de fora. As regras de garantia e de imposto vêm da fonte oficial do porto, conferidas na data da decisão.",
+     "en": "Engine in 2 years: a short horizon can't bear a −20% year; the Maré Deposit matures on time, is guaranteed up to ₳ 25,000 and pays 15% on the gain, still leaving a predictable return. Retirement in 35 years: there's time to ride out bad years, so part can go to the Porto Index Fund, diversified and low-fee (0.3% a year weighs little over decades). The Trident Club promises 6% a month guaranteed, with no documents and in a rush: high return without risk doesn't exist, it's a scam sign; it stays out. The guarantee and tax rules come from the harbour's official source, checked on the decision date."
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Comece pelos prazos: 2 anos e 35 anos pedem coisas diferentes.",
+     "en": "Start with the horizons: 2 years and 35 years need different things."
+    },
+    {
+     "pt": "Para cada proposta, uma linha: risco, custo, imposto, prazo.",
+     "en": "For each proposal, one line: risk, cost, tax, term."
+    },
+    {
+     "pt": "Exemplo resolvido: \"Motor → Depósito Maré (vence na data, garantido, 15% sobre o ganho). Aposentadoria → Fundo Índice (oscila, mas 35 anos dão tempo; taxa 0,3%). Tridente → golpe (6% ao mês garantido + pressa). Regras: fonte oficial do porto, data de hoje.\"",
+     "en": "Worked example: \"Engine → Maré Deposit (matures on time, guaranteed, 15% on the gain). Retirement → Index Fund (swings, but 35 years give time; 0.3% fee). Trident → scam (6% a month guaranteed + rush). Rules: harbour's official source, today's date.\""
+    }
+   ],
+   "regra": {
+    "pt": "Escolha por objetivo: prazo, risco, custo e imposto, com regras de fonte oficial e datada.",
+    "en": "Choose by goal: horizon, risk, cost and tax, with rules from an official, dated source."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "penguin",
+  "pergunta": [
+   {
+    "pt": "Um primo da prima ganha **R$ 4.800 por mês** de salário no Brasil. Em 2025, ele pagava imposto de renda sobre o salário. Ele quer saber como fica em **2026**.",
+    "en": "A cousin of the cousin earns **R$ 4,800 a month** in salary in Brazil. In 2025, he paid income tax on that salary. He wants to know what happens in **2026**."
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "pergunta": {
+    "pt": "Pela Lei 15.270/2025 (planalto.gov.br), vigente desde 1º de janeiro de 2026:",
+    "en": "Under Law 15,270/2025 (planalto.gov.br), in force since 1 January 2026:"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Ele continua pagando igual a 2025",
+      "en": "He keeps paying the same as in 2025"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "A lei mudou a partir de 2026 para quem ganha até R$ 5 mil por mês.",
+      "en": "The law changed from 2026 for those earning up to R$ 5k a month."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Ele fica isento de IR sobre esse salário a partir de 2026",
+      "en": "He's exempt from income tax on that salary from 2026"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: a lei reduziu o imposto a zero para rendimentos de até R$ 5 mil por mês. Mesmo salário, regra nova pela data.",
+      "en": "Right: the law cut the tax to zero for earnings up to R$ 5k a month. Same salary, new rule by date."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Ele passa a pagar mais",
+      "en": "He starts paying more"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Para essa faixa, a mudança foi de redução.",
+      "en": "For this band, the change was a cut."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "A regra depende da data: 2025 ou 2026?",
+    "en": "The rule depends on the date: 2025 or 2026?"
+   },
+   {
+    "pt": "R$ 4.800 está abaixo de R$ 5.000?",
+    "en": "Is R$ 4,800 below R$ 5,000?"
+   },
+   {
+    "pt": "Exemplo resolvido: em 2025, pagava pela tabela antiga; desde janeiro de 2026, a Lei 15.270/2025 zera o imposto sobre rendimentos de até R$ 5 mil por mês.",
+    "en": "Worked example: in 2025, he paid under the old table; since January 2026, Law 15,270/2025 zeroes the tax on earnings up to R$ 5k a month."
+   }
+  ],
+  "regra": {
+   "pt": "A mesma renda pode ter imposto diferente conforme a data: confira a vigência.",
+   "en": "The same income can be taxed differently depending on the date: check the effective period."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "nara",
+   "pergunta": {
+    "pt": "Uma medida provisória que não é votada no prazo…",
+    "en": "A provisional measure that isn't voted in time…"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "vira lei automaticamente",
+       "en": "becomes law automatically"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Não: ela perde a validade.",
+       "en": "No: it lapses."
+      }
+     },
+     {
+      "texto": {
+       "pt": "perde a validade, e a regra anterior continua",
+       "en": "lapses, and the previous rule continues"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso, como a MP 1.303/2025.",
+       "en": "Right, like MP 1,303/2025."
+      }
+     },
+     {
+      "texto": {
+       "pt": "vale só para quem gostou",
+       "en": "only applies to those who liked it"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Regra vale para todos ou para ninguém.",
+       "en": "A rule applies to everyone or no one."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Regra de imposto tem vigência: confira fonte oficial, data e se ainda vale. No Brasil, a renda fixa segue a tabela regressiva (22,5%, 20%, 17,5%, 15% conforme o prazo, só sobre o ganho); a MP 1.303/2025, que a mudaria, caducou. Desde 2026, a Lei 15.270/2025 zera o IR sobre rendimentos de até R$ 5 mil por mês. Escolha investimentos por objetivo, comparando risco, custo, imposto e prazo.",
+  "en": "Tax rules have an effective period: check the official source, the date and whether it still applies. In Brazil, fixed income follows the regressive table (22.5%, 20%, 17.5%, 15% by term, only on the gain); MP 1,303/2025, which would have changed it, lapsed. Since 2026, Law 15,270/2025 zeroes income tax on earnings up to R$ 5k a month. Choose investments by goal, comparing risk, cost, tax and term."
+ }
+}

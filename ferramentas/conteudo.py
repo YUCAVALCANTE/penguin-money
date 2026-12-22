@@ -4,7 +4,7 @@ Fonte: GDD conceitual do Penguin.money, v1.0 (dezembro de 2026), no hub da Code 
 O GDD define os 14 mundos, a competência central de cada um e os quatro atos (descoberta, fundamentos,
 investigação de falhas e entrega autônoma). As competências detalhadas e a missão de cada mundo são a leitura
 do jogo sobre o GDD. A ordem 04 Credit / 05 Inflation segue a decisão do hub que trouxe o Penguin.money para
-desenvolvimento (o GDD define o MVP com Budget, Goals, Interest e Credit). Mudanças de currículo começam no GDD.
+desenvolvimento (os 14 mundos estão jogáveis desde 22/12/2026; o MVP era Budget, Goals, Interest e Credit). Mudanças de currículo começam no GDD.
 Cada mundo: (número, nome, tema curto, competências, missão do mundo), sempre (pt, en).
 """
 

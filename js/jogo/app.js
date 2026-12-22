@@ -150,7 +150,7 @@ function telaInicio() {
   const faltam = mundo ? mundo.missoes.filter(x => !feita(st, x)).length : 0;
 
   let fala;
-  if (!def) fala = L('Você concluiu os mundos 01 a 04! O certificado já está pronto, e os próximos mundos chegam aos poucos.', 'You completed worlds 01 to 04! Your certificate is ready, and the next worlds arrive gradually.');
+  if (!def) fala = L('Você concluiu os 14 mundos e entregou o plano de 12 meses! O certificado está pronto. Volte à revisão de vez em quando e reveja o plano quando a vida mudar.', 'You completed all 14 worlds and delivered the 12-month plan! Your certificate is ready. Come back to the review now and then, and revisit the plan when life changes.');
   else if (primeiraVez) fala = L('Oi! Eu sou o Penguin. Acabei de chegar a Porto Austral e meu primeiro salário caiu hoje. Me ajuda a fazer esse dinheiro render? Aqui a gente aprende fazendo: você prevê, testa e vê se acertou.', 'Hi! I\'m Penguin. I\'ve just arrived in Porto Austral and my first paycheck landed today. Will you help me make this money work? Here we learn by doing: you predict, test and see if you were right.');
   else fala = faltam > 1 ? L(`Faltam ${faltam} missões para fechar o mundo ${mundo.numero}.`, `${faltam} missions left to close world ${mundo.numero}.`) : L(`Última missão do mundo ${mundo.numero}. Vamos?`, `Last mission of world ${mundo.numero}. Shall we?`);
 
@@ -164,7 +164,7 @@ function telaInicio() {
     h('div', { class: 'jornada-fala' }, ave,
       h('div', { class: 'jornada-balao' },
         def ? h('p', { class: 'sobre' }, `${t('mundo', { n: mundo.numero })} · `, h('span', { lang: 'en' }, mundo.nome), ` · ${L('uns', 'about')} ${minutos(def)} min`) : h('p', { class: 'sobre' }, L('Jornada concluída', 'Journey complete')),
-        h('h2', { id: 'jornada-t' }, def ? tx(def.titulo) : L('Mundos 01 a 04 concluídos', 'Worlds 01 to 04 completed')),
+        h('h2', { id: 'jornada-t' }, def ? tx(def.titulo) : L('Os 14 mundos concluídos', 'All 14 worlds completed')),
         h('p', {}, fala))),
     botao,
     h('div', { class: 'nivel-linha' }, h('span', { class: 'nivel-pilula' }, L(`Nível ${nv.numero}`, `Level ${nv.numero}`)), h('b', {}, nv.nome)),
@@ -181,11 +181,11 @@ function telaInicio() {
       cursoCompleto(C) && def ? h('a', { class: 'btn alt', href: '#/certificado' }, L('Certificado', 'Certificate')) : null));
 
   const feitosMundo = m => m.missoes.filter(x => st.missoes[x]?.concluida).length;
-  const { svg: cenaSvg } = cenaPorto(C.mundos, feitosMundo, primeiraVez);
+  const { svg: cenaSvg, ato: atoCena } = cenaPorto(C.mundos, feitosMundo, primeiraVez, C.atos || []);
   const nFeitos = C.mundos.filter(m => feitosMundo(m) === m.missoes.length).length;
   const cena = h('figure', { class: 'cena-reserva' },
     h('div', { class: 'cena-moldura' }, cenaSvg),
-    h('figcaption', {}, h('b', {}, 'Porto Austral'), ' · ', L(`${nFeitos} de 14 mundos concluídos`, `${nFeitos} of 14 worlds completed`)));
+    h('figcaption', {}, h('b', {}, 'Porto Austral'), atoCena ? ` · ${tx(atoCena.no)} (${atoCena.mundos[0]}–${atoCena.mundos.at(-1)})` : '', ' · ', L(`${nFeitos} de 14 mundos concluídos`, `${nFeitos} of 14 worlds completed`)));
 
   const jogaveis = Object.fromEntries(C.mundos.map(m => [m.numero, m]));
   const futuros = Object.fromEntries((C.futuros || []).map(m => [m.numero, m]));
@@ -346,7 +346,27 @@ function telaDiario() {
           h('td', {}, n.total ? h('progress', { max: n.total, value: n.certas, 'aria-label': L(`${n.certas} de ${n.total}`, `${n.certas} of ${n.total}`) }) : '—')))))),
       h('p', {}, leitura),
       cal.surpresas ? h('p', { class: 'small' }, L(`Surpresas que ensinaram (tinha certeza e não era): ${cal.surpresas}.`, `Surprises that taught you (sure, but it wasn't so): ${cal.surpresas}.`)) : null),
+    blocoExplicacoes(),
     ...blocosRegras));
+}
+
+// As explicações escritas nos desafios dos atos e no projeto final (guardadas só neste aparelho)
+function blocoExplicacoes() {
+  const salvos = E.textos();
+  const itens = [];
+  for (const m of C.mundos) for (const id of m.missoes) {
+    const def = C.missoes[id];
+    [...def.etapas, def.transferencia].forEach((et, i) => {
+      const reg = salvos[`${id}:${i}`];
+      if (et.resposta?.tipo === 'explicar' && reg) itens.push(h('article', {}, h('h3', {}, `${t('mundo', { n: m.numero })} · ${tx(et.resposta.titulo || def.titulo)}`), h('p', {}, reg.texto)));
+    });
+  }
+  if (!itens.length) return null;
+  return h('section', { class: 'cartao plano-caixa', 'aria-labelledby': 'plano-t' },
+    h('h2', { id: 'plano-t' }, L('Suas explicações e o seu plano', 'Your explanations and your plan')),
+    h('p', { class: 'small' }, L('Ficam só neste aparelho. Para guardar, imprima esta página ou copie o texto.', 'They stay on this device only. To keep them, print this page or copy the text.')),
+    h('div', { class: 'plano-textos' }, itens),
+    h('div', { class: 'acoes esq' }, h('button', { class: 'btn alt', type: 'button', onclick: () => print() }, L('Imprimir o caderno', 'Print the notebook'))));
 }
 
 // ---------- rotas ----------

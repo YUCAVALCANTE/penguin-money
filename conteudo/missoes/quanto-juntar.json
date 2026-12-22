@@ -1,0 +1,538 @@
+{
+ "id": "quanto-juntar",
+ "mundo": "13",
+ "quem": "nara",
+ "titulo": {
+  "pt": "Quanto juntar",
+  "en": "How much to build up"
+ },
+ "seo": {
+  "slug": "quanto-juntar-para-a-aposentadoria-taxa-de-retirada",
+  "titulo": {
+   "pt": "Quanto juntar para a aposentadoria: taxa de retirada e aportes (aula grátis)",
+   "en": "How much to save for retirement: withdrawal rate and contributions (free lesson)"
+  },
+  "descricao": {
+   "pt": "Calcule quanto juntar para complementar a previdência pública, use a taxa de retirada e descubra o aporte anual que chega lá, num simulador. Aula grátis, sem recomendação.",
+   "en": "Work out how much to build up to top up the public pension, use the withdrawal rate and find the yearly contribution that gets there, in a simulator. Free lesson, no advice."
+  }
+ },
+ "abertura": {
+  "pt": "Num domingo de mar calmo, Penguin pergunta a Nara uma coisa que nunca tinha pensado: \"e quando eu não puder mais mergulhar?\". Os dois sentam no cais com uma folha em branco: **quanto Penguin precisa juntar, e quanto por ano?**",
+  "en": "On a calm-sea Sunday, Penguin asks Nara something he'd never thought about: \"and when I can't dive any more?\". The two sit on the dock with a blank sheet: **how much does Penguin need to build up, and how much a year?**"
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "A aposentadoria costuma ter duas partes: a **previdência pública** (o porto paga uma renda a quem contribuiu) e o que você **juntou** por conta própria. O plano começa pela diferença: quanto falta por mês além da pública.",
+    "en": "Retirement usually has two parts: the **public pension** (the harbour pays an income to those who contributed) and what you **built up** yourself. The plan starts with the gap: how much is missing each month beyond the public one."
+   },
+   {
+    "pt": "Uma regra de bolso é a **taxa de retirada**: tirar uns **4% ao ano** do montante, para ele durar décadas. Então o montante ≈ o que falta por ano ÷ 0,04. Faça as contas em valores de hoje (descontada a inflação) e use rendimento **real**.",
+    "en": "A rule of thumb is the **withdrawal rate**: taking about **4% a year** from the pot, so it lasts decades. So the pot ≈ the yearly gap ÷ 0.04. Do the sums in today's money (net of inflation) and use the **real** return."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Previdência pública",
+     "en": "Public pension"
+    },
+    "def": {
+     "pt": "Renda paga pelo sistema oficial a quem contribuiu, segundo regras de idade e tempo.",
+     "en": "Income paid by the official system to those who contributed, under age and time rules."
+    },
+    "dia": {
+     "pt": "A previdência do porto pagaria ₳ 1.800 por mês a Penguin.",
+     "en": "The harbour pension would pay Penguin ₳ 1,800 a month."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Taxa de retirada",
+     "en": "Withdrawal rate"
+    },
+    "def": {
+     "pt": "Quanto do montante você tira por ano na aposentadoria. Quanto menor, mais tempo o dinheiro dura.",
+     "en": "How much of the pot you take each year in retirement. The lower it is, the longer the money lasts."
+    },
+    "dia": {
+     "pt": "4% de ₳ 360.000 = ₳ 14.400 por ano.",
+     "en": "4% of ₳ 360,000 = ₳ 14,400 a year."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Valor real",
+     "en": "Real value"
+    },
+    "def": {
+     "pt": "Valor em dinheiro de hoje, já descontada a inflação. Permite planejar décadas sem se enganar com números inflados.",
+     "en": "An amount in today's money, net of inflation. It lets you plan decades without being fooled by inflated numbers."
+    },
+    "dia": {
+     "pt": "₳ 3.000 por mês \"de hoje\", daqui a 35 anos.",
+     "en": "₳ 3,000 a month \"in today's money\", 35 years from now."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Téo quer ₳ 2.500 por mês aposentado e terá ₳ 1.500 da previdência pública.",
+    "en": "Téo wants ₳ 2,500 a month in retirement and will get ₳ 1,500 from the public pension."
+   },
+   "passos": [
+    {
+     "pt": "Falta por mês: 2.500 − 1.500 = ₳ 1.000. Por ano: **₳ 12.000**.",
+     "en": "Monthly gap: 2,500 − 1,500 = ₳ 1,000. Per year: **₳ 12,000**."
+    },
+    {
+     "pt": "Montante com retirada de 4%: 12.000 ÷ 0,04 = **₳ 300.000**.",
+     "en": "Pot at a 4% withdrawal: 12,000 ÷ 0.04 = **₳ 300,000**."
+    }
+   ],
+   "conclusao": {
+    "pt": "A conta é aproximada e precisa ser revista ao longo da vida, mas dá um alvo para começar.",
+    "en": "The sum is approximate and must be revisited through life, but it gives a target to start with."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Com taxa de retirada de 4%, quem precisa tirar ₳ 8.000 por ano precisa de um montante de…",
+    "en": "At a 4% withdrawal rate, someone who needs to take ₳ 8,000 a year needs a pot of…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "₳ 32.000",
+      "en": "₳ 32,000"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Isso seria multiplicar por 4. Divida por 0,04.",
+      "en": "That would be multiplying by 4. Divide by 0.04."
+     }
+    },
+    {
+     "texto": {
+      "pt": "₳ 200.000",
+      "en": "₳ 200,000"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "8.000 ÷ 0,04 = 200.000.",
+      "en": "8,000 ÷ 0.04 = 200,000."
+     }
+    },
+    {
+     "texto": {
+      "pt": "₳ 80.000",
+      "en": "₳ 80,000"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Daria 10% ao ano de retirada: alto demais.",
+      "en": "That would be a 10% yearly withdrawal: too high."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "penguin",
+   "pergunta": [
+    {
+     "pt": "Quero **₳ 3.000 por mês** (em dinheiro de hoje) quando me aposentar. A previdência do porto deve pagar **₳ 1.800**.",
+     "en": "I want **₳ 3,000 a month** (in today's money) when I retire. The harbour pension should pay **₳ 1,800**."
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "pergunta": {
+     "pt": "Com taxa de retirada de 4% ao ano, que montante Penguin precisa juntar?",
+     "en": "At a 4% yearly withdrawal rate, what pot does Penguin need to build?"
+    },
+    "valor": 360000,
+    "tol": 1,
+    "unidade": {
+     "pt": "₳",
+     "en": "₳"
+    },
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 14400,
+      "fb": {
+       "pt": "Esse é quanto falta por ano. O montante é isso ÷ 0,04.",
+       "en": "That's the yearly gap. The pot is that ÷ 0.04."
+      }
+     },
+     {
+      "valor": 30000,
+      "fb": {
+       "pt": "Você usou só a diferença de um mês. Passe para o ano (× 12) e divida por 0,04.",
+       "en": "You used just one month's gap. Make it yearly (× 12) and divide by 0.04."
+      }
+     },
+     {
+      "valor": 900000,
+      "fb": {
+       "pt": "Você usou os ₳ 3.000 inteiros. A previdência pública já cobre ₳ 1.800.",
+       "en": "You used the full ₳ 3,000. The public pension already covers ₳ 1,800."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Falta por mês = 3.000 − 1.800. Depois × 12.",
+     "en": "Monthly gap = 3,000 − 1,800. Then × 12."
+    },
+    {
+     "pt": "Montante = falta por ano ÷ 0,04.",
+     "en": "Pot = yearly gap ÷ 0.04."
+    },
+    {
+     "pt": "Exemplo resolvido: 1.200 × 12 = 14.400; 14.400 ÷ 0,04 = ₳ 360.000.",
+     "en": "Worked example: 1,200 × 12 = 14,400; 14,400 ÷ 0.04 = ₳ 360,000."
+    }
+   ],
+   "regra": {
+    "pt": "Montante ≈ (renda desejada − previdência pública) por ano ÷ taxa de retirada.",
+    "en": "Pot ≈ (desired income − public pension) per year ÷ withdrawal rate."
+   }
+  },
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Penguin tem **35 anos** até a aposentadoria. Suponha um rendimento **real** de **5% ao ano**. Quanto ele precisa guardar por ano?",
+     "en": "Penguin has **35 years** until retirement. Assume a **real** return of **5% a year**. How much does he need to save a year?"
+    }
+   ],
+   "bancada": {
+    "tipo": "juros",
+    "titulo": {
+     "pt": "Rumo aos ₳ 360 mil",
+     "en": "Towards ₳ 360k"
+    },
+    "taxa": 0.05,
+    "periodos": 35,
+    "principal": 0,
+    "aporte": 2000,
+    "controles": [
+     "aporte"
+    ],
+    "limites": {
+     "aporte": [
+      0,
+      8000,
+      100
+     ]
+    },
+    "mostrarDepositado": true,
+    "series": [
+     {
+      "nome": {
+       "pt": "Saldo com rendimento real de 5%",
+       "en": "Balance at a 5% real return"
+      },
+      "tipo": "composto"
+     }
+    ],
+    "instrucao": {
+     "pt": "Ajuste o depósito por ano até o saldo final passar de **₳ 360.000**.",
+     "en": "Adjust the yearly deposit until the final balance passes **₳ 360,000**."
+    },
+    "meta": {
+     "condicoes": [
+      {
+       "stat": "final",
+       "op": ">=",
+       "valor": 360000
+      }
+     ]
+    },
+    "solucao": {
+     "aporte": 4000
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Dos ₳ 360 mil, quanto Penguin depositou do próprio bolso?",
+     "en": "Of the ₳ 360k, how much did Penguin deposit out of pocket?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "₳ 140.000",
+       "en": "₳ 140,000"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "₳ 4.000 × 35 = ₳ 140.000. Os outros ₳ 220 mil vieram do rendimento ao longo de 35 anos.",
+       "en": "₳ 4,000 × 35 = ₳ 140,000. The other ₳ 220k came from returns over 35 years."
+      }
+     },
+     {
+      "texto": {
+       "pt": "₳ 360.000",
+       "en": "₳ 360,000"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Olhe a linha \"Depositado\": os juros fizeram a maior parte.",
+       "en": "Look at the \"Deposited\" line: interest did most of it."
+      }
+     },
+     {
+      "texto": {
+       "pt": "₳ 4.000",
+       "en": "₳ 4,000"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Isso é um ano só.",
+       "en": "That's just one year."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Arraste o depósito por ano e olhe o saldo final.",
+     "en": "Drag the yearly deposit and watch the final balance."
+    },
+    {
+     "pt": "Sem rendimento, seriam 360.000 ÷ 35 ≈ ₳ 10.300 por ano. Com 35 anos de juros, bem menos.",
+     "en": "With no return, it'd be 360,000 ÷ 35 ≈ ₳ 10,300 a year. With 35 years of interest, much less."
+    },
+    {
+     "pt": "Exemplo resolvido: ₳ 4.000 por ano (uns ₳ 333 por mês) chegam a ₳ 361.281 em 35 anos.",
+     "en": "Worked example: ₳ 4,000 a year (about ₳ 333 a month) reaches ₳ 361,281 in 35 years."
+    }
+   ],
+   "regra": {
+    "pt": "No longo prazo, o rendimento faz a maior parte do montante; o aporte regular é o que põe o motor para andar.",
+    "en": "Over the long run, returns build most of the pot; the regular deposit is what gets the engine going."
+   }
+  },
+  {
+   "quem": "teo",
+   "pergunta": [
+    {
+     "pt": "E se Penguin deixar para começar **daqui a 10 anos**, com 25 anos pela frente, mesmo rendimento?",
+     "en": "And if Penguin waits **10 years** to start, with 25 years ahead, same return?"
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "O aporte por ano necessário fica…",
+     "en": "The yearly deposit needed becomes…"
+    },
+    "opcoes": [
+     {
+      "pt": "uns 30% maior (10 anos a menos de 35)",
+      "en": "about 30% higher (10 years fewer out of 35)"
+     },
+     {
+      "pt": "quase o dobro",
+      "en": "almost double"
+     },
+     {
+      "pt": "igual",
+      "en": "the same"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "Cerca de ₳ 7.543 por ano contra ₳ 4.000: quase o dobro. Os anos que se perdem são os que mais renderiam.",
+     "en": "About ₳ 7,543 a year against ₳ 4,000: almost double. The years lost are the ones that would have earned most."
+    }
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Por que adiar 10 anos quase dobra o esforço?",
+     "en": "Why does a 10-year delay almost double the effort?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Porque a taxa de juros cai com a idade",
+       "en": "Because the interest rate falls with age"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "A taxa é a mesma nos dois casos.",
+       "en": "The rate is the same in both cases."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Porque o dinheiro dos primeiros anos é o que fica mais tempo rendendo juros sobre juros",
+       "en": "Because the early years' money is what earns compound interest for longest"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: é a lição do mundo 03 aplicada à vida inteira.",
+       "en": "Right: it's world 03's lesson applied to a whole life."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Porque a previdência pública diminui",
+       "en": "Because the public pension shrinks"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "A pública não muda neste caso.",
+       "en": "The public pension doesn't change here."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Lembre a aposta de Penguin e Téo no mundo 03.",
+     "en": "Remember Penguin and Téo's bet in world 03."
+    },
+    {
+     "pt": "Quantos anos o primeiro depósito rende em cada caso?",
+     "en": "How many years does the first deposit grow in each case?"
+    },
+    {
+     "pt": "Exemplo resolvido: 360.000 × 0,05 ÷ (1,05²⁵ − 1) ≈ ₳ 7.543 por ano, contra ₳ 4.000 começando agora.",
+     "en": "Worked example: 360,000 × 0.05 ÷ (1.05²⁵ − 1) ≈ ₳ 7,543 a year, against ₳ 4,000 starting now."
+    }
+   ],
+   "regra": {
+    "pt": "Para a aposentadoria, tempo vale mais que esforço: começar cedo deixa o aporte leve.",
+    "en": "For retirement, time beats effort: starting early keeps the deposit light."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "nara",
+  "pergunta": [
+   {
+    "pt": "Um aposentado do cais tem ₳ 360.000 rendendo **4% real ao ano**, mas tira **₳ 28.800 por ano** (8%), o dobro da regra.",
+    "en": "A retired dock worker has ₳ 360,000 earning **4% real a year**, but takes **₳ 28,800 a year** (8%), double the rule."
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "pergunta": {
+    "pt": "O que tende a acontecer com o montante dele?",
+    "en": "What tends to happen to his pot?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Dura para sempre, porque rende 4%",
+      "en": "It lasts forever, because it earns 4%"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Ele tira mais do que rende: o saldo cai todo ano.",
+      "en": "He takes more than it earns: the balance falls every year."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Acaba em uns 18 anos",
+      "en": "It runs out in about 18 years"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: tirando 8% com rendimento de 4%, o saldo encolhe cada vez mais rápido.",
+      "en": "Right: taking 8% with a 4% return, the balance shrinks faster and faster."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Dobra em 18 anos",
+      "en": "It doubles in 18 years"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "A regra do 72 vale para quem não tira nada.",
+      "en": "The rule of 72 is for someone who takes nothing out."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "Compare o que rende por ano (4% de 360 mil) com o que ele tira.",
+    "en": "Compare what it earns a year (4% of 360k) with what he takes."
+   },
+   {
+    "pt": "₳ 14.400 de rendimento contra ₳ 28.800 de retirada no primeiro ano.",
+    "en": "₳ 14,400 of return against ₳ 28,800 withdrawn in year one."
+   },
+   {
+    "pt": "Exemplo resolvido: o saldo cai ₳ 14.400 já no 1º ano, e a queda acelera porque cada vez rende menos. Acaba em uns 18 anos.",
+    "en": "Worked example: the balance drops ₳ 14,400 in year 1, and the fall speeds up as it earns less each time. It runs out in about 18 years."
+   }
+  ],
+  "regra": {
+   "pt": "Retirada acima do rendimento consome o montante; a taxa de retirada precisa caber na longevidade.",
+   "en": "Withdrawing above the return eats the pot; the withdrawal rate must fit your lifespan."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "nara",
+   "pergunta": {
+    "pt": "Por que planejar a aposentadoria em valores \"de hoje\" e com rendimento real?",
+    "en": "Why plan retirement in \"today's money\" and with a real return?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Para os números parecerem maiores",
+       "en": "To make the numbers look bigger"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "É o contrário: tira a ilusão dos números inflados.",
+       "en": "The opposite: it removes the illusion of inflated numbers."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Para não se enganar com a inflação de décadas",
+       "en": "So as not to be fooled by decades of inflation"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: ₳ 3.000 \"de hoje\" é poder de compra, não um número.",
+       "en": "Right: ₳ 3,000 \"in today's money\" is purchasing power, not a number."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Porque a inflação acaba na aposentadoria",
+       "en": "Because inflation stops at retirement"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Ela continua.",
+       "en": "It goes on."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Aposentadoria = previdência pública + o que você juntou. Montante ≈ (renda desejada − pública) por ano ÷ taxa de retirada (uns 4%). Use valores de hoje e rendimento real. Começar cedo deixa o aporte leve; adiar 10 anos quase dobra o esforço. Retirada acima do rendimento consome o montante.",
+  "en": "Retirement = public pension + what you built up. Pot ≈ (desired income − public) per year ÷ withdrawal rate (about 4%). Use today's money and real returns. Starting early keeps the deposit light; a 10-year delay almost doubles the effort. Withdrawing above the return eats the pot."
+ }
+}

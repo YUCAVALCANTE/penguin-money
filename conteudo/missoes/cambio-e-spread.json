@@ -1,0 +1,464 @@
+{
+ "id": "cambio-e-spread",
+ "mundo": "11",
+ "quem": "nara",
+ "titulo": {
+  "pt": "Câmbio e spread",
+  "en": "Exchange rates and spread"
+ },
+ "seo": {
+  "slug": "cambio-spread-e-risco-cambial",
+  "titulo": {
+   "pt": "Câmbio, spread e risco cambial: aula grátis sobre dinheiro de outros países",
+   "en": "Exchange rates, spread and currency risk: free lesson on foreign money"
+  },
+  "descricao": {
+   "pt": "Converta moedas, calcule o custo do spread de câmbio, entenda o risco cambial e compare serviços de remessa pelo valor que chega. Aula grátis de educação financeira.",
+   "en": "Convert currencies, work out the cost of the exchange spread, understand currency risk and compare remittance services by what arrives. Free personal finance lesson."
+  }
+ },
+ "abertura": {
+  "pt": "Penguin foi convidado para uma temporada de três meses de mergulho em **Porto Boreal**, do outro lado do oceano. Lá o pagamento é em **boreais**, outra moeda. Antes de ir, quer saber quanto isso vale em austrais e quanto se perde no caminho.",
+  "en": "Penguin has been invited to a three-month diving season in **Porto Boreal**, across the ocean. There, pay is in **boreals**, another currency. Before going, he wants to know what it's worth in australs and how much is lost along the way."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "**Câmbio** é o preço de uma moeda em outra. Ele muda todo dia. Quem converte dinheiro quase nunca recebe a taxa de referência: casas de câmbio e bancos compram mais barato e vendem mais caro. Essa diferença é o **spread**.",
+    "en": "The **exchange rate** is the price of one currency in another. It changes every day. People converting money almost never get the reference rate: exchange shops and banks buy cheaper and sell dearer. That gap is the **spread**."
+   },
+   {
+    "pt": "Quem recebe ou gasta em outra moeda corre **risco cambial**: se a moeda cair antes de converter, o mesmo trabalho vale menos em casa. Para comparar remessas, olhe **quanto chega** no fim, somando tarifa e câmbio.",
+    "en": "Anyone earning or spending in another currency runs **currency risk**: if the currency falls before converting, the same work is worth less at home. To compare transfers, look at **how much arrives** in the end, adding fee and rate."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Taxa de câmbio",
+     "en": "Exchange rate"
+    },
+    "def": {
+     "pt": "Quanto uma moeda vale em outra num dado momento.",
+     "en": "How much one currency is worth in another at a given moment."
+    },
+    "dia": {
+     "pt": "1 boreal = ₳ 2,50.",
+     "en": "1 boreal = ₳ 2.50."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Spread de câmbio",
+     "en": "Exchange spread"
+    },
+    "def": {
+     "pt": "Diferença entre a taxa de referência e a taxa que o serviço aplica para você. É um custo, mesmo quando dizem \"sem tarifa\".",
+     "en": "The gap between the reference rate and the rate the service gives you. It's a cost, even when they say \"no fee\"."
+    },
+    "dia": {
+     "pt": "Referência ₳ 2,50; a casa paga ₳ 2,30.",
+     "en": "Reference ₳ 2.50; the shop pays ₳ 2.30."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Risco cambial",
+     "en": "Currency risk"
+    },
+    "def": {
+     "pt": "A chance de a moeda mudar de valor antes de você converter.",
+     "en": "The chance the currency changes value before you convert."
+    },
+    "dia": {
+     "pt": "O boreal cai de ₳ 2,50 para ₳ 2,00.",
+     "en": "The boreal falls from ₳ 2.50 to ₳ 2.00."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Nara troca 400 boreais. Referência: ₳ 2,50. A casa de câmbio paga ₳ 2,25.",
+    "en": "Nara changes 400 boreals. Reference: ₳ 2.50. The exchange shop pays ₳ 2.25."
+   },
+   "passos": [
+    {
+     "pt": "Na referência: 400 × 2,50 = **₳ 1.000**. Na casa: 400 × 2,25 = **₳ 900**.",
+     "en": "At the reference: 400 × 2.50 = **₳ 1,000**. At the shop: 400 × 2.25 = **₳ 900**."
+    },
+    {
+     "pt": "O spread custou **₳ 100**, 10% do valor, sem nenhuma \"tarifa\" escrita.",
+     "en": "The spread cost **₳ 100**, 10% of the value, with no \"fee\" written anywhere."
+    }
+   ],
+   "conclusao": {
+    "pt": "Compare serviços de câmbio pelo valor que chega na sua mão.",
+    "en": "Compare exchange services by the amount that reaches your hand."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Um serviço anuncia \"câmbio sem tarifa\". Isso quer dizer que a troca não custa nada?",
+    "en": "A service advertises \"no-fee exchange\". Does that mean the exchange costs nothing?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Sim: sem tarifa, sem custo",
+      "en": "Yes: no fee, no cost"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "O custo pode estar no spread, embutido na taxa.",
+      "en": "The cost can be in the spread, built into the rate."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Não: o custo pode estar no spread da taxa",
+      "en": "No: the cost can be in the rate's spread"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: compare a taxa aplicada com a de referência.",
+      "en": "Right: compare the rate applied with the reference."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Só se for no aeroporto",
+      "en": "Only at the airport"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Spread existe em qualquer lugar; muda o tamanho.",
+      "en": "Spreads exist everywhere; their size varies."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "penguin",
+   "pergunta": [
+    {
+     "pt": "Pela temporada vou receber **3.000 boreais**. Hoje, a taxa de referência é **1 boreal = ₳ 2,50**.",
+     "en": "For the season I'll get **3,000 boreals**. Today, the reference rate is **1 boreal = ₳ 2.50**."
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "pergunta": {
+     "pt": "Quanto isso vale em austrais, na taxa de referência?",
+     "en": "What's that worth in australs, at the reference rate?"
+    },
+    "valor": 7500,
+    "tol": 0.5,
+    "unidade": {
+     "pt": "₳",
+     "en": "₳"
+    },
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 1200,
+      "fb": {
+       "pt": "Você dividiu. Cada boreal vale ₳ 2,50: multiplique.",
+       "en": "You divided. Each boreal is worth ₳ 2.50: multiply."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Valor em austrais = boreais × taxa.",
+     "en": "Value in australs = boreals × rate."
+    },
+    {
+     "pt": "3.000 × 2,50 = ?",
+     "en": "3,000 × 2.50 = ?"
+    },
+    {
+     "pt": "Exemplo resolvido: 3.000 × 2,50 = ₳ 7.500.",
+     "en": "Worked example: 3,000 × 2.50 = ₳ 7,500."
+    }
+   ],
+   "regra": {
+    "pt": "Converter: valor na outra moeda × taxa de câmbio.",
+    "en": "Converting: amount in the other currency × exchange rate."
+   }
+  },
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Na volta, a casa de câmbio do cais compra os boreais de Penguin a **₳ 2,30**, \"sem tarifa\".",
+     "en": "On the way back, the dock exchange shop buys Penguin's boreals at **₳ 2.30**, \"no fee\"."
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "O spread vai custar para Penguin uns…",
+     "en": "The spread will cost Penguin about…"
+    },
+    "opcoes": [
+     {
+      "pt": "₳ 0, não tem tarifa",
+      "en": "₳ 0, there's no fee"
+     },
+     {
+      "pt": "₳ 60",
+      "en": "₳ 60"
+     },
+     {
+      "pt": "₳ 600",
+      "en": "₳ 600"
+     }
+    ],
+    "certa": 2,
+    "explica": {
+     "pt": "₳ 0,20 por boreal × 3.000 boreais = ₳ 600, 8% da temporada.",
+     "en": "₳ 0.20 per boreal × 3,000 boreals = ₳ 600, 8% of the season."
+    }
+   },
+   "resposta": {
+    "tipo": "numero",
+    "pergunta": {
+     "pt": "Quanto Penguin perde no spread, em austrais, comparado à taxa de referência?",
+     "en": "How much does Penguin lose on the spread, in australs, compared with the reference rate?"
+    },
+    "valor": 600,
+    "tol": 0.5,
+    "unidade": {
+     "pt": "₳",
+     "en": "₳"
+    },
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 6900,
+      "fb": {
+       "pt": "Esse é o valor que Penguin recebe na casa de câmbio. A perda é a diferença para os ₳ 7.500.",
+       "en": "That's what Penguin gets at the shop. The loss is the gap to ₳ 7,500."
+      }
+     },
+     {
+      "valor": 0.2,
+      "fb": {
+       "pt": "Esse é o spread por boreal. Multiplique pelos 3.000.",
+       "en": "That's the spread per boreal. Multiply by 3,000."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Na casa: 3.000 × 2,30.",
+     "en": "At the shop: 3,000 × 2.30."
+    },
+    {
+     "pt": "Perda = 7.500 − o que a casa paga.",
+     "en": "Loss = 7,500 − what the shop pays."
+    },
+    {
+     "pt": "Exemplo resolvido: 3.000 × 2,30 = 6.900; 7.500 − 6.900 = ₳ 600.",
+     "en": "Worked example: 3,000 × 2.30 = 6,900; 7,500 − 6,900 = ₳ 600."
+    }
+   ],
+   "regra": {
+    "pt": "Custo do spread = valor na taxa de referência − valor recebido.",
+    "en": "Spread cost = value at the reference rate − amount received."
+   }
+  },
+  {
+   "quem": "teo",
+   "pergunta": [
+    {
+     "pt": "Penguin resolveu esperar para converter, achando que o boreal ia subir. Três meses depois, **1 boreal = ₳ 2,00**.",
+     "en": "Penguin decided to wait to convert, thinking the boreal would rise. Three months later, **1 boreal = ₳ 2.00**."
+    }
+   ],
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "O que aconteceu com a temporada de Penguin, em austrais?",
+     "en": "What happened to Penguin's season, in australs?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Nada: continuam sendo 3.000 boreais",
+       "en": "Nothing: it's still 3,000 boreals"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Em boreais sim, mas Penguin paga as contas em austrais.",
+       "en": "In boreals yes, but Penguin pays his bills in australs."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Caiu para ₳ 6.000 (na referência): é o risco cambial",
+       "en": "It fell to ₳ 6,000 (at the reference): that's currency risk"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: 3.000 × 2,00. Ninguém sabe para onde o câmbio vai.",
+       "en": "Right: 3,000 × 2.00. Nobody knows where the rate will go."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Subiu, porque o boreal ficou mais barato",
+       "en": "It rose, because the boreal got cheaper"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Boreal mais barato vale menos austrais.",
+       "en": "A cheaper boreal is worth fewer australs."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Refaça a conversão com a taxa nova.",
+     "en": "Redo the conversion with the new rate."
+    },
+    {
+     "pt": "3.000 × 2,00 = ?",
+     "en": "3,000 × 2.00 = ?"
+    },
+    {
+     "pt": "Exemplo resolvido: ₳ 6.000, ₳ 1.500 a menos que no começo. Converter aos poucos reduz a aposta num dia só.",
+     "en": "Worked example: ₳ 6,000, ₳ 1,500 less than at the start. Converting bit by bit reduces the bet on a single day."
+    }
+   ],
+   "regra": {
+    "pt": "Renda em outra moeda tem risco cambial; ninguém acerta o câmbio de propósito.",
+    "en": "Income in another currency carries currency risk; nobody times the exchange rate on purpose."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "penguin",
+  "pergunta": [
+   {
+    "pt": "Quero mandar **1.000 boreais** para Téo. **Envio Gaivota**: sem tarifa, câmbio de ₳ 2,30. **Ponte Norte**: tarifa de ₳ 60, câmbio de ₳ 2,45.",
+    "en": "I want to send **1,000 boreals** to Téo. **Gaivota Send**: no fee, ₳ 2.30 rate. **North Bridge**: ₳ 60 fee, ₳ 2.45 rate."
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "pergunta": {
+    "pt": "Com qual serviço chega mais dinheiro para Téo?",
+    "en": "Which service gets more money to Téo?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Envio Gaivota: sem tarifa",
+      "en": "Gaivota Send: no fee"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Chegam ₳ 2.300: o spread pesa mais que a tarifa da outra.",
+      "en": "₳ 2,300 arrives: the spread weighs more than the other's fee."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Ponte Norte: chegam ₳ 2.390, ₳ 90 a mais",
+      "en": "North Bridge: ₳ 2,390 arrives, ₳ 90 more"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: 1.000 × 2,45 − 60 = 2.390, contra 2.300.",
+      "en": "Right: 1,000 × 2.45 − 60 = 2,390, against 2,300."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Tanto faz",
+      "en": "It doesn't matter"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "A diferença é de ₳ 90.",
+      "en": "The gap is ₳ 90."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "Calcule quanto chega em cada um: boreais × câmbio − tarifa.",
+    "en": "Work out what arrives in each: boreals × rate − fee."
+   },
+   {
+    "pt": "Gaivota: 1.000 × 2,30. Ponte Norte: 1.000 × 2,45 − 60.",
+    "en": "Gaivota: 1,000 × 2.30. North Bridge: 1,000 × 2.45 − 60."
+   },
+   {
+    "pt": "Exemplo resolvido: 2.300 contra 2.390. A Ponte Norte deixa ₳ 90 a mais.",
+    "en": "Worked example: 2,300 against 2,390. North Bridge leaves ₳ 90 more."
+   }
+  ],
+  "regra": {
+   "pt": "Compare remessas pelo valor que chega, somando tarifa e câmbio.",
+   "en": "Compare transfers by the amount that arrives, adding fee and rate."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "nara",
+   "pergunta": {
+    "pt": "Spread de câmbio é…",
+    "en": "An exchange spread is…"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "a diferença entre a taxa de referência e a taxa que você recebe",
+       "en": "the gap between the reference rate and the rate you get"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: um custo embutido.",
+       "en": "Right: a built-in cost."
+      }
+     },
+     {
+      "texto": {
+       "pt": "uma tarifa fixa por remessa",
+       "en": "a fixed fee per transfer"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Tarifa é outra coisa; o spread fica na taxa.",
+       "en": "A fee is something else; the spread sits in the rate."
+      }
+     },
+     {
+      "texto": {
+       "pt": "o imposto sobre a troca",
+       "en": "the tax on the exchange"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Imposto é separado do spread.",
+       "en": "Tax is separate from the spread."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Câmbio é o preço de uma moeda em outra e muda todo dia. Spread é a diferença entre a taxa de referência e a que você recebe: um custo mesmo \"sem tarifa\". Renda em outra moeda tem risco cambial. Compare serviços de câmbio e remessa pelo valor que chega.",
+  "en": "The exchange rate is one currency's price in another and changes daily. The spread is the gap between the reference rate and the one you get: a cost even with \"no fee\". Income in another currency carries currency risk. Compare exchange and transfer services by the amount that arrives."
+ }
+}

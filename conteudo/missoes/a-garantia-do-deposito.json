@@ -1,0 +1,568 @@
+{
+ "id": "a-garantia-do-deposito",
+ "mundo": "08",
+ "quem": "nara",
+ "titulo": {
+  "pt": "A garantia do depósito",
+  "en": "The deposit guarantee"
+ },
+ "seo": {
+  "slug": "garantia-de-depositos-e-risco-de-credito",
+  "titulo": {
+   "pt": "Garantia de depósitos e risco de crédito: até onde o dinheiro está protegido",
+   "en": "Deposit guarantees and credit risk: how far your money is protected"
+  },
+  "descricao": {
+   "pt": "Entenda a garantia de depósitos, o limite por pessoa e por instituição, o risco de crédito e por que rendimento muito acima é alerta. Aula grátis de educação financeira.",
+   "en": "Understand deposit guarantees, the per-person and per-institution limit, credit risk and why returns far above the rest are a warning. Free personal finance lesson."
+  }
+ },
+ "abertura": {
+  "pt": "Um banco pequeno do porto, o Banco Relâmpago, fechou as portas. Os clientes correm para saber se vão receber o dinheiro de volta. Penguin, que tem economias num banco só, fica preocupado.",
+  "en": "A small harbour bank, Lightning Bank, has shut its doors. Customers rush to find out if they'll get their money back. Penguin, who keeps savings in a single bank, gets worried."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Quem guarda dinheiro num banco está, na prática, **emprestando para o banco**. Se ele quebrar, existe o **risco de crédito**: não receber de volta.",
+    "en": "Keeping money in a bank is, in practice, **lending to the bank**. If it fails, there's **credit risk**: not getting it back."
+   },
+   {
+    "pt": "Por isso muitos países têm uma **garantia de depósitos**, que devolve até um **limite por pessoa e por instituição**. Em Porto Austral, o Fundo Garantidor do Porto cobre até **₳ 25.000**. Acima do limite, o dinheiro fica exposto.",
+    "en": "That's why many countries have a **deposit guarantee**, which pays back up to a **limit per person and per institution**. In Porto Austral, the Porto Guarantee Fund covers up to **₳ 25,000**. Above the limit, the money is exposed."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Risco de crédito",
+     "en": "Credit risk"
+    },
+    "def": {
+     "pt": "A chance de quem recebeu o seu dinheiro (banco, empresa, governo) não pagar de volta.",
+     "en": "The chance that whoever got your money (bank, company, government) doesn't pay it back."
+    },
+    "dia": {
+     "pt": "Um banco que quebra sem devolver os depósitos.",
+     "en": "A bank that fails without returning deposits."
+    },
+    "porto": {
+     "pt": "O caso do Banco Relâmpago.",
+     "en": "The Lightning Bank case."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Garantia de depósitos",
+     "en": "Deposit guarantee"
+    },
+    "def": {
+     "pt": "Fundo que devolve os depósitos até um limite se a instituição quebrar. Cada país tem o seu, com regras próprias.",
+     "en": "A fund that repays deposits up to a limit if the institution fails. Each country has its own, with its own rules."
+    },
+    "dia": {
+     "pt": "Até ₳ 25.000 por pessoa por instituição, em Porto Austral.",
+     "en": "Up to ₳ 25,000 per person per institution, in Porto Austral."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Limite por instituição",
+     "en": "Per-institution limit"
+    },
+    "def": {
+     "pt": "O teto vale para cada instituição separadamente; dividir entre instituições pode ampliar a proteção.",
+     "en": "The cap applies to each institution separately; splitting across institutions can widen protection."
+    },
+    "dia": {
+     "pt": "₳ 40.000 em dois bancos de ₳ 20.000: tudo coberto.",
+     "en": "₳ 40,000 in two banks of ₳ 20,000: all covered."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Nara tem ₳ 30.000 num banco que quebrou. O limite da garantia é ₳ 25.000.",
+    "en": "Nara has ₳ 30,000 in a bank that failed. The guarantee limit is ₳ 25,000."
+   },
+   "passos": [
+    {
+     "pt": "Coberto: **₳ 25.000**. Exposto: 30.000 − 25.000 = **₳ 5.000**.",
+     "en": "Covered: **₳ 25,000**. Exposed: 30,000 − 25,000 = **₳ 5,000**."
+    },
+    {
+     "pt": "Os ₳ 5.000 dependem do que sobrar do banco, e podem demorar ou não voltar.",
+     "en": "The ₳ 5,000 depend on what's left of the bank, and may take long or not come back."
+    }
+   ],
+   "conclusao": {
+    "pt": "Conheça o limite e não deixe numa instituição só mais do que ele cobre.",
+    "en": "Know the limit and don't keep more in one institution than it covers."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Um banco oferece rendimento muito acima de todos os outros. Isso costuma indicar…",
+    "en": "A bank offers a return far above all the others. That usually signals…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Que ele é mais eficiente que os outros",
+      "en": "That it's more efficient than the others"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Às vezes, mas o mais comum é precisar de dinheiro com urgência.",
+      "en": "Sometimes, but more often it urgently needs money."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Mais risco: ele precisa pagar mais para atrair dinheiro",
+      "en": "More risk: it has to pay more to attract money"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: retorno alto é o preço de um risco maior.",
+      "en": "Right: a high return is the price of a higher risk."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Nenhum risco, se for um banco",
+      "en": "No risk, if it's a bank"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Bancos também quebram; por isso existem garantias com limite.",
+      "en": "Banks fail too; that's why guarantees with limits exist."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "penguin",
+   "pergunta": [
+    {
+     "pt": "Tenho **₳ 32.000** guardados, todos no mesmo banco. A garantia do porto cobre até **₳ 25.000** por pessoa nesse banco.",
+     "en": "I have **₳ 32,000** saved, all in the same bank. The harbour guarantee covers up to **₳ 25,000** per person at that bank."
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "pergunta": {
+     "pt": "Se esse banco quebrasse, quantos austrais de Penguin ficariam sem garantia?",
+     "en": "If that bank failed, how many of Penguin's australs would be unguaranteed?"
+    },
+    "valor": 7000,
+    "tol": 0.5,
+    "unidade": {
+     "pt": "₳",
+     "en": "₳"
+    },
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 25000,
+      "fb": {
+       "pt": "Esse é o valor coberto. A pergunta é o que passa do limite.",
+       "en": "That's the covered amount. The question is what's above the limit."
+      }
+     },
+     {
+      "valor": 32000,
+      "fb": {
+       "pt": "A garantia cobre parte: só o que passa de ₳ 25.000 fica exposto.",
+       "en": "The guarantee covers part: only what's over ₳ 25,000 is exposed."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Exposto = total na instituição − limite da garantia.",
+     "en": "Exposed = total at the institution − guarantee limit."
+    },
+    {
+     "pt": "32.000 − 25.000 = ?",
+     "en": "32,000 − 25,000 = ?"
+    },
+    {
+     "pt": "Exemplo resolvido: ₳ 7.000 sem garantia. Dividir entre duas instituições deixaria tudo coberto.",
+     "en": "Worked example: ₳ 7,000 unguaranteed. Splitting across two institutions would cover it all."
+    }
+   ],
+   "regra": {
+    "pt": "A garantia tem limite por pessoa e por instituição: o que passa dele fica exposto.",
+    "en": "The guarantee has a limit per person and per institution: what's above it is exposed."
+   }
+  },
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Antes de quebrar, o Banco Relâmpago anunciava **3% ao mês** num depósito, enquanto os outros pagavam uns 0,8%.",
+     "en": "Before failing, Lightning Bank advertised **3% a month** on a deposit, while the others paid about 0.8%."
+    }
+   ],
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "O que esse anúncio deveria ter acendido nos clientes?",
+     "en": "What should that advert have flagged to customers?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Que era a melhor oportunidade do porto",
+       "en": "That it was the best opportunity in the harbour"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Retorno muito acima da média raramente é presente.",
+       "en": "A return far above average is rarely a gift."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Alerta: quem paga muito mais que todos pode estar com problema ou ser golpe",
+       "en": "A warning: whoever pays far more than everyone may be in trouble or be a scam"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: confira a instituição e não passe do limite da garantia.",
+       "en": "Right: check the institution and don't go above the guarantee limit."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Nada: com garantia, o rendimento não importa",
+       "en": "Nothing: with a guarantee, the return doesn't matter"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "A garantia tem limite e pode demorar; e nem todo produto é coberto.",
+       "en": "The guarantee has a limit and can take time; and not every product is covered."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Por que um banco pagaria quase 4 vezes mais que os outros?",
+     "en": "Why would a bank pay almost 4 times more than the others?"
+    },
+    {
+     "pt": "Retorno e risco andam juntos.",
+     "en": "Return and risk go together."
+    },
+    {
+     "pt": "Exemplo resolvido: 3% contra 0,8% é sinal de que o banco precisava de dinheiro urgente. Alerta, não oportunidade.",
+     "en": "Worked example: 3% against 0.8% signals the bank urgently needed money. A warning, not an opportunity."
+    }
+   ],
+   "regra": {
+    "pt": "Rendimento muito acima dos outros é alerta de risco, não presente.",
+    "en": "A return far above the rest is a risk warning, not a gift."
+   }
+  },
+  {
+   "quem": "teo",
+   "pergunta": [
+    {
+     "pt": "Então o que fica protegido pela garantia do porto? Me ajuda a separar.",
+     "en": "So what does the harbour guarantee protect? Help me sort it."
+    }
+   ],
+   "bancada": {
+    "tipo": "classificar",
+    "titulo": {
+     "pt": "Coberto pela garantia de Porto Austral?",
+     "en": "Covered by the Porto Austral guarantee?"
+    },
+    "categorias": [
+     {
+      "id": "sim",
+      "texto": {
+       "pt": "Coberto (até o limite)",
+       "en": "Covered (up to the limit)"
+      }
+     },
+     {
+      "id": "nao",
+      "texto": {
+       "pt": "Não coberto",
+       "en": "Not covered"
+      }
+     }
+    ],
+    "legenda": {
+     "pt": "Regras fictícias de Porto Austral. Cada país tem as suas: no Brasil você confere no mundo 10.",
+     "en": "Porto Austral's made-up rules. Each country has its own: for Brazil, see world 10."
+    },
+    "itens": [
+     {
+      "texto": {
+       "pt": "₳ 8.000 na Conta Cais da Cooperativa",
+       "en": "₳ 8,000 in the Cooperative's Cais Account"
+      },
+      "certa": "sim"
+     },
+     {
+      "texto": {
+       "pt": "₳ 12.000 no Depósito a Prazo Maré",
+       "en": "₳ 12,000 in the Maré Term Deposit"
+      },
+      "certa": "sim"
+     },
+     {
+      "texto": {
+       "pt": "₳ 30.000 num banco só (a parte acima de ₳ 25.000)",
+       "en": "₳ 30,000 in one bank (the part above ₳ 25,000)"
+      },
+      "certa": "nao",
+      "fb": {
+       "pt": "Só até ₳ 25.000 por pessoa por instituição.",
+       "en": "Only up to ₳ 25,000 per person per institution."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Ações da Frota de Pesca",
+       "en": "Shares in the Fishing Fleet"
+      },
+      "certa": "nao",
+      "fb": {
+       "pt": "Ação é ser sócio de uma empresa: o risco é seu, sem garantia de depósito.",
+       "en": "A share is owning part of a company: the risk is yours, no deposit guarantee."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Dinheiro entregue ao \"clube de investimento\"",
+       "en": "Money handed to the \"investment club\""
+      },
+      "certa": "nao",
+      "fb": {
+       "pt": "Esquema fora das instituições autorizadas não tem garantia nenhuma.",
+       "en": "A scheme outside authorised institutions has no guarantee at all."
+      }
+     }
+    ],
+    "instrucao": {
+     "pt": "Marque cada caso e confira.",
+     "en": "Mark each case, then check."
+    }
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "A garantia cobre depósitos em instituições autorizadas, até o limite.",
+     "en": "The guarantee covers deposits at authorised institutions, up to the limit."
+    },
+    {
+     "pt": "Ações e esquemas não são depósitos.",
+     "en": "Shares and schemes aren't deposits."
+    },
+    {
+     "pt": "Exemplo resolvido: coberto = Conta Cais e Depósito Maré. Não coberto = o que passa de ₳ 25.000, ações e o clube.",
+     "en": "Worked example: covered = Cais Account and Maré Deposit. Not covered = what's over ₳ 25,000, shares and the club."
+    }
+   ],
+   "regra": {
+    "pt": "Garantia de depósitos cobre depósitos, até o limite; investimentos com risco e esquemas ficam de fora.",
+    "en": "Deposit guarantees cover deposits, up to the limit; risky investments and schemes are left out."
+   }
+  },
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "**Desafio do Ato II.** Uma crise de preços atinge Porto Austral: a inflação chega a **12% ao ano**, a caixinha de Penguin rende **8%** e Téo ainda tem o crediário de ₳ 1.500 a 3% ao mês. Um vizinho oferece um \"investimento protegido contra a inflação\" que paga 5% ao mês.",
+     "en": "**Act II challenge.** A price crisis hits Porto Austral: inflation reaches **12% a year**, Penguin's savings pot earns **8%** and Téo still has the ₳ 1,500 plan at 3% a month. A neighbour offers an \"inflation-proof investment\" paying 5% a month."
+    }
+   ],
+   "resposta": {
+    "tipo": "explicar",
+    "titulo": {
+     "pt": "Desafio do Ato II: a crise de preços",
+     "en": "Act II challenge: the price crisis"
+    },
+    "minimo": 160,
+    "pergunta": {
+     "pt": "Escreva o plano de Penguin e Téo para atravessar a crise, **justificando cada escolha**: o que muda no orçamento, o que acontece com o rendimento real da caixinha, qual dívida atacar e onde deixar a reserva. E o que fazer com a oferta do vizinho?",
+     "en": "Write Penguin and Téo's plan to get through the crisis, **justifying each choice**: what changes in the budget, what happens to the pot's real return, which debt to attack and where to keep the fund. And what to do about the neighbour's offer?"
+    },
+    "criterios": [
+     {
+      "pt": "calcula ou estima o rendimento real da caixinha (8% contra 12% de inflação)",
+      "en": "works out or estimates the pot's real return (8% against 12% inflation)"
+     },
+     {
+      "pt": "ajusta o orçamento aos preços novos, começando pelas despesas variáveis",
+      "en": "adjusts the budget to the new prices, starting with variable expenses"
+     },
+     {
+      "pt": "diz qual dívida atacar e por quê (juros mais altos ou menor saldo)",
+      "en": "says which debt to attack and why (highest interest or smallest balance)"
+     },
+     {
+      "pt": "mantém a reserva com liquidez e dentro do limite da garantia",
+      "en": "keeps the fund liquid and within the guarantee limit"
+     },
+     {
+      "pt": "explica por que a oferta de 5% ao mês é sinal de golpe",
+      "en": "explains why the 5% a month offer is a scam sign"
+     }
+    ],
+    "modelo": {
+     "pt": "Rendimento real da caixinha: 1,08 ÷ 1,12 − 1 ≈ −3,6%: o dinheiro parado perde poder de compra, então o orçamento é refeito com os preços novos, cortando primeiro desejos e variáveis. A sobra vai para o crediário de Téo (a única dívida com juros), quitando o quanto antes. A reserva continua na Conta Cais, com liquidez diária e abaixo de ₳ 25.000 por instituição. A oferta de 5% ao mês (quase 80% ao ano) com promessa de proteção é um gancho clássico de golpe: retorno alto sem risco não existe, então os dois recusam e avisam os vizinhos.",
+     "en": "The pot's real return: 1.08 ÷ 1.12 − 1 ≈ −3.6%: idle money loses purchasing power, so the budget is redone at the new prices, cutting wants and variable costs first. The surplus goes to Téo's plan (the only debt with interest), clearing it as soon as possible. The fund stays in the Cais Account, with daily liquidity and below ₳ 25,000 per institution. The 5% a month offer (almost 80% a year) with a protection promise is a classic scam hook: high return without risk doesn't exist, so the two refuse and warn the neighbours."
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Use as contas dos mundos 05 a 08: rendimento real, mapa das dívidas, liquidez e sinais de golpe.",
+     "en": "Use the sums from worlds 05 to 08: real return, debt map, liquidity and scam signs."
+    },
+    {
+     "pt": "Para cada escolha, escreva \"porque…\" com um número ou uma regra do caderno.",
+     "en": "For each choice, write \"because…\" with a number or a rule from the notebook."
+    },
+    {
+     "pt": "Exemplo resolvido: \"Real: 1,08 ÷ 1,12 − 1 ≈ −3,6%. Corto lanches e lazer primeiro (variáveis). Sobra vai para o crediário. Reserva na Conta Cais, abaixo de ₳ 25.000. Recuso os 5% ao mês: retorno alto sem risco não existe.\"",
+     "en": "Worked example: \"Real: 1.08 ÷ 1.12 − 1 ≈ −3.6%. I cut snacks and fun first (variable). Surplus goes to the plan. Fund in the Cais Account, below ₳ 25,000. I refuse the 5% a month: high return without risk doesn't exist.\""
+    }
+   ],
+   "regra": {
+    "pt": "Numa crise: proteja o poder de compra, ataque a dívida cara, mantenha a reserva líquida e coberta, e desconfie de promessas.",
+    "en": "In a crisis: protect purchasing power, attack expensive debt, keep the fund liquid and covered, and distrust promises."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "teo",
+  "pergunta": [
+   {
+    "pt": "A Cooperativa me pagou o seguro de um acidente e agora tenho **₳ 40.000** para guardar por um tempo. A garantia cobre até ₳ 25.000 por pessoa por instituição.",
+    "en": "The Cooperative paid out an accident insurance claim and I now have **₳ 40,000** to keep for a while. The guarantee covers up to ₳ 25,000 per person per institution."
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "pergunta": {
+    "pt": "Como Téo deixa os ₳ 40.000 inteiros dentro da garantia?",
+    "en": "How does Téo keep the whole ₳ 40,000 inside the guarantee?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Tudo no banco que paga mais",
+      "en": "All of it at the bank that pays most"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Numa instituição só, ₳ 15.000 ficam acima do limite.",
+      "en": "At a single institution, ₳ 15,000 sit above the limit."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Dividir entre duas instituições, ₳ 20.000 em cada",
+      "en": "Split across two institutions, ₳ 20,000 at each"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: cada parte fica abaixo de ₳ 25.000.",
+      "en": "Right: each part stays below ₳ 25,000."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Duas contas no mesmo banco",
+      "en": "Two accounts at the same bank"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "O limite é por instituição, não por conta.",
+      "en": "The limit is per institution, not per account."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "O limite vale para cada instituição.",
+    "en": "The limit applies to each institution."
+   },
+   {
+    "pt": "Quantas instituições precisam para cada uma ficar até ₳ 25.000?",
+    "en": "How many institutions are needed for each to stay within ₳ 25,000?"
+   },
+   {
+    "pt": "Exemplo resolvido: ₳ 20.000 + ₳ 20.000 em duas instituições: tudo coberto.",
+    "en": "Worked example: ₳ 20,000 + ₳ 20,000 at two institutions: all covered."
+   }
+  ],
+  "regra": {
+   "pt": "Para ampliar a proteção, divida entre instituições diferentes, não entre contas do mesmo banco.",
+   "en": "To widen protection, split across different institutions, not across accounts at the same bank."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "penguin",
+   "pergunta": {
+    "pt": "A garantia de depósitos de Porto Austral cobre…",
+    "en": "Porto Austral's deposit guarantee covers…"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "qualquer valor, em qualquer produto",
+       "en": "any amount, in any product"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Tem limite e só cobre depósitos.",
+       "en": "It has a limit and covers only deposits."
+      }
+     },
+     {
+      "texto": {
+       "pt": "depósitos até ₳ 25.000 por pessoa por instituição",
+       "en": "deposits up to ₳ 25,000 per person per institution"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso.",
+       "en": "Right."
+      }
+     },
+     {
+      "texto": {
+       "pt": "ações, se a empresa for grande",
+       "en": "shares, if the company is big"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Ações não são depósitos.",
+       "en": "Shares aren't deposits."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Guardar no banco é emprestar ao banco: existe risco de crédito. A garantia de depósitos devolve até um limite por pessoa e por instituição (₳ 25.000 em Porto Austral; cada país tem a sua regra). Rendimento muito acima dos outros é alerta. Para ampliar a proteção, divida entre instituições.",
+  "en": "Keeping money in a bank is lending to the bank: there's credit risk. The deposit guarantee repays up to a limit per person and per institution (₳ 25,000 in Porto Austral; each country has its own rule). A return far above the rest is a warning. To widen protection, split across institutions."
+ }
+}

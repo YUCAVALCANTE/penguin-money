@@ -1,0 +1,596 @@
+{
+ "id": "o-mapa-das-dividas",
+ "mundo": "06",
+ "quem": "teo",
+ "titulo": {
+  "pt": "O mapa das dívidas",
+  "en": "The debt map"
+ },
+ "seo": {
+  "slug": "como-sair-das-dividas-avalanche-e-bola-de-neve",
+  "titulo": {
+   "pt": "Como sair das dívidas: métodos avalanche e bola de neve (aula grátis)",
+   "en": "How to get out of debt: avalanche and snowball methods (free lesson)"
+  },
+  "descricao": {
+   "pt": "Monte o mapa das dívidas, calcule os juros do mês e compare os métodos avalanche e bola de neve para quitar tudo. Aula grátis de educação financeira.",
+   "en": "Build a debt map, work out the month's interest and compare the avalanche and snowball methods to pay it all off. Free personal finance lesson."
+  }
+ },
+ "abertura": {
+  "pt": "Téo juntou todas as cobranças numa pilha em cima da mesa. São quatro dívidas, e ele não sabe por onde começar. Nara traz papel e lápis: **primeiro o mapa, depois o plano**.",
+  "en": "Téo has piled every bill on the table. There are four debts, and he doesn't know where to start. Nara brings paper and pencil: **first the map, then the plan**."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Quem tem várias dívidas precisa ver todas juntas: **saldo**, **juros ao mês** e **parcela** de cada uma. Sem o mapa, a gente paga a que grita mais alto, não a que custa mais.",
+    "en": "Anyone with several debts needs to see them all together: the **balance**, **monthly interest** and **payment** of each. Without the map, you pay the one that shouts loudest, not the one that costs most."
+   },
+   {
+    "pt": "Pague o mínimo de todas e coloque o dinheiro extra numa de cada vez. Pelo método **avalanche**, a de juros mais altos primeiro (paga menos juros). Pelo **bola de neve**, a de menor saldo primeiro (dá vitórias rápidas).",
+    "en": "Pay the minimum on all of them and put the extra money into one at a time. With the **avalanche** method, the highest interest first (pays less interest). With the **snowball**, the smallest balance first (quick wins)."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Mapa das dívidas",
+     "en": "Debt map"
+    },
+    "def": {
+     "pt": "A lista de todas as dívidas com saldo, juros e parcela, lado a lado.",
+     "en": "The list of every debt with its balance, interest and payment, side by side."
+    },
+    "dia": {
+     "pt": "Cartão, cheque especial, crediário e empréstimo numa tabela só.",
+     "en": "Card, overdraft, instalment plan and loan in one table."
+    },
+    "porto": {
+     "pt": "O de Téo tem quatro linhas.",
+     "en": "Téo's has four rows."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Método avalanche",
+     "en": "Avalanche method"
+    },
+    "def": {
+     "pt": "Dinheiro extra vai para a dívida de juros mais altos, até quitá-la; depois para a próxima.",
+     "en": "Extra money goes to the highest-interest debt until it's cleared; then to the next."
+    },
+    "dia": {
+     "pt": "Cartão a 12% antes do crediário a 3%.",
+     "en": "The card at 12% before the plan at 3%."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Método bola de neve",
+     "en": "Snowball method"
+    },
+    "def": {
+     "pt": "Dinheiro extra vai para a dívida de menor saldo; cada uma quitada libera a parcela para a seguinte.",
+     "en": "Extra money goes to the smallest balance; each one cleared frees its payment for the next."
+    },
+    "dia": {
+     "pt": "Quitar a de ₳ 400 primeiro, para ganhar fôlego.",
+     "en": "Clear the ₳ 400 one first, to gain momentum."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Duas dívidas: A, ₳ 800 a 10% ao mês; B, ₳ 300 a 2% ao mês.",
+    "en": "Two debts: A, ₳ 800 at 10% a month; B, ₳ 300 at 2% a month."
+   },
+   "passos": [
+    {
+     "pt": "Juros do mês: A = ₳ 80; B = ₳ 6. A custa 13 vezes mais por mês.",
+     "en": "Monthly interest: A = ₳ 80; B = ₳ 6. A costs 13 times more each month."
+    },
+    {
+     "pt": "Avalanche: extra em **A** (juros maiores). Bola de neve: extra em **B** (saldo menor).",
+     "en": "Avalanche: extra into **A** (higher interest). Snowball: extra into **B** (smaller balance)."
+    }
+   ],
+   "conclusao": {
+    "pt": "A avalanche gasta menos com juros; a bola de neve ajuda quem precisa ver progresso logo. Os dois funcionam se você não fizer dívida nova.",
+    "en": "Avalanche spends less on interest; the snowball helps those who need to see progress soon. Both work if you take on no new debt."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "No método avalanche, o dinheiro extra vai primeiro para a dívida…",
+    "en": "In the avalanche method, extra money goes first to the debt…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "de maior saldo",
+      "en": "with the biggest balance"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Saldo grande não quer dizer cara. A avalanche olha os juros.",
+      "en": "A big balance doesn't mean expensive. The avalanche looks at interest."
+     }
+    },
+    {
+     "texto": {
+      "pt": "de juros mais altos",
+      "en": "with the highest interest"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: a que mais cresce por mês.",
+      "en": "Right: the one that grows most each month."
+     }
+    },
+    {
+     "texto": {
+      "pt": "de menor saldo",
+      "en": "with the smallest balance"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Essa é a bola de neve.",
+      "en": "That's the snowball."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Aqui está o mapa de Téo. Antes de qualquer plano: quanto essas dívidas cobram de juros **num mês**?",
+     "en": "Here is Téo's map. Before any plan: how much interest do these debts charge **in one month**?"
+    }
+   ],
+   "dados": {
+    "legenda": {
+     "pt": "O mapa das dívidas de Téo",
+     "en": "Téo's debt map"
+    },
+    "colunas": [
+     {
+      "pt": "dívida",
+      "en": "debt"
+     },
+     {
+      "pt": "saldo",
+      "en": "balance"
+     },
+     {
+      "pt": "juros ao mês",
+      "en": "interest a month"
+     }
+    ],
+    "linhas": [
+     [
+      {
+       "pt": "Cartão (rotativo)",
+       "en": "Card (revolving)"
+      },
+      "₳ 1.200",
+      "12%"
+     ],
+     [
+      {
+       "pt": "Cheque especial",
+       "en": "Overdraft"
+      },
+      "₳ 400",
+      "8%"
+     ],
+     [
+      {
+       "pt": "Crediário da Loja Farol",
+       "en": "Lighthouse Store instalment plan"
+      },
+      "₳ 1.500",
+      "3%"
+     ],
+     [
+      {
+       "pt": "Empréstimo da tia",
+       "en": "Loan from his aunt"
+      },
+      "₳ 600",
+      "0%"
+     ]
+    ]
+   },
+   "resposta": {
+    "tipo": "numero",
+    "pergunta": {
+     "pt": "Juros de um mês, somando as quatro dívidas:",
+     "en": "One month's interest, adding up the four debts:"
+    },
+    "valor": 221,
+    "tol": 0.5,
+    "unidade": {
+     "pt": "₳",
+     "en": "₳"
+    },
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 144,
+      "fb": {
+       "pt": "Esse é só o cartão. Some também o cheque especial e o crediário.",
+       "en": "That's just the card. Add the overdraft and the plan too."
+      }
+     },
+     {
+      "valor": 23,
+      "fb": {
+       "pt": "Você somou as taxas (12 + 8 + 3). Calcule os austrais de cada dívida: taxa × saldo.",
+       "en": "You added the rates (12 + 8 + 3). Work out each debt's australs: rate × balance."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Juros do mês de cada uma = saldo × taxa.",
+     "en": "Each one's monthly interest = balance × rate."
+    },
+    {
+     "pt": "Cartão: 12% de 1.200. Cheque: 8% de 400. Crediário: 3% de 1.500. Tia: 0.",
+     "en": "Card: 12% of 1,200. Overdraft: 8% of 400. Plan: 3% of 1,500. Aunt: 0."
+    },
+    {
+     "pt": "Exemplo resolvido: 144 + 32 + 45 + 0 = ₳ 221 por mês.",
+     "en": "Worked example: 144 + 32 + 45 + 0 = ₳ 221 a month."
+    }
+   ],
+   "concluir": {
+    "pt": "₳ 144 dos ₳ 221 vêm de uma dívida só: o cartão, que nem é a maior.",
+    "en": "₳ 144 of the ₳ 221 come from one debt alone: the card, which isn't even the biggest."
+   },
+   "regra": {
+    "pt": "Juros do mês = saldo × taxa. Some todas para ver quanto as dívidas custam por mês.",
+    "en": "Monthly interest = balance × rate. Add them all to see what the debts cost each month."
+   }
+  },
+  {
+   "quem": "teo",
+   "pergunta": [
+    {
+     "pt": "Consegui separar **₳ 250 por mês** para as dívidas, além dos mínimos. Quero usar o método avalanche.",
+     "en": "I've set aside **₳ 250 a month** for the debts, on top of the minimums. I want to use the avalanche method."
+    }
+   ],
+   "dados": {
+    "legenda": {
+     "pt": "O mapa das dívidas de Téo",
+     "en": "Téo's debt map"
+    },
+    "colunas": [
+     {
+      "pt": "dívida",
+      "en": "debt"
+     },
+     {
+      "pt": "saldo",
+      "en": "balance"
+     },
+     {
+      "pt": "juros ao mês",
+      "en": "interest a month"
+     }
+    ],
+    "linhas": [
+     [
+      {
+       "pt": "Cartão (rotativo)",
+       "en": "Card (revolving)"
+      },
+      "₳ 1.200",
+      "12%"
+     ],
+     [
+      {
+       "pt": "Cheque especial",
+       "en": "Overdraft"
+      },
+      "₳ 400",
+      "8%"
+     ],
+     [
+      {
+       "pt": "Crediário da Loja Farol",
+       "en": "Lighthouse Store instalment plan"
+      },
+      "₳ 1.500",
+      "3%"
+     ],
+     [
+      {
+       "pt": "Empréstimo da tia",
+       "en": "Loan from his aunt"
+      },
+      "₳ 600",
+      "0%"
+     ]
+    ]
+   },
+   "previsao": {
+    "pergunta": {
+     "pt": "Pela avalanche, o extra vai primeiro para…",
+     "en": "With the avalanche, the extra goes first to…"
+    },
+    "opcoes": [
+     {
+      "pt": "o crediário, a maior dívida",
+      "en": "the instalment plan, the biggest debt"
+     },
+     {
+      "pt": "o cartão",
+      "en": "the card"
+     },
+     {
+      "pt": "o cheque especial, a menor",
+      "en": "the overdraft, the smallest"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "A avalanche olha só os juros: o cartão, a 12% ao mês, é a mais cara, mesmo não sendo a maior.",
+     "en": "The avalanche looks only at interest: the card, at 12% a month, is the most expensive, even though it isn't the biggest."
+    }
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "E pelo método bola de neve, qual seria a primeira?",
+     "en": "And with the snowball method, which would be first?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "O cheque especial (₳ 400)",
+       "en": "The overdraft (₳ 400)"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: o menor saldo com juros. Quitado rápido, libera a parcela para a próxima.",
+       "en": "Right: the smallest balance with interest. Cleared fast, it frees its payment for the next."
+      }
+     },
+     {
+      "texto": {
+       "pt": "O cartão (₳ 1.200)",
+       "en": "The card (₳ 1,200)"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Essa é a escolha da avalanche (juros mais altos).",
+       "en": "That's the avalanche choice (highest interest)."
+      }
+     },
+     {
+      "texto": {
+       "pt": "O crediário (₳ 1.500)",
+       "en": "The instalment plan (₳ 1,500)"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Esse é o maior saldo, o último da bola de neve.",
+       "en": "That's the biggest balance, the snowball's last."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Avalanche: ordene pelos juros. Bola de neve: ordene pelo saldo.",
+     "en": "Avalanche: sort by interest. Snowball: sort by balance."
+    },
+    {
+     "pt": "O empréstimo da tia não tem juros: pode esperar (combinando com ela).",
+     "en": "The aunt's loan has no interest: it can wait (by agreement with her)."
+    },
+    {
+     "pt": "Exemplo resolvido: avalanche = cartão, cheque, crediário. Bola de neve = cheque (₳ 400), cartão (₳ 1.200), crediário (₳ 1.500).",
+     "en": "Worked example: avalanche = card, overdraft, plan. Snowball = overdraft (₳ 400), card (₳ 1,200), plan (₳ 1,500)."
+    }
+   ],
+   "regra": {
+    "pt": "Avalanche: maior juro primeiro, paga menos. Bola de neve: menor saldo primeiro, anima mais. Mínimo em todas, sempre.",
+    "en": "Avalanche: highest interest first, pays less. Snowball: smallest balance first, motivates more. Minimum on all, always."
+   }
+  },
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Vamos atacar o cartão: ₳ 1.200 a 12% ao mês. Quanto Téo precisa pagar por mês para quitá-lo em **até 8 meses**?",
+     "en": "Let's attack the card: ₳ 1,200 at 12% a month. How much does Téo need to pay a month to clear it in **8 months or less**?"
+    }
+   ],
+   "bancada": {
+    "tipo": "divida",
+    "titulo": {
+     "pt": "Quitando o cartão de Téo",
+     "en": "Clearing Téo's card"
+    },
+    "saldo": 1200,
+    "taxa": 0.12,
+    "limite": 24,
+    "pagamento": {
+     "min": 150,
+     "max": 400,
+     "passo": 10,
+     "valor": 160
+    },
+    "instrucao": {
+     "pt": "Ajuste o pagamento até a dívida acabar em **até 8 meses**. Repare nos juros pagos.",
+     "en": "Adjust the payment until the debt ends in **8 months or less**. Watch the interest paid."
+    },
+    "meta": {
+     "condicoes": [
+      {
+       "stat": "meses",
+       "op": "<=",
+       "valor": 8
+      }
+     ]
+    },
+    "solucao": {
+     "pagamento": 250
+    }
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "Os juros do primeiro mês são ₳ 144: o pagamento precisa passar bem disso.",
+     "en": "The first month's interest is ₳ 144: the payment must go well beyond that."
+    },
+    {
+     "pt": "₳ 1.200 ÷ 8 = 150 seria sem juros. Com 12% ao mês, precisa de bem mais.",
+     "en": "₳ 1,200 ÷ 8 = 150 would be without interest. At 12% a month, it takes much more."
+    },
+    {
+     "pt": "Exemplo resolvido: ₳ 250 por mês quitam em 8 meses, com uns ₳ 696 de juros.",
+     "en": "Worked example: ₳ 250 a month clears it in 8 months, with about ₳ 696 of interest."
+    }
+   ],
+   "concluir": {
+    "pt": "Depois do cartão, os ₳ 250 vão para o cheque especial: a avalanche desce dívida por dívida.",
+    "en": "After the card, the ₳ 250 go to the overdraft: the avalanche rolls down debt by debt."
+   },
+   "regra": {
+    "pt": "Quitar a dívida mais cara rápido corta a maior fonte de juros do mês.",
+    "en": "Clearing the most expensive debt fast cuts the month's biggest source of interest."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "penguin",
+  "pergunta": [
+   {
+    "pt": "Uma vizinha do cais tem cinco dívidas pequenas e já desistiu duas vezes de planos longos. Ela diz: \"preciso ver alguma coisa acabar logo, senão eu largo de novo\".",
+    "en": "A dock neighbour has five small debts and has already given up on long plans twice. She says: \"I need to see something finish soon, or I'll quit again\"."
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "pergunta": {
+    "pt": "Que método combina com o que ela contou?",
+    "en": "Which method fits what she said?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Bola de neve: quitar logo a menor dá a vitória rápida que ela precisa",
+      "en": "Snowball: clearing the smallest soon gives her the quick win she needs"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso. Pode custar um pouco mais de juros, mas um plano seguido vence um plano abandonado.",
+      "en": "Right. It may cost a little more interest, but a plan she follows beats a plan she drops."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Nenhum: com cinco dívidas, só um empréstimo novo resolve",
+      "en": "Neither: with five debts, only a new loan fixes it"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Trocar por dívida mais barata pode ajudar, mas não substitui um método.",
+      "en": "Swapping for cheaper debt can help, but doesn't replace a method."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Pagar um pouco de cada, sem ordem",
+      "en": "Pay a little of each, in no order"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Espalhar o extra deixa todas abertas por mais tempo: nenhuma acaba logo.",
+      "en": "Spreading the extra keeps them all open longer: none finishes soon."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "O que ela mais precisa: pagar menos juros ou ver progresso?",
+    "en": "What does she need most: less interest or visible progress?"
+   },
+   {
+    "pt": "Qual método fecha uma dívida mais cedo?",
+    "en": "Which method closes a debt sooner?"
+   },
+   {
+    "pt": "Exemplo resolvido: bola de neve. A primeira dívida some em poucos meses e a parcela dela reforça a próxima.",
+    "en": "Worked example: snowball. The first debt disappears in a few months and its payment boosts the next."
+   }
+  ],
+  "regra": {
+   "pt": "O melhor método é o que a pessoa consegue seguir até o fim.",
+   "en": "The best method is the one the person can follow to the end."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "nara",
+   "pergunta": {
+    "pt": "Qual é a dívida mais cara?",
+    "en": "Which is the most expensive debt?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "₳ 2.000 a 2% ao mês",
+       "en": "₳ 2,000 at 2% a month"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Juros do mês: ₳ 40.",
+       "en": "Monthly interest: ₳ 40."
+      }
+     },
+     {
+      "texto": {
+       "pt": "₳ 500 a 14% ao mês",
+       "en": "₳ 500 at 14% a month"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Juros do mês: ₳ 70, e a taxa é a mais alta.",
+       "en": "Monthly interest: ₳ 70, and the rate is the highest."
+      }
+     },
+     {
+      "texto": {
+       "pt": "₳ 1.000 sem juros",
+       "en": "₳ 1,000 with no interest"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Sem juros, não cresce.",
+       "en": "With no interest, it doesn't grow."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Comece pelo mapa: saldo, juros e parcela de cada dívida. Juros do mês = saldo × taxa. Pague o mínimo de todas e o extra em uma: avalanche (juros mais altos, paga menos) ou bola de neve (menor saldo, anima mais). A maior dívida não é sempre a mais cara.",
+  "en": "Start with the map: balance, interest and payment for each debt. Monthly interest = balance × rate. Pay the minimum on all and the extra into one: avalanche (highest interest, pays less) or snowball (smallest balance, motivates more). The biggest debt isn't always the most expensive."
+ }
+}

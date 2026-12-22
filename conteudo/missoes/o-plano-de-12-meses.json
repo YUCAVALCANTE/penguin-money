@@ -1,0 +1,710 @@
+{
+ "id": "o-plano-de-12-meses",
+ "mundo": "14",
+ "quem": "nara",
+ "titulo": {
+  "pt": "O plano de 12 meses",
+  "en": "The 12-month plan"
+ },
+ "seo": {
+  "slug": "como-fazer-um-plano-financeiro-de-12-meses",
+  "titulo": {
+   "pt": "Como fazer um plano financeiro de 12 meses: orçamento, reserva, metas e cenários",
+   "en": "How to make a 12-month financial plan: budget, fund, goals and scenarios"
+  },
+  "descricao": {
+   "pt": "Monte um plano financeiro fictício de 12 meses com orçamento, imprevistos, meta, cenários e fontes datadas, e avalie pela rubrica. Projeto final grátis de educação financeira.",
+   "en": "Build a fictional 12-month financial plan with budget, surprises, goal, scenarios and dated sources, and assess it with the rubric. Free personal finance final project."
+  }
+ },
+ "abertura": {
+  "pt": "**Projeto final.** Um ano e meio depois de chegar a Porto Austral, Penguin ganha **₳ 2.600** líquidos, paga o aluguel reajustado e quer fazer o **curso avançado de mergulho** (₳ 2.400) em até um ano, sem largar a reserva. Desta vez, quem monta o plano inteiro é você.",
+  "en": "**Final project.** A year and a half after arriving in Porto Austral, Penguin takes home **₳ 2,600**, pays the adjusted rent and wants to do the **advanced diving course** (₳ 2,400) within a year, without dropping the fund. This time, you build the whole plan."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Um plano financeiro junta tudo o que você aprendeu: **orçamento** que fecha o mês, **reserva** para os imprevistos, **meta** com valor e prazo, **cenários** para o que pode dar errado e **fontes datadas** para as regras.",
+    "en": "A financial plan brings together everything you've learned: a **budget** that closes the month, a **fund** for surprises, a **goal** with an amount and deadline, **scenarios** for what can go wrong and **dated sources** for the rules."
+   },
+   {
+    "pt": "O plano é avaliado por uma rubrica de quatro níveis: **Reconhecer** (os conceitos), **Aplicar** (os números), **Transferir** (o imprevisto e a mudança) e **Avaliar** (os cenários e as justificativas). Não existe um único plano certo: existe plano bem justificado.",
+    "en": "The plan is assessed by a four-level rubric: **Recognise** (the concepts), **Apply** (the numbers), **Transfer** (the surprise and the change) and **Evaluate** (the scenarios and justifications). There's no single right plan: there's a well-justified plan."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Plano financeiro",
+     "en": "Financial plan"
+    },
+    "def": {
+     "pt": "Um mapa de 12 meses (ou mais) do que entra, do que sai, do que se guarda e por quê.",
+     "en": "A 12-month (or longer) map of what comes in, what goes out, what is saved and why."
+    },
+    "dia": {
+     "pt": "Orçamento mensal + reserva + meta + cenários.",
+     "en": "Monthly budget + fund + goal + scenarios."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Rubrica",
+     "en": "Rubric"
+    },
+    "def": {
+     "pt": "Os critérios usados para avaliar um trabalho, do básico ao avançado.",
+     "en": "The criteria used to assess a piece of work, from basic to advanced."
+    },
+    "dia": {
+     "pt": "Reconhecer → Aplicar → Transferir → Avaliar.",
+     "en": "Recognise → Apply → Transfer → Evaluate."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Fonte datada",
+     "en": "Dated source"
+    },
+    "def": {
+     "pt": "Uma referência que diz quem publicou e quando, para conferir se a regra ainda vale.",
+     "en": "A reference that says who published it and when, so you can check the rule still applies."
+    },
+    "dia": {
+     "pt": "\"Tabela do imposto do porto, publicada em janeiro.\"",
+     "en": "\"Harbour tax table, published in January.\""
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Um plano curto de Téo: renda de ₳ 1.600 (mês fraco), meta de ₳ 600 em 6 meses, reserva de ₳ 400.",
+    "en": "A short plan of Téo's: ₳ 1,600 income (weak month), a ₳ 600 goal in 6 months, a ₳ 400 fund."
+   },
+   "passos": [
+    {
+     "pt": "Aplicar: ₳ 100 por mês para a meta (600 ÷ 6) e ₳ 70 para a reserva, até ₳ 400. Fixas planejadas pelo mês fraco.",
+     "en": "Apply: ₳ 100 a month for the goal (600 ÷ 6) and ₳ 70 for the fund, up to ₳ 400. Fixed costs planned on the weak month."
+    },
+    {
+     "pt": "Transferir e avaliar: se a pesca for fraca dois meses seguidos, a meta pausa e a reserva segura as contas. Regras de imposto conferidas na tabela do porto deste ano.",
+     "en": "Transfer and evaluate: if fishing is weak two months running, the goal pauses and the fund covers the bills. Tax rules checked in this year's harbour table."
+    }
+   ],
+   "conclusao": {
+    "pt": "Números, plano B e fontes: é isso que a rubrica procura.",
+    "en": "Numbers, plan B and sources: that's what the rubric looks for."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "No nível \"Avaliar\" da rubrica, o plano precisa…",
+    "en": "At the rubric's \"Evaluate\" level, the plan must…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "só ter as contas certas",
+      "en": "just have the right sums"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Isso é \"Aplicar\".",
+      "en": "That's \"Apply\"."
+     }
+    },
+    {
+     "texto": {
+      "pt": "comparar cenários e justificar as escolhas, com fontes datadas",
+      "en": "compare scenarios and justify the choices, with dated sources"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso.",
+      "en": "Right."
+     }
+    },
+    {
+     "texto": {
+      "pt": "nomear os conceitos",
+      "en": "name the concepts"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Isso é \"Reconhecer\".",
+      "en": "That's \"Recognise\"."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "**Parte 1: o orçamento.** Renda de **₳ 2.600**. Monte o mês de Penguin com **20% da renda (₳ 520) indo para reserva e meta juntas**, desejos em até **25%** da renda e o mês fechando sem vermelho.",
+     "en": "**Part 1: the budget.** Income of **₳ 2,600**. Build Penguin's month with **20% of income (₳ 520) going to fund and goal together**, wants at most **25%** of income and the month closing out of the red."
+    }
+   ],
+   "bancada": {
+    "tipo": "orcamento",
+    "titulo": {
+     "pt": "Orçamento do plano · renda ₳ 2.600",
+     "en": "Plan budget · income ₳ 2,600"
+    },
+    "renda": 2600,
+    "categorias": [
+     {
+      "id": "aluguel",
+      "texto": {
+       "pt": "Aluguel (reajustado)",
+       "en": "Rent (adjusted)"
+      },
+      "tipo": "necessidade",
+      "valor": 689,
+      "fixa": true
+     },
+     {
+      "id": "passe",
+      "texto": {
+       "pt": "Passe do barco",
+       "en": "Ferry pass"
+      },
+      "tipo": "necessidade",
+      "valor": 130,
+      "fixa": true
+     },
+     {
+      "id": "celular",
+      "texto": {
+       "pt": "Plano do celular",
+       "en": "Phone plan"
+      },
+      "tipo": "necessidade",
+      "valor": 50,
+      "fixa": true
+     },
+     {
+      "id": "luz",
+      "texto": {
+       "pt": "Luz e gás",
+       "en": "Electricity and gas"
+      },
+      "tipo": "necessidade",
+      "valor": 90,
+      "fixa": true
+     },
+     {
+      "id": "mercado",
+      "texto": {
+       "pt": "Mercado",
+       "en": "Groceries"
+      },
+      "tipo": "necessidade",
+      "valor": 450,
+      "min": 380,
+      "max": 600,
+      "passo": 10
+     },
+     {
+      "id": "lanches",
+      "texto": {
+       "pt": "Lanches na rua",
+       "en": "Snacks out"
+      },
+      "tipo": "desejo",
+      "valor": 340,
+      "min": 0,
+      "max": 450,
+      "passo": 10
+     },
+     {
+      "id": "lazer",
+      "texto": {
+       "pt": "Lazer e passeios",
+       "en": "Fun and outings"
+      },
+      "tipo": "desejo",
+      "valor": 350,
+      "min": 0,
+      "max": 500,
+      "passo": 10
+     },
+     {
+      "id": "streaming",
+      "texto": {
+       "pt": "Streaming",
+       "en": "Streaming"
+      },
+      "tipo": "desejo",
+      "valor": 60,
+      "min": 0,
+      "max": 90,
+      "passo": 30
+     },
+     {
+      "id": "reserva",
+      "texto": {
+       "pt": "Reserva de emergência",
+       "en": "Emergency fund"
+      },
+      "tipo": "reserva",
+      "valor": 0,
+      "min": 0,
+      "max": 600,
+      "passo": 10
+     },
+     {
+      "id": "curso",
+      "texto": {
+       "pt": "Meta: curso avançado de mergulho",
+       "en": "Goal: advanced diving course"
+      },
+      "tipo": "reserva",
+      "valor": 0,
+      "min": 0,
+      "max": 400,
+      "passo": 10
+     }
+    ],
+    "instrucao": {
+     "pt": "Mova as faixas até cumprir as três metas.",
+     "en": "Move the sliders until all three goals are met."
+    },
+    "meta": {
+     "condicoes": [
+      {
+       "stat": "reserva",
+       "op": ">=",
+       "valor": 520,
+       "texto": {
+        "pt": "Reserva + meta: pelo menos ₳ 520 (20%)",
+        "en": "Fund + goal: at least ₳ 520 (20%)"
+       }
+      },
+      {
+       "stat": "pct-desejos",
+       "op": "<=",
+       "valor": 0.25
+      },
+      {
+       "stat": "saldo",
+       "op": ">=",
+       "valor": 0
+      }
+     ]
+    },
+    "solucao": {
+     "lanches": 250,
+     "lazer": 300,
+     "reserva": 310,
+     "curso": 210
+    }
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "As fixas somam ₳ 959. Comece pelos desejos: 25% de 2.600 = ₳ 650.",
+     "en": "Fixed costs add up to ₳ 959. Start with wants: 25% of 2,600 = ₳ 650."
+    },
+    {
+     "pt": "Depois divida os ₳ 520 entre reserva e curso.",
+     "en": "Then split the ₳ 520 between fund and course."
+    },
+    {
+     "pt": "Exemplo resolvido: lanches ₳ 250, lazer ₳ 300, streaming ₳ 60 (desejos 23%); reserva ₳ 310 e curso ₳ 210; sobram ₳ 61.",
+     "en": "Worked example: snacks ₳ 250, fun ₳ 300, streaming ₳ 60 (wants 23%); fund ₳ 310 and course ₳ 210; ₳ 61 left."
+    }
+   ],
+   "regra": {
+    "pt": "O plano começa por um orçamento que fecha, com uma fatia fixa para o futuro.",
+    "en": "The plan starts with a budget that closes, with a fixed slice for the future."
+   }
+  },
+  {
+   "quem": "penguin",
+   "pergunta": [
+    {
+     "pt": "**Parte 2: os imprevistos.** Dos ₳ 520 por mês, quanto vai para a reserva (até ₳ 1.500) e quanto para o curso de ₳ 2.400? Dois imprevistos estão marcados no calendário do porto.",
+     "en": "**Part 2: the surprises.** Of the ₳ 520 a month, how much goes to the fund (up to ₳ 1,500) and how much to the ₳ 2,400 course? Two surprises are marked on the harbour calendar."
+    }
+   ],
+   "bancada": {
+    "tipo": "meta",
+    "modo": "reserva",
+    "titulo": {
+     "pt": "Curso e reserva em 12 meses",
+     "en": "Course and fund in 12 months"
+    },
+    "alvo": 2400,
+    "capacidade": 520,
+    "reservaAlvo": 1500,
+    "paraReserva": {
+     "valor": 0,
+     "passo": 10
+    },
+    "limite": 18,
+    "imprevistos": [
+     {
+      "mes": 4,
+      "valor": 900,
+      "texto": {
+       "pt": "o motor de popa falha",
+       "en": "the outboard motor fails"
+      }
+     },
+     {
+      "mes": 9,
+      "valor": 400,
+      "texto": {
+       "pt": "consulta e remédio",
+       "en": "doctor's visit and medicine"
+      }
+     }
+    ],
+    "instrucao": {
+     "pt": "Ajuste a parte da reserva até os **dois imprevistos serem pagos pela reserva** e o curso sair **em até 12 meses**.",
+     "en": "Adjust the fund's share until **both surprises are paid by the fund** and the course happens **within 12 months**."
+    },
+    "meta": {
+     "condicoes": [
+      {
+       "stat": "cobertos",
+       "op": ">=",
+       "valor": 2
+      },
+      {
+       "stat": "meses",
+       "op": "<=",
+       "valor": 12
+      }
+     ]
+    },
+    "solucao": {
+     "paraReserva": 250
+    }
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "Com tudo no curso, os imprevistos comem a meta.",
+     "en": "With everything on the course, the surprises eat the goal."
+    },
+    {
+     "pt": "A reserva precisa ter ₳ 900 no mês 4.",
+     "en": "The fund needs ₳ 900 by month 4."
+    },
+    {
+     "pt": "Exemplo resolvido: ₳ 250 por mês para a reserva e ₳ 270 para o curso: os dois imprevistos saem da reserva e o curso fica pronto no mês 9.",
+     "en": "Worked example: ₳ 250 a month to the fund and ₳ 270 to the course: both surprises come out of the fund and the course is ready in month 9."
+    }
+   ],
+   "regra": {
+    "pt": "Imprevisto planejado é imprevisto pago: a reserva protege a meta.",
+    "en": "A planned-for surprise is a paid surprise: the fund protects the goal."
+   }
+  },
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "**Parte 3: os cenários.** Penguin guarda o que sobra do curso, uns **₳ 250 por mês**, num lugar que pode render **0,3%**, **0,6%** ou **0,9% ao mês** neste ano.",
+     "en": "**Part 3: the scenarios.** Penguin saves what's left after the course, about **₳ 250 a month**, somewhere that may earn **0.3%**, **0.6%** or **0.9% a month** this year."
+    }
+   ],
+   "bancada": {
+    "tipo": "juros",
+    "titulo": {
+     "pt": "Três cenários para os próximos 12 meses",
+     "en": "Three scenarios for the next 12 months"
+    },
+    "unidade": "mes",
+    "taxa": 0.003,
+    "periodos": 12,
+    "principal": 0,
+    "aporte": 250,
+    "controles": [],
+    "mostrarDepositado": true,
+    "series": [
+     {
+      "nome": {
+       "pt": "Pessimista (0,3% ao mês)",
+       "en": "Pessimistic (0.3% a month)"
+      },
+      "tipo": "composto"
+     },
+     {
+      "nome": {
+       "pt": "Base (0,6% ao mês)",
+       "en": "Base (0.6% a month)"
+      },
+      "tipo": "composto",
+      "taxa": 0.006
+     },
+     {
+      "nome": {
+       "pt": "Otimista (0,9% ao mês)",
+       "en": "Optimistic (0.9% a month)"
+      },
+      "tipo": "composto",
+      "taxa": 0.009
+     }
+    ],
+    "instrucao": {
+     "pt": "Compare os três saldos finais com o que foi depositado.",
+     "en": "Compare the three final balances with what was deposited."
+    }
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "O que esses cenários ensinam sobre um plano de 12 meses?",
+     "en": "What do these scenarios teach about a 12-month plan?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Que o rendimento é o que mais pesa",
+       "en": "That the return is what matters most"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Em 12 meses, a diferença entre os cenários é de uns ₳ 100; os ₳ 3.000 vêm dos depósitos.",
+       "en": "In 12 months, the gap between scenarios is about ₳ 100; the ₳ 3,000 comes from deposits."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Que no prazo curto quem manda é o quanto se guarda; o plano deve contar com o pessimista",
+       "en": "That in the short run what you save is what counts; the plan should count on the pessimistic case"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: ₳ 3.050 a ₳ 3.153. Planeje com ₳ 3.050 e trate o resto como bônus.",
+       "en": "Right: ₳ 3,050 to ₳ 3,153. Plan on ₳ 3,050 and treat the rest as a bonus."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Que é melhor esperar o cenário otimista para guardar",
+       "en": "That it's better to wait for the optimistic case to save"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Esperar é viés do presente: o depósito é o que faz o saldo.",
+       "en": "Waiting is present bias: the deposit is what builds the balance."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Olhe a linha do depositado e os três saldos finais.",
+     "en": "Look at the deposited line and the three final balances."
+    },
+    {
+     "pt": "Quanto da diferença vem dos depósitos e quanto dos juros?",
+     "en": "How much of the difference comes from deposits and how much from interest?"
+    },
+    {
+     "pt": "Exemplo resolvido: depositado ₳ 3.000; saldos ₳ 3.050, ₳ 3.101 e ₳ 3.153. No curto prazo, o aporte manda.",
+     "en": "Worked example: deposited ₳ 3,000; balances ₳ 3,050, ₳ 3,101 and ₳ 3,153. In the short run, the deposit rules."
+    }
+   ],
+   "regra": {
+    "pt": "No plano de 12 meses, conte com o cenário pessimista; o rendimento extra é bônus.",
+    "en": "In a 12-month plan, count on the pessimistic case; extra return is a bonus."
+   }
+  },
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "**Parte 4: o seu plano.** Escreva o plano de 12 meses de Penguin, com as suas palavras e os seus números. Use a rubrica para conferir o que você escreveu.",
+     "en": "**Part 4: your plan.** Write Penguin's 12-month plan, in your own words and with your own numbers. Use the rubric to check what you wrote."
+    }
+   ],
+   "resposta": {
+    "tipo": "explicar",
+    "titulo": {
+     "pt": "Projeto final: o plano de 12 meses",
+     "en": "Final project: the 12-month plan"
+    },
+    "minimo": 300,
+    "rotulo": {
+     "pt": "O plano de 12 meses de Penguin",
+     "en": "Penguin's 12-month plan"
+    },
+    "pergunta": {
+     "pt": "Inclua: o **orçamento** do mês (renda, necessidades, desejos, reserva e meta), o caminho até o **curso** e a **reserva**, o que acontece nos **imprevistos** dos meses 4 e 9, os **cenários** (e qual você usa para planejar), um **plano B** se a renda cair, e as **fontes e datas** das regras que você usou (inflação, juros, imposto).",
+     "en": "Include: the month's **budget** (income, needs, wants, fund and goal), the path to the **course** and the **fund**, what happens with the **surprises** in months 4 and 9, the **scenarios** (and which one you plan on), a **plan B** if income falls, and the **sources and dates** of the rules you used (inflation, interest, tax)."
+    },
+    "criterios": [
+     {
+      "pt": "**Reconhecer**: nomeia os conceitos que usou (orçamento, reserva, meta, juros, inflação, risco, imposto)",
+      "en": "**Recognise**: names the concepts used (budget, fund, goal, interest, inflation, risk, tax)"
+     },
+     {
+      "pt": "**Aplicar**: mostra os números do plano (quanto vai para cada grupo, para a reserva e para a meta, mês a mês)",
+      "en": "**Apply**: shows the plan's numbers (how much goes to each group, the fund and the goal, month by month)"
+     },
+     {
+      "pt": "**Transferir**: diz o que muda se um imprevisto acontecer ou se a renda cair",
+      "en": "**Transfer**: says what changes if a surprise happens or income falls"
+     },
+     {
+      "pt": "**Avaliar**: compara cenários (pessimista, base, otimista) e justifica as escolhas, com fontes e datas das regras usadas",
+      "en": "**Evaluate**: compares scenarios (pessimistic, base, optimistic) and justifies the choices, with sources and dates for the rules used"
+     }
+    ],
+    "modelo": {
+     "pt": "Renda de ₳ 2.600. Necessidades ₳ 1.409 (aluguel reajustado ₳ 689, passe, celular, luz e mercado), desejos ₳ 610 (23%), ₳ 310 para a reserva e ₳ 210 para o curso, sobra ₳ 61. Nos imprevistos, a reserva cobre o motor (₳ 900, mês 4) e a consulta (₳ 400, mês 9) sem dívida; com ₳ 250 por mês na reserva e ₳ 270 no curso, o curso sai no mês 9. Cenários: o que sobra rende entre 0,3% e 0,9% ao mês; planejo com o pessimista (₳ 3.050 em 12 meses) e trato o resto como bônus. Plano B: se a renda cair 20%, corto primeiro lazer e lanches, pauso o curso e mantenho a reserva. Fontes: índice de preços do porto (reajuste do aluguel, janeiro), taxas da Cooperativa do Porto (consultadas neste mês) e tabela do imposto do porto (publicada em janeiro); confiro de novo na revisão anual.",
+     "en": "Income ₳ 2,600. Needs ₳ 1,409 (adjusted rent ₳ 689, ferry pass, phone, power and groceries), wants ₳ 610 (23%), ₳ 310 to the fund and ₳ 210 to the course, ₳ 61 left. For the surprises, the fund covers the motor (₳ 900, month 4) and the doctor (₳ 400, month 9) with no debt; with ₳ 250 a month to the fund and ₳ 270 to the course, the course happens in month 9. Scenarios: what's left earns between 0.3% and 0.9% a month; I plan on the pessimistic case (₳ 3,050 in 12 months) and treat the rest as a bonus. Plan B: if income falls 20%, I cut fun and snacks first, pause the course and keep the fund. Sources: the harbour price index (rent adjustment, January), Porto Cooperative rates (checked this month) and the harbour tax table (published in January); I recheck at the yearly review."
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Use os números das partes 1, 2 e 3: eles já são o esqueleto do plano.",
+     "en": "Use the numbers from parts 1, 2 and 3: they're already the plan's skeleton."
+    },
+    {
+     "pt": "Para cada item da rubrica, escreva pelo menos uma frase.",
+     "en": "For each rubric item, write at least one sentence."
+    },
+    {
+     "pt": "Exemplo resolvido: comece por \"Renda de ₳ 2.600. Necessidades…, desejos…, reserva…, curso…\"; depois os imprevistos, os cenários, o plano B e as fontes com data.",
+     "en": "Worked example: start with \"Income ₳ 2,600. Needs…, wants…, fund…, course…\"; then the surprises, the scenarios, plan B and the dated sources."
+    }
+   ],
+   "regra": {
+    "pt": "Um bom plano tem números, plano B e fontes datadas, e é revisado quando a vida muda.",
+    "en": "A good plan has numbers, a plan B and dated sources, and is reviewed when life changes."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "teo",
+  "pergunta": [
+   {
+    "pt": "Seis meses depois, a pescaria piora e a renda de Penguin cai **20%**, para ₳ 2.080. O plano precisa mudar.",
+    "en": "Six months later, fishing gets worse and Penguin's income falls **20%**, to ₳ 2,080. The plan has to change."
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "pergunta": {
+    "pt": "O que muda primeiro no plano?",
+    "en": "What changes first in the plan?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Usar a reserva para manter tudo como estava",
+      "en": "Use the fund to keep everything as it was"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "A reserva é para imprevistos, não para bancar um padrão que a renda nova não sustenta.",
+      "en": "The fund is for surprises, not for funding a lifestyle the new income can't sustain."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Refazer o orçamento: cortar desejos, pausar a meta e manter a reserva e as necessidades",
+      "en": "Redo the budget: cut wants, pause the goal and keep the fund and needs"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: o plano se adapta; a proteção fica.",
+      "en": "Right: the plan adapts; the protection stays."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Pegar crédito para não mexer em nada",
+      "en": "Take credit to avoid changing anything"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Crédito para cobrir uma renda menor vira bola de neve.",
+      "en": "Credit to cover lower income becomes a snowball."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "Volte ao mundo 01: o que se ajusta mais rápido quando o mês aperta?",
+    "en": "Go back to world 01: what adjusts fastest when the month gets tight?"
+   },
+   {
+    "pt": "E ao mundo 02: para que serve a reserva?",
+    "en": "And to world 02: what is the fund for?"
+   },
+   {
+    "pt": "Exemplo resolvido: desejos caem para uns ₳ 300, o curso pausa, a reserva continua; quando a renda voltar, a meta volta.",
+    "en": "Worked example: wants drop to about ₳ 300, the course pauses, the fund stays; when income recovers, the goal resumes."
+   }
+  ],
+  "regra": {
+   "pt": "Quando a renda muda, o plano muda: ajuste o orçamento, proteja a reserva, adie a meta.",
+   "en": "When income changes, the plan changes: adjust the budget, protect the fund, postpone the goal."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "nara",
+   "pergunta": {
+    "pt": "Qual destes NÃO faz parte de um plano financeiro de 12 meses completo?",
+    "en": "Which of these is NOT part of a complete 12-month financial plan?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Cenários e plano B",
+       "en": "Scenarios and a plan B"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Fazem parte.",
+       "en": "They're part of it."
+      }
+     },
+     {
+      "texto": {
+       "pt": "A promessa de um retorno garantido",
+       "en": "The promise of a guaranteed return"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: plano sério não conta com promessa.",
+       "en": "Right: a serious plan doesn't count on promises."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Fontes datadas das regras",
+       "en": "Dated sources for the rules"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Fazem parte.",
+       "en": "They're part of it."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Projeto final: um plano de 12 meses com orçamento que fecha, reserva para os imprevistos, meta com valor e prazo, cenários (planeje pelo pessimista), plano B se a renda cair e fontes datadas. Avalie pela rubrica: reconhecer, aplicar, transferir, avaliar. E revise quando a vida mudar.",
+  "en": "Final project: a 12-month plan with a budget that closes, a fund for surprises, a goal with an amount and deadline, scenarios (plan on the pessimistic one), a plan B if income falls and dated sources. Assess it with the rubric: recognise, apply, transfer, evaluate. And review it when life changes."
+ }
+}

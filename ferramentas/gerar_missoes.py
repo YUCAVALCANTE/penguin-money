@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Penguin.money · conteúdo das missões do MVP (mundos 01 a 04: Budget, Goals, Interest e Credit).
+"""Penguin.money · conteúdo das missões: os 14 mundos em quatro atos (01 a 04 aqui; 05 a 14 em missoes_ato2/3/4.py).
 
 Fonte única do conteúdo do jogo: este arquivo gera conteudo/mundos.json e conteudo/missoes/<id>.json.
     python3 ferramentas/gerar_missoes.py            # grava os arquivos
@@ -12,6 +12,7 @@ Formato de uma etapa (lido por js/jogo/motor.js):
     bancada    { tipo, ... } um dos laboratórios de js/jogo/bancadas.js (orcamento, meta, juros, credito, divida,
                classificar, tabela). "solucao" é usado só pelo teste de ponta a ponta.
     resposta   { tipo: 'meta' } (vale a meta do laboratório) | { tipo: 'escolha', opcoes } | { tipo: 'numero', valor, tol, erros }
+               | { tipo: 'explicar', pergunta, minimo, criterios, modelo }: texto livre conferido pela rubrica (desafios dos atos)
     esperarMeta  com laboratório de meta e resposta de escolha: a pergunta só aparece depois da meta
     pistas     degraus; o último é sempre um exemplo resolvido
     concluir   texto depois do acerto;  regra: frase para o caderno
@@ -26,37 +27,8 @@ RAIZ = Path(__file__).resolve().parent.parent
 DEST = RAIZ / "conteudo"
 
 
-def P(pt, en):
-    return {"pt": pt, "en": en}
-
-
-def op(pt, en, ok=False, fb_pt="", fb_en=""):
-    o = {"texto": P(pt, en), "ok": ok}
-    if fb_pt:
-        o["fb"] = P(fb_pt, fb_en)
-    return o
-
-
-def termo(t_pt, t_en, d_pt, d_en, dia_pt="", dia_en="", porto_pt="", porto_en=""):
-    tm = {"termo": P(t_pt, t_en), "def": P(d_pt, d_en)}
-    if dia_pt:
-        tm["dia"] = P(dia_pt, dia_en)
-    if porto_pt:
-        tm["porto"] = P(porto_pt, porto_en)
-    return tm
-
-
-def item(pt, en, certa, valor=None, fb_pt="", fb_en=""):
-    it = {"texto": P(pt, en), "certa": certa}
-    if valor is not None:
-        it["valor"] = valor
-    if fb_pt:
-        it["fb"] = P(fb_pt, fb_en)
-    return it
-
-
-def seo(slug, t_pt, t_en, d_pt, d_en):
-    return {"slug": slug, "titulo": P(t_pt, t_en), "descricao": P(d_pt, d_en)}
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from base_missoes import P, op, termo, item, seo  # noqa: E402
 
 
 # ===================================================================================================
@@ -957,6 +929,24 @@ minimo_cartao = {
             "concluir": P("Teste no laboratório anterior: com ₳ 160 ou menos por mês, a dívida não diminui nunca.", "Try it in the previous lab: at ₳ 160 or less a month, the debt never goes down."),
             "regra": P("Se o pagamento não passa dos juros do mês, a dívida nunca acaba.", "If the payment doesn't exceed the month's interest, the debt never ends."),
         },
+        {
+            "quem": "nara",
+            "pergunta": [P("**Desafio do Ato I.** Penguin recebeu um **aumento**: a renda líquida foi de ₳ 2.100 para **₳ 2.400**. No mesmo mês, a Loja Farol oferece uma TV \"imperdível\": **₳ 1.800 em 18 × ₳ 140, sem entrada**. Penguin ainda está juntando para o curso de mergulho e a reserva está pela metade.",
+                           "**Act I challenge.** Penguin got a **raise**: take-home pay went from ₳ 2,100 to **₳ 2,400**. The same month, the Lighthouse Store offers an \"unmissable\" TV: **₳ 1,800 in 18 × ₳ 140, no down payment**. Penguin is still saving for the diving course and the fund is half full.")],
+            "resposta": {"tipo": "explicar", "titulo": P("Desafio do Ato I: o aumento e a oferta", "Act I challenge: the raise and the offer"), "minimo": 140,
+                         "pergunta": P("O que Penguin faz com os ₳ 300 a mais e com a oferta da TV? Refaça o orçamento, diga quanto vai para a reserva e para a meta e avalie a oferta pelo **custo total**. **Explique o porquê** de cada escolha.",
+                                       "What does Penguin do with the extra ₳ 300 and with the TV offer? Redo the budget, say how much goes to the fund and the goal and assess the offer by its **total cost**. **Explain why** for each choice."),
+                         "criterios": [P("diz para onde vão os ₳ 300 a mais (reserva, meta, desejos) e por quê", "says where the extra ₳ 300 goes (fund, goal, wants) and why"),
+                                       P("calcula o custo total da TV parcelada e compara com o preço à vista", "works out the TV's total cost in instalments and compares it with the cash price"),
+                                       P("verifica se a parcela cabe no orçamento sem tirar a reserva", "checks whether the payment fits the budget without taking from the fund"),
+                                       P("chega a uma decisão e justifica", "reaches a decision and justifies it")],
+                         "modelo": P("Os ₳ 300 a mais não viram gasto automático: ₳ 150 completam a reserva mais rápido, ₳ 100 aceleram o curso e ₳ 50 vão para lazer, porque o orçamento não é proibir. A TV parcelada custa 18 × 140 = ₳ 2.520, ₳ 720 a mais que à vista (40%), e prende ₳ 140 por mês por um ano e meio, atrasando curso e reserva. Penguin recusa agora; se ainda quiser a TV, junta e compra à vista depois que a reserva estiver completa.",
+                                    "The extra ₳ 300 doesn't become automatic spending: ₳ 150 fills the fund faster, ₳ 100 speeds up the course and ₳ 50 goes to fun, because a budget isn't banning. The TV in instalments costs 18 × 140 = ₳ 2,520, ₳ 720 more than cash (40%), and locks ₳ 140 a month for a year and a half, delaying course and fund. Penguin says no for now; if he still wants the TV, he saves and pays cash once the fund is full.")},
+            "pistas": [P("Use o que viu nos mundos 01 a 04: orçamento, reserva, meta e custo total.", "Use what you saw in worlds 01 to 04: budget, fund, goal and total cost."),
+                       P("Custo total da TV: parcelas × valor. Compare com ₳ 1.800.", "The TV's total cost: payments × amount. Compare with ₳ 1,800."),
+                       P("Exemplo resolvido: \"₳ 150 para a reserva, ₳ 100 para o curso, ₳ 50 para lazer. TV: 18 × 140 = ₳ 2.520, ₳ 720 a mais; recuso por agora porque atrasaria a reserva.\"", "Worked example: \"₳ 150 to the fund, ₳ 100 to the course, ₳ 50 to fun. TV: 18 × 140 = ₳ 2,520, ₳ 720 more; I say no for now because it would delay the fund.\"")],
+            "regra": P("Aumento de renda: decida antes para onde vai. Oferta: custo total e se cabe sem tirar a reserva.", "A pay rise: decide in advance where it goes. An offer: total cost and whether it fits without taking from the fund."),
+        },
     ],
     "transferencia": {
         "quem": "teo",
@@ -996,6 +986,14 @@ MUNDOS = [
 ]
 MISSOES = [salario, mes_fecha, meta_data, imprevisto, juros_sobre_juros, tempo_trabalha, duas_ofertas, minimo_cartao]
 
+# Atos II, III e IV (mundos 05 a 14), cada um no seu módulo
+import missoes_ato2  # noqa: E402
+import missoes_ato3  # noqa: E402
+import missoes_ato4  # noqa: E402
+for _ato in (missoes_ato2, missoes_ato3, missoes_ato4):
+    MUNDOS += _ato.MUNDOS
+    MISSOES += _ato.MISSOES
+
 
 # Os 14 mundos (com a troca da decisão do hub: Credit 04, Inflation 05), para o mapa mostrar a jornada inteira.
 # Vêm da mesma fonte da ementa (ferramentas/conteudo.py).
@@ -1025,6 +1023,11 @@ def conferir_coerencia():
                 problemas.append(f"{onde}: a escolha precisa de exatamente uma certa")
             if et.get("bancada", {}).get("tipo") == "classificar" and any("valor" not in it and et["bancada"].get("somar") for it in et["bancada"]["itens"]):
                 problemas.append(f"{onde}: classificar com somar precisa de valor em todos os itens")
+            if r.get("tipo") == "explicar" and not (r.get("criterios") and r.get("modelo")):
+                problemas.append(f"{onde}: desafio de explicação precisa de critérios (rubrica) e resposta-modelo")
+            for chave in (et.get("bancada") or {}).get("solucao", {}):
+                if chave not in {"porMes", "paraReserva", "taxa", "periodos", "principal", "aporte", "pagamento", "renda"} | {c["id"] for c in (et["bancada"].get("categorias") or []) + (et["bancada"].get("ativos") or [])}:
+                    problemas.append(f"{onde}: solucao com controle desconhecido {chave}")
         if sum(1 for o in m["licao"]["confira"]["opcoes"] if o["ok"]) != 1:
             problemas.append(f"{m['id']}: a conferência da lição precisa de exatamente uma certa")
     return problemas

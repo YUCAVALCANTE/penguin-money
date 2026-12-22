@@ -1,0 +1,565 @@
+{
+ "id": "tres-potes",
+ "mundo": "08",
+ "quem": "nara",
+ "titulo": {
+  "pt": "Três potes",
+  "en": "Three pots"
+ },
+ "seo": {
+  "slug": "liquidez-seguranca-e-rendimento-onde-guardar-a-reserva",
+  "titulo": {
+   "pt": "Liquidez, segurança e rendimento: onde guardar a reserva de emergência",
+   "en": "Liquidity, safety and return: where to keep the emergency fund"
+  },
+  "descricao": {
+   "pt": "Entenda liquidez, segurança e rendimento, separe o dinheiro em reserva, metas e longo prazo e veja o custo de prender a reserva. Aula grátis de educação financeira.",
+   "en": "Understand liquidity, safety and return, split money into emergency fund, goals and long term and see the cost of locking up the fund. Free personal finance lesson."
+  }
+ },
+ "abertura": {
+  "pt": "Penguin tem dinheiro guardado em três lugares, misturado. Nara traz três potes de vidro para a mesa: **reserva**, **metas** e **longo prazo**. Cada dinheiro tem um trabalho, e cada trabalho pede um lugar diferente.",
+  "en": "Penguin has money saved in three places, all mixed up. Nara puts three glass pots on the table: **emergency fund**, **goals** and **long term**. Each money has a job, and each job needs a different place."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Todo lugar para guardar dinheiro equilibra três coisas: **liquidez** (tirar rápido sem perder), **segurança** (chance de receber de volta) e **rendimento**. Quase nunca dá para ter as três no máximo.",
+    "en": "Every place to keep money balances three things: **liquidity** (taking it out fast without losing), **safety** (the chance of getting it back) and **return**. You almost never get all three at the top."
+   },
+   {
+    "pt": "A pergunta certa não é \"onde rende mais?\", e sim \"**para que serve este dinheiro e quando vou precisar dele?**\". A reserva pede liquidez; o longo prazo aceita esperar em troca de rendimento.",
+    "en": "The right question isn't \"where does it earn most?\" but \"**what is this money for and when will I need it?**\". The emergency fund needs liquidity; the long term can wait in exchange for return."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Liquidez",
+     "en": "Liquidity"
+    },
+    "def": {
+     "pt": "Rapidez para transformar o investimento em dinheiro na mão, sem perder valor.",
+     "en": "How fast an investment turns into cash in hand, without losing value."
+    },
+    "dia": {
+     "pt": "Conta com resgate no mesmo dia: liquidez diária.",
+     "en": "An account with same-day withdrawal: daily liquidity."
+    },
+    "porto": {
+     "pt": "A Conta Cais da Cooperativa.",
+     "en": "The Cooperative's Cais Account."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Prazo de resgate",
+     "en": "Withdrawal term"
+    },
+    "def": {
+     "pt": "Quando o dinheiro pode ser tirado: a qualquer dia, ou só no vencimento.",
+     "en": "When the money can be taken out: any day, or only at maturity."
+    },
+    "dia": {
+     "pt": "Depósito que só paga os juros se ficar 24 meses.",
+     "en": "A deposit that only pays interest if left for 24 months."
+    },
+    "porto": {
+     "pt": "O Depósito a Prazo Maré.",
+     "en": "The Maré Term Deposit."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Segurança",
+     "en": "Safety"
+    },
+    "def": {
+     "pt": "A chance de receber o dinheiro de volta. Depende de quem guarda e das garantias.",
+     "en": "The chance of getting the money back. It depends on who holds it and on guarantees."
+    },
+    "dia": {
+     "pt": "Depósito coberto por garantia oficial até um limite.",
+     "en": "A deposit covered by an official guarantee up to a limit."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Téo guarda a reserva num depósito que rende mais, mas só libera o dinheiro depois de 12 meses. No mês 4, a geladeira quebra.",
+    "en": "Téo keeps his fund in a deposit that earns more, but only releases the money after 12 months. In month 4, the fridge breaks."
+   },
+   "passos": [
+    {
+     "pt": "O dinheiro existe, mas está **preso**. Téo usa o cartão no rotativo.",
+     "en": "The money exists, but it's **locked**. Téo uses the card's revolving credit."
+    },
+    {
+     "pt": "Os juros do cartão (12% ao mês) comem em semanas o que o depósito rendeu a mais em um ano.",
+     "en": "The card interest (12% a month) eats in weeks what the deposit earned extra in a year."
+    }
+   ],
+   "conclusao": {
+    "pt": "Reserva presa não é reserva. Para ela, liquidez vale mais que rendimento.",
+    "en": "A locked fund isn't a fund. For it, liquidity matters more than return."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Para a reserva de emergência, o mais importante é…",
+    "en": "For the emergency fund, the most important thing is…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "o maior rendimento possível",
+      "en": "the highest possible return"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Rendimento alto costuma vir com prazo ou risco. Emergência não espera.",
+      "en": "High return usually comes with a term or risk. Emergencies don't wait."
+     }
+    },
+    {
+     "texto": {
+      "pt": "liquidez e segurança",
+      "en": "liquidity and safety"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: estar lá, inteira, no dia do imprevisto.",
+      "en": "Right: being there, whole, on the day of the surprise."
+     }
+    },
+    {
+     "texto": {
+      "pt": "um prazo longo",
+      "en": "a long term"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Prazo longo prende o dinheiro.",
+      "en": "A long term locks the money."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Cada dinheiro de Penguin num pote. Pense no trabalho de cada um e em quando ele vai ser usado.",
+     "en": "Each of Penguin's money in a pot. Think of each one's job and when it will be used."
+    }
+   ],
+   "bancada": {
+    "tipo": "classificar",
+    "titulo": {
+     "pt": "Que pote?",
+     "en": "Which pot?"
+    },
+    "categorias": [
+     {
+      "id": "reserva",
+      "texto": {
+       "pt": "Reserva: resgate no mesmo dia",
+       "en": "Emergency fund: same-day access"
+      }
+     },
+     {
+      "id": "meta",
+      "texto": {
+       "pt": "Meta com data: vence perto da data",
+       "en": "Goal with a date: matures near the date"
+      }
+     },
+     {
+      "id": "longo",
+      "texto": {
+       "pt": "Longo prazo: pode esperar anos",
+       "en": "Long term: can wait years"
+      }
+     }
+    ],
+    "itens": [
+     {
+      "texto": {
+       "pt": "Reserva de emergência (3 meses de gastos essenciais)",
+       "en": "Emergency fund (3 months of essential costs)"
+      },
+      "certa": "reserva"
+     },
+     {
+      "texto": {
+       "pt": "Motor de barco, para daqui a 3 anos",
+       "en": "Boat engine, 3 years from now"
+      },
+      "certa": "meta",
+      "fb": {
+       "pt": "Tem data: o vencimento deve chegar perto dela.",
+       "en": "It has a date: maturity should arrive near it."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Aposentadoria, daqui a 35 anos",
+       "en": "Retirement, 35 years from now"
+      },
+      "certa": "longo"
+     },
+     {
+      "texto": {
+       "pt": "Dinheiro para o conserto do casco, se der problema",
+       "en": "Money for the hull repair, if something goes wrong"
+      },
+      "certa": "reserva",
+      "fb": {
+       "pt": "Conserto inesperado é imprevisto: reserva.",
+       "en": "An unexpected repair is a surprise: emergency fund."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Viagem de férias marcada para daqui a 10 meses",
+       "en": "Holiday trip booked 10 months from now"
+      },
+      "certa": "meta"
+     },
+     {
+      "texto": {
+       "pt": "Dinheiro que só vai ser usado daqui a 20 anos",
+       "en": "Money that won't be used for 20 years"
+      },
+      "certa": "longo"
+     }
+    ],
+    "instrucao": {
+     "pt": "Coloque cada dinheiro no pote certo e confira.",
+     "en": "Put each money in the right pot, then check."
+    }
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "Pergunte para cada um: quando vou precisar? Pode ser amanhã?",
+     "en": "Ask of each: when will I need it? Could it be tomorrow?"
+    },
+    {
+     "pt": "Imprevisto = reserva. Data marcada = meta. Muitos anos = longo prazo.",
+     "en": "Surprise = fund. Set date = goal. Many years = long term."
+    },
+    {
+     "pt": "Exemplo resolvido: reserva = emergência e conserto. Meta = motor e viagem. Longo prazo = aposentadoria e os 20 anos.",
+     "en": "Worked example: fund = emergency and repair. Goal = engine and trip. Long term = retirement and the 20 years."
+    }
+   ],
+   "regra": {
+    "pt": "Cada dinheiro tem um trabalho; o prazo de uso decide o lugar.",
+    "en": "Each money has a job; when it'll be used decides the place."
+   }
+  },
+  {
+   "quem": "penguin",
+   "pergunta": [
+    {
+     "pt": "Tenho **₳ 3.000** de reserva. A Conta Cais rende **0,7% ao mês** e libera no mesmo dia. O Depósito a Prazo Maré rende **0,9% ao mês**, mas só libera em **24 meses**.",
+     "en": "I have **₳ 3,000** in my fund. The Cais Account earns **0.7% a month** and releases the same day. The Maré Term Deposit earns **0.9% a month**, but only releases in **24 months**."
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Em 24 meses, quanto a Maré rende a mais que a Conta Cais?",
+     "en": "In 24 months, how much more does Maré earn than the Cais Account?"
+    },
+    "opcoes": [
+     {
+      "pt": "uns ₳ 170",
+      "en": "about ₳ 170"
+     },
+     {
+      "pt": "uns ₳ 700",
+      "en": "about ₳ 700"
+     },
+     {
+      "pt": "uns ₳ 1.500",
+      "en": "about ₳ 1,500"
+     }
+    ],
+    "certa": 0,
+    "explica": {
+     "pt": "₳ 3.720 contra ₳ 3.547: uns ₳ 173 em dois anos. É o preço de deixar a reserva livre.",
+     "en": "₳ 3,720 against ₳ 3,547: about ₳ 173 over two years. That's the price of keeping the fund free."
+    }
+   },
+   "bancada": {
+    "tipo": "juros",
+    "titulo": {
+     "pt": "Conta Cais × Depósito Maré",
+     "en": "Cais Account × Maré Deposit"
+    },
+    "unidade": "mes",
+    "taxa": 0.007,
+    "periodos": 24,
+    "principal": 3000,
+    "controles": [],
+    "series": [
+     {
+      "nome": {
+       "pt": "Conta Cais (liquidez diária)",
+       "en": "Cais Account (daily liquidity)"
+      },
+      "tipo": "composto"
+     },
+     {
+      "nome": {
+       "pt": "Depósito Maré (só em 24 meses)",
+       "en": "Maré Deposit (only in 24 months)"
+      },
+      "tipo": "composto",
+      "taxa": 0.009
+     }
+    ],
+    "instrucao": {
+     "pt": "Compare as duas linhas e o painel.",
+     "en": "Compare the two lines and the panel."
+    }
+   },
+   "resposta": {
+    "tipo": "numero",
+    "pergunta": {
+     "pt": "Quanto a Maré rende a mais em 24 meses? (em ₳, com centavos)",
+     "en": "How much more does Maré earn in 24 months? (in ₳, with cents)"
+    },
+    "valor": 172.98,
+    "tol": 0.6,
+    "unidade": {
+     "pt": "₳",
+     "en": "₳"
+    },
+    "casas": 2,
+    "erros": [
+     {
+      "valor": 144,
+      "tol": 1,
+      "fb": {
+       "pt": "Esse é o cálculo com juros simples (0,2% × 3.000 × 24). Use os saldos finais do painel.",
+       "en": "That's the simple-interest sum (0.2% × 3,000 × 24). Use the final balances in the panel."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "O painel mostra o saldo final das duas séries.",
+     "en": "The panel shows the final balance of both series."
+    },
+    {
+     "pt": "Diferença = saldo da Maré − saldo da Conta Cais.",
+     "en": "Difference = Maré balance − Cais Account balance."
+    },
+    {
+     "pt": "Exemplo resolvido: 3.719,71 − 3.546,73 = ₳ 172,98.",
+     "en": "Worked example: 3,719.71 − 3,546.73 = ₳ 172.98."
+    }
+   ],
+   "regra": {
+    "pt": "Liquidez tem preço: um rendimento um pouco menor. Compare esse preço com o custo de ficar sem a reserva.",
+    "en": "Liquidity has a price: a slightly lower return. Compare that price with the cost of being without the fund."
+   }
+  },
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Lembra do exemplo de Téo? Um imprevisto de ₳ 1.000 pago no rotativo a 12% ao mês custa ₳ 120 de juros **num mês só**.",
+     "en": "Remember Téo's example? A ₳ 1,000 surprise paid on revolving credit at 12% a month costs ₳ 120 of interest **in a single month**."
+    }
+   ],
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Onde Penguin deve deixar a reserva de ₳ 3.000?",
+     "en": "Where should Penguin keep the ₳ 3,000 fund?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "No Depósito Maré: rende ₳ 173 a mais",
+       "en": "In the Maré Deposit: it earns ₳ 173 more"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Os ₳ 173 a mais somem com um mês de rotativo se a reserva estiver presa.",
+       "en": "The extra ₳ 173 vanish with one month of revolving credit if the fund is locked."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Na Conta Cais: rende um pouco menos, mas está lá no dia do imprevisto",
+       "en": "In the Cais Account: it earns a bit less, but it's there on the day of the surprise"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: a reserva precisa de liquidez. O Depósito Maré pode servir para uma meta com data.",
+       "en": "Right: the fund needs liquidity. The Maré Deposit can serve a goal with a date."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Metade em cada, para ter os dois",
+       "en": "Half in each, to have both"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Metade presa é metade da reserva que não aparece na emergência.",
+       "en": "Half locked is half the fund missing in an emergency."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Para que serve a reserva?",
+     "en": "What is the fund for?"
+    },
+    {
+     "pt": "Compare os ₳ 173 de dois anos com os ₳ 120 de um mês de rotativo.",
+     "en": "Compare ₳ 173 over two years with ₳ 120 for one month of revolving credit."
+    },
+    {
+     "pt": "Exemplo resolvido: reserva na Conta Cais (liquidez); o motor de barco, com data, pode ir para um depósito que vença perto da compra.",
+     "en": "Worked example: fund in the Cais Account (liquidity); the boat engine, with a date, can go into a deposit that matures near the purchase."
+    }
+   ],
+   "regra": {
+    "pt": "Reserva: liquidez e segurança antes de rendimento.",
+    "en": "Emergency fund: liquidity and safety before return."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "teo",
+  "pergunta": [
+   {
+    "pt": "Coloquei ₳ 2.000 num depósito que só paga juros se eu deixar **12 meses**; se tirar antes, recebo só o que pus. No **mês 5**, o motor do barco pifou e o conserto custa ₳ 1.500.",
+    "en": "I put ₳ 2,000 in a deposit that only pays interest if I leave it **12 months**; if I take it out early, I get back only what I put in. In **month 5**, the boat engine died and the repair costs ₳ 1,500."
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "pergunta": {
+    "pt": "O que esse caso mostra?",
+    "en": "What does this case show?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Que Téo deveria ter procurado o maior rendimento",
+      "en": "That Téo should have looked for the highest return"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Rendimento maior costuma vir com mais prazo, o problema dele.",
+      "en": "Higher return usually comes with a longer term, his problem."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Que dinheiro para imprevistos não pode ficar preso: Téo perde os juros ou cai no crédito caro",
+      "en": "That money for surprises can't be locked: Téo loses the interest or falls into expensive credit"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: liquidez é o trabalho da reserva.",
+      "en": "Right: liquidity is the fund's job."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Que depósitos a prazo são golpe",
+      "en": "That term deposits are scams"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Não são: servem bem para dinheiro com data, não para imprevistos.",
+      "en": "They're not: they suit money with a date, not surprises."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "Que pote era esse dinheiro?",
+    "en": "Which pot was this money?"
+   },
+   {
+    "pt": "Quais são as duas saídas de Téo no mês 5, e quanto custa cada uma?",
+    "en": "What are Téo's two ways out in month 5, and what does each cost?"
+   },
+   {
+    "pt": "Exemplo resolvido: tirar antes = perder os juros; não tirar = pagar o conserto no crédito caro. Faltou liquidez.",
+    "en": "Worked example: take it early = lose the interest; don't = pay the repair with expensive credit. Liquidity was missing."
+   }
+  ],
+  "regra": {
+   "pt": "Prazo de resgate tem que combinar com o prazo de uso do dinheiro.",
+   "en": "The withdrawal term must match when the money will be used."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "nara",
+   "pergunta": {
+    "pt": "Liquidez é…",
+    "en": "Liquidity is…"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "quanto um investimento rende",
+       "en": "how much an investment earns"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Isso é rendimento.",
+       "en": "That's return."
+      }
+     },
+     {
+      "texto": {
+       "pt": "a rapidez para virar dinheiro na mão sem perder valor",
+       "en": "how fast it turns into cash without losing value"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso.",
+       "en": "Right."
+      }
+     },
+     {
+      "texto": {
+       "pt": "a garantia de receber de volta",
+       "en": "the guarantee of getting it back"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Isso é segurança.",
+       "en": "That's safety."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Liquidez, segurança e rendimento quase nunca vêm todos no máximo. Separe o dinheiro pelo trabalho: reserva (liquidez e segurança), metas com data (vencimento perto da data) e longo prazo (aceita esperar). Prazo de resgate tem que combinar com o prazo de uso.",
+  "en": "Liquidity, safety and return almost never all come at the top. Split money by job: emergency fund (liquidity and safety), goals with a date (maturity near the date) and long term (can wait). The withdrawal term must match when the money will be used."
+ }
+}

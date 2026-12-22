@@ -1,0 +1,561 @@
+{
+ "id": "o-plano-resiste",
+ "mundo": "13",
+ "quem": "nara",
+ "titulo": {
+  "pt": "O plano resiste?",
+  "en": "Does the plan hold up?"
+ },
+ "seo": {
+  "slug": "testar-o-plano-de-aposentadoria-cenarios-e-longevidade",
+  "titulo": {
+   "pt": "Testar o plano de aposentadoria: cenários, longevidade e revisão (aula grátis)",
+   "en": "Stress-test a retirement plan: scenarios, longevity and review (free lesson)"
+  },
+  "descricao": {
+   "pt": "Teste um plano de aposentadoria contra rendimentos menores e uma vida mais longa, e saiba quando revisar o plano. Aula grátis de educação financeira, com simulador.",
+   "en": "Test a retirement plan against lower returns and a longer life, and learn when to review the plan. Free personal finance lesson, with a simulator."
+  }
+ },
+ "abertura": {
+  "pt": "O plano de Penguin parece perfeito no papel: ₳ 4.000 por ano, 5% real, ₳ 360 mil em 35 anos. Nara puxa uma régua: **\"e se o mar não ajudar?\"**. Um bom plano precisa aguentar cenários piores.",
+  "en": "Penguin's plan looks perfect on paper: ₳ 4,000 a year, 5% real, ₳ 360k in 35 years. Nara pulls out a ruler: **\"and if the sea doesn't help?\"**. A good plan has to survive worse scenarios."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Planos de longo prazo dependem de suposições: rendimento, inflação, quanto tempo a pessoa vai viver. Testar o plano em **cenários** (pessimista, base, otimista) mostra o quanto ele é frágil.",
+    "en": "Long-term plans depend on assumptions: return, inflation, how long the person will live. Testing the plan under **scenarios** (pessimistic, base, optimistic) shows how fragile it is."
+   },
+   {
+    "pt": "Um plano não é feito uma vez só: ele é **revisado** quando a vida muda (renda, família, regras). Mas não a cada notícia: reagir a cada queda do mercado costuma piorar o resultado.",
+    "en": "A plan isn't made once: it's **reviewed** when life changes (income, family, rules). But not at every headline: reacting to every market drop usually makes the result worse."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Cenário",
+     "en": "Scenario"
+    },
+    "def": {
+     "pt": "Uma versão do futuro com suposições diferentes: pessimista, base ou otimista.",
+     "en": "A version of the future with different assumptions: pessimistic, base or optimistic."
+    },
+    "dia": {
+     "pt": "Rendimento real de 3%, 5% ou 7% ao ano.",
+     "en": "A real return of 3%, 5% or 7% a year."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Longevidade",
+     "en": "Longevity"
+    },
+    "def": {
+     "pt": "Quanto tempo a pessoa vive depois de se aposentar. Viver mais é bom, e pede dinheiro por mais tempo.",
+     "en": "How long a person lives after retiring. Living longer is good, and it needs money for longer."
+    },
+    "dia": {
+     "pt": "Aposentar aos 65 e viver até os 95: 30 anos de retirada.",
+     "en": "Retire at 65 and live to 95: 30 years of withdrawals."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Revisão do plano",
+     "en": "Plan review"
+    },
+    "def": {
+     "pt": "Refazer as contas quando algo importante muda: renda, família, regras, metas.",
+     "en": "Redoing the sums when something important changes: income, family, rules, goals."
+    },
+    "dia": {
+     "pt": "Uma vez por ano, e em toda mudança grande de vida.",
+     "en": "Once a year, and at every big life change."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Um plano conta com 6% ao ano e chega a ₳ 200.000. Num cenário de 4%, chega a ₳ 140.000.",
+    "en": "A plan counts on 6% a year and reaches ₳ 200,000. In a 4% scenario, it reaches ₳ 140,000."
+   },
+   "passos": [
+    {
+     "pt": "Diferença: ₳ 60.000, **30% a menos**.",
+     "en": "Difference: ₳ 60,000, **30% less**."
+    },
+    {
+     "pt": "Para se proteger: aportar um pouco mais, trabalhar um pouco mais ou aceitar uma renda menor, decidido com antecedência.",
+     "en": "To protect yourself: deposit a little more, work a little longer or accept a lower income, decided in advance."
+    }
+   ],
+   "conclusao": {
+    "pt": "Plano robusto é o que ainda funciona, de algum jeito, no cenário pessimista.",
+    "en": "A robust plan is one that still works, somehow, in the pessimistic scenario."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "O mercado caiu 10% numa semana. Para um plano de aposentadoria de 30 anos, o mais sensato é…",
+    "en": "The market fell 10% in a week. For a 30-year retirement plan, the most sensible thing is…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Vender tudo antes que caia mais",
+      "en": "Sell everything before it falls further"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Vender na baixa transforma queda temporária em perda real.",
+      "en": "Selling at the bottom turns a temporary drop into a real loss."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Manter o plano; revisar só se algo da vida mudou",
+      "en": "Keep the plan; review only if something in life changed"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: quedas fazem parte do cenário de longo prazo.",
+      "en": "Right: drops are part of the long-term scenario."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Parar de aportar até subir",
+      "en": "Stop depositing until it rises"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Parar os aportes atrasa o plano justo quando os preços estão baixos.",
+      "en": "Stopping deposits delays the plan just when prices are low."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "O mesmo aporte de **₳ 4.000 por ano** por **35 anos**, em três cenários de rendimento real: **3%**, **5%** e **7%** ao ano.",
+     "en": "The same **₳ 4,000 a year** deposit for **35 years**, under three real-return scenarios: **3%**, **5%** and **7%** a year."
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "No cenário pessimista (3%), o montante fica…",
+     "en": "In the pessimistic scenario (3%), the pot ends up…"
+    },
+    "opcoes": [
+     {
+      "pt": "perto dos ₳ 360 mil",
+      "en": "close to ₳ 360k"
+     },
+     {
+      "pt": "uns 2/3 da meta",
+      "en": "about 2/3 of the target"
+     },
+     {
+      "pt": "quase zero",
+      "en": "almost zero"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "₳ 241.848: dois terços da meta. Não é desastre, mas pede um plano B decidido antes.",
+     "en": "₳ 241,848: two thirds of the target. Not a disaster, but it calls for a plan B decided in advance."
+    }
+   },
+   "bancada": {
+    "tipo": "juros",
+    "titulo": {
+     "pt": "O plano em três cenários",
+     "en": "The plan under three scenarios"
+    },
+    "taxa": 0.03,
+    "periodos": 35,
+    "principal": 0,
+    "aporte": 4000,
+    "controles": [],
+    "series": [
+     {
+      "nome": {
+       "pt": "Pessimista (3% real)",
+       "en": "Pessimistic (3% real)"
+      },
+      "tipo": "composto"
+     },
+     {
+      "nome": {
+       "pt": "Base (5% real)",
+       "en": "Base (5% real)"
+      },
+      "tipo": "composto",
+      "taxa": 0.05
+     },
+     {
+      "nome": {
+       "pt": "Otimista (7% real)",
+       "en": "Optimistic (7% real)"
+      },
+      "tipo": "composto",
+      "taxa": 0.07
+     }
+    ],
+    "instrucao": {
+     "pt": "Compare as três linhas com a meta de ₳ 360.000.",
+     "en": "Compare the three lines with the ₳ 360,000 target."
+    }
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Quanto falta para a meta no cenário pessimista?",
+     "en": "How far short of the target is the pessimistic scenario?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Uns ₳ 118 mil",
+       "en": "About ₳ 118k"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "360.000 − 241.848 ≈ 118.152.",
+       "en": "360,000 − 241,848 ≈ 118,152."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Nada: o plano é o mesmo",
+       "en": "Nothing: the plan is the same"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "O plano é o mesmo, o mar não.",
+       "en": "The plan is the same, the sea isn't."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Uns ₳ 193 mil",
+       "en": "About ₳ 193k"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Essa é a sobra do otimista (552.948 − 360.000).",
+       "en": "That's the optimistic scenario's surplus (552,948 − 360,000)."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "O painel mostra o saldo final de cada cenário.",
+     "en": "The panel shows each scenario's final balance."
+    },
+    {
+     "pt": "Meta − saldo do pessimista.",
+     "en": "Target − pessimistic balance."
+    },
+    {
+     "pt": "Exemplo resolvido: 360.000 − 241.848 = ₳ 118.152 a menos.",
+     "en": "Worked example: 360,000 − 241,848 = ₳ 118,152 short."
+    }
+   ],
+   "concluir": {
+    "pt": "Uma saída para o pessimista: subir o aporte quando a renda subir, ou trabalhar alguns anos a mais.",
+    "en": "One way out of the pessimistic case: raise the deposit when income rises, or work a few more years."
+   },
+   "regra": {
+    "pt": "Teste o plano no cenário pessimista e decida o plano B antes de precisar.",
+    "en": "Test the plan in the pessimistic scenario and decide plan B before you need it."
+   }
+  },
+  {
+   "quem": "penguin",
+   "pergunta": [
+    {
+     "pt": "E se o dinheiro **não render nada** depois que eu me aposentar? Tenho ₳ 360.000 e tiro **₳ 14.400 por ano**.",
+     "en": "And if the money **earns nothing** after I retire? I have ₳ 360,000 and take **₳ 14,400 a year**."
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "pergunta": {
+     "pt": "Por quantos anos o dinheiro dura, sem rendimento nenhum?",
+     "en": "For how many years does the money last, with no return at all?"
+    },
+    "valor": 25,
+    "tol": 0,
+    "unidade": {
+     "pt": "anos",
+     "en": "years"
+    },
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 250,
+      "fb": {
+       "pt": "Confira a divisão: 360.000 ÷ 14.400.",
+       "en": "Check the division: 360,000 ÷ 14,400."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Sem rendimento, é só dividir o montante pela retirada por ano.",
+     "en": "With no return, just divide the pot by the yearly withdrawal."
+    },
+    {
+     "pt": "360.000 ÷ 14.400 = ?",
+     "en": "360,000 ÷ 14,400 = ?"
+    },
+    {
+     "pt": "Exemplo resolvido: 25 anos. Aposentando aos 65, dura até os 90 mesmo sem render; com rendimento real de 4%, dura bem mais.",
+     "en": "Worked example: 25 years. Retiring at 65, it lasts until 90 even with no return; with a 4% real return, it lasts much longer."
+    }
+   ],
+   "regra": {
+    "pt": "Teste a longevidade: quantos anos o montante dura se render pouco ou nada?",
+    "en": "Test longevity: how many years does the pot last if it earns little or nothing?"
+   }
+  },
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Quando Penguin deve refazer as contas do plano? Separe.",
+     "en": "When should Penguin redo the plan's sums? Sort them."
+    }
+   ],
+   "bancada": {
+    "tipo": "classificar",
+    "titulo": {
+     "pt": "Revisar ou manter o curso?",
+     "en": "Review or stay the course?"
+    },
+    "categorias": [
+     {
+      "id": "revisar",
+      "texto": {
+       "pt": "Revisar o plano",
+       "en": "Review the plan"
+      }
+     },
+     {
+      "id": "manter",
+      "texto": {
+       "pt": "Manter o curso",
+       "en": "Stay the course"
+      }
+     }
+    ],
+    "itens": [
+     {
+      "texto": {
+       "pt": "Penguin trocou de emprego e a renda subiu 30%",
+       "en": "Penguin changed jobs and income rose 30%"
+      },
+      "certa": "revisar"
+     },
+     {
+      "texto": {
+       "pt": "O mercado caiu 6% numa semana",
+       "en": "The market fell 6% in a week"
+      },
+      "certa": "manter",
+      "fb": {
+       "pt": "Quedas de curto prazo fazem parte do cenário de 35 anos.",
+       "en": "Short-term drops are part of the 35-year scenario."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Nasceu um filhote na família",
+       "en": "A chick was born into the family"
+      },
+      "certa": "revisar"
+     },
+     {
+      "texto": {
+       "pt": "Mudou a regra da previdência pública do porto",
+       "en": "The harbour's public pension rule changed"
+      },
+      "certa": "revisar",
+      "fb": {
+       "pt": "A parte pública mudou: a diferença a juntar também.",
+       "en": "The public part changed: so did the gap to build up."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Um vídeo diz que \"agora é hora de vender tudo\"",
+       "en": "A video says \"now's the time to sell everything\""
+      },
+      "certa": "manter"
+     },
+     {
+      "texto": {
+       "pt": "A revisão anual de janeiro",
+       "en": "The yearly January review"
+      },
+      "certa": "revisar"
+     }
+    ],
+    "instrucao": {
+     "pt": "Separe e confira.",
+     "en": "Sort them, then check."
+    }
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "Revisar quando muda algo da vida ou das regras; manter quando é barulho de curto prazo.",
+     "en": "Review when something in life or the rules changes; stay the course when it's short-term noise."
+    },
+    {
+     "pt": "Uma revisão por ano, marcada no calendário, também conta.",
+     "en": "A yearly review, set in the calendar, counts too."
+    },
+    {
+     "pt": "Exemplo resolvido: revisar = emprego novo, filhote, regra da previdência, revisão anual. Manter = queda de uma semana e vídeo alarmista.",
+     "en": "Worked example: review = new job, chick, pension rule, yearly review. Stay = a one-week drop and an alarmist video."
+    }
+   ],
+   "regra": {
+    "pt": "Revise o plano quando a vida ou as regras mudarem, e uma vez por ano; não a cada notícia.",
+    "en": "Review the plan when life or the rules change, and once a year; not at every headline."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "teo",
+  "pergunta": [
+   {
+    "pt": "Eu sou autônomo e nunca contribuí para a previdência pública do porto. Achava que \"isso é só para quem tem patrão\".",
+    "en": "I'm self-employed and have never paid into the harbour's public pension. I thought \"that's only for people with a boss\"."
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "pergunta": {
+    "pt": "O que muda no plano de aposentadoria de Téo?",
+    "en": "What changes in Téo's retirement plan?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Nada: ele recebe a pública igual a todos",
+      "en": "Nothing: he gets the public pension like everyone"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "A pública depende de contribuição.",
+      "en": "The public pension depends on contributions."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Sem contribuir, a parte pública some: ele precisa contribuir por conta própria ou juntar muito mais",
+      "en": "Without contributing, the public part disappears: he must contribute himself or build up much more"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: sem os ₳ 1.500 da pública, a diferença a juntar cresce muito.",
+      "en": "Right: without the ₳ 1,500 from the public pension, the gap to build grows a lot."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Ele não precisa de plano: autônomo trabalha para sempre",
+      "en": "He needs no plan: self-employed people work forever"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "A idade e a saúde chegam para todos.",
+      "en": "Age and health come for everyone."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "Lembre o exemplo da lição: Téo contava com ₳ 1.500 da pública.",
+    "en": "Remember the lesson example: Téo counted on ₳ 1,500 from the public pension."
+   },
+   {
+    "pt": "Sem essa parte, quanto falta por ano?",
+    "en": "Without that part, how much is missing a year?"
+   },
+   {
+    "pt": "Exemplo resolvido: falta ₳ 2.500 por mês em vez de ₳ 1.000; o montante vai de ₳ 300 mil para ₳ 750 mil. Contribuir como autônomo protege o plano.",
+    "en": "Worked example: ₳ 2,500 a month missing instead of ₳ 1,000; the pot goes from ₳ 300k to ₳ 750k. Contributing as self-employed protects the plan."
+   }
+  ],
+  "regra": {
+   "pt": "Autônomo também precisa da previdência pública: contribuir por conta própria diminui muito o que falta juntar.",
+   "en": "Self-employed people need the public pension too: contributing themselves greatly reduces the gap to build."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "penguin",
+   "pergunta": {
+    "pt": "Um plano robusto é aquele que…",
+    "en": "A robust plan is one that…"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "funciona só no cenário otimista",
+       "en": "works only in the optimistic scenario"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Esse é frágil.",
+       "en": "That's fragile."
+      }
+     },
+     {
+      "texto": {
+       "pt": "ainda funciona, de algum jeito, no cenário pessimista",
+       "en": "still works, somehow, in the pessimistic scenario"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso.",
+       "en": "Right."
+      }
+     },
+     {
+      "texto": {
+       "pt": "nunca é revisado",
+       "en": "is never reviewed"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Plano bom é revisado quando a vida muda.",
+       "en": "A good plan is reviewed when life changes."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Teste o plano em cenários (pessimista, base, otimista) e decida o plano B antes. Teste a longevidade: quantos anos o montante dura rendendo pouco. Revise quando a vida ou as regras mudarem, e uma vez por ano, não a cada notícia. Sem contribuição, a previdência pública não vem.",
+  "en": "Test the plan under scenarios (pessimistic, base, optimistic) and decide plan B in advance. Test longevity: how many years the pot lasts earning little. Review when life or the rules change, and once a year, not at every headline. Without contributions, the public pension doesn't come."
+ }
+}

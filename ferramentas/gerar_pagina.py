@@ -31,7 +31,7 @@ DESC_EMENTA = ("Curso de educação financeira grátis e do zero, jogando: orça
                "inflação, dívidas e investimentos. 14 mundos.")
 OG_ALT = "O pinguim Penguin, de cachecol âmbar, no cais de Porto Austral, com o nome Penguin.money."
 
-MVP = {"01", "02", "03", "04"}
+MVP = {f"{n:02d}" for n in range(1, 15)}  # todos os 14 mundos jogáveis desde 22/12
 
 
 def e(s):
@@ -176,7 +176,7 @@ def aulas_html():
             en = seo["titulo"]["en"].split(":")[0]
             itens.append(f'          <li><span class="aula-no">{m["numero"]}</span> <a href="../aulas/{seo["slug"]}/">{T(pt, en)}</a></li>')
     return ('      <div class="aulas-abertas">\n'
-            f'        <h3>{T("Aulas abertas dos mundos 01 a 04", "Open lessons from worlds 01 to 04")}</h3>\n'
+            f'        <h3>{T("Aulas abertas dos 14 mundos", "Open lessons from all 14 worlds")}</h3>\n'
             f'        <p>{T("Cada aula explica a ideia com um exemplo de Porto Austral e leva direto para a missão jogável.", "Each lesson explains the idea with a Porto Austral example and takes you straight to the playable mission.")}</p>\n'
             '        <ul>\n' + "\n".join(itens) + '\n        </ul>\n      </div>')
 
@@ -253,7 +253,7 @@ def pagina_ementa():
         <p class="sobretitulo"><span>Code Fauna · Nº 33</span> {T("Educação financeira", "Personal finance")}</p>
         <h1 id="titulo"><span class="marca">Penguin<em>.money</em></span> {T("Curso de educação financeira grátis, do zero", "A free personal finance course, from zero", "span", "h1-busca")}</h1>
         {T("Em Porto Austral, o pinguim Penguin acabou de chegar para trabalhar no estaleiro do cais. Com ele, você vive cada etapa da vida financeira: o primeiro salário, o orçamento que precisa fechar, a meta com prazo, o imprevisto, os juros que trabalham a favor ou contra, e o crédito que parece barato. Você prevê antes de ver, mexe nos números e explica a escolha.", "In Porto Austral, Penguin the penguin has just arrived to work at the dockyard. With him, you live each stage of financial life: the first paycheck, the budget that has to balance, the goal with a deadline, the surprise expense, interest working for or against you, and credit that looks cheap. You predict before you see, play with the numbers and explain your choice.", "p", "lead")}
-        <p class="acoes"><a class="cta" href="../">{T("Jogar os mundos 01 a 04", "Play worlds 01 to 04")} <span aria-hidden="true">→</span></a> <a class="cta fantasma" href="#mundos">{T("Ver os 14 mundos", "See the 14 worlds")}</a></p>
+        <p class="acoes"><a class="cta" href="../">{T("Começar a jornada", "Start the journey")} <span aria-hidden="true">→</span></a> <a class="cta fantasma" href="#mundos">{T("Ver os 14 mundos", "See the 14 worlds")}</a></p>
         {T("Moeda (austral, ₳) e empresas fictícias. O jogo ensina a decidir; não recomenda produtos nem dá aconselhamento financeiro pessoal.", "Fictional currency (austral, ₳) and companies. The game teaches you to decide; it doesn't recommend products or give personal financial advice.", "p", "aviso")}
       </div>
       <figure class="heroi-arte">
@@ -273,7 +273,7 @@ def pagina_ementa():
     <ul class="wrap">
       <li><strong>14</strong>{T("mundos", "worlds")}</li>
       <li><strong>4</strong>{T("atos", "acts")}</li>
-      <li><strong>8</strong>{T("missões jogáveis já", "playable missions now")}</li>
+      <li><strong>28</strong>{T("missões jogáveis", "playable missions")}</li>
       <li><strong>₳ 0</strong>{T("de custo, para sempre", "cost, forever")}</li>
     </ul>
   </section>
@@ -282,7 +282,7 @@ def pagina_ementa():
     <div class="wrap">
       <p class="rotulo">{T("Ementa", "Syllabus")}</p>
       <h2 id="ementa-tit">{T("Catorze mundos em quatro atos", "Fourteen worlds in four acts")}</h2>
-      {T("Do primeiro salário ao plano de vida. Cada mundo termina com uma situação nova, de outra pessoa, e a revisão espaçada traz os conceitos de volta. Os mundos 01 a 04 já estão no jogo.", "From the first paycheck to a life plan. Each world ends with a new situation, for someone else, and spaced review brings concepts back. Worlds 01 to 04 are already in the game.", "p", "lead")}
+      {T("Do primeiro salário ao plano de vida. Cada mundo termina com uma situação nova, de outra pessoa, e a revisão espaçada traz os conceitos de volta. Os 14 mundos estão no jogo, e o último termina com o projeto final: um plano de 12 meses avaliado por rubrica.", "From the first paycheck to a life plan. Each world ends with a new situation, for someone else, and spaced review brings concepts back. All 14 worlds are in the game, and the last one ends with the final project: a 12-month plan assessed by a rubric.", "p", "lead")}
 {atos}
 {aulas}
     </div>

@@ -1,0 +1,588 @@
+{
+ "id": "a-conversa-com-o-credor",
+ "mundo": "06",
+ "quem": "nara",
+ "titulo": {
+  "pt": "A conversa com o credor",
+  "en": "Talking to the lender"
+ },
+ "seo": {
+  "slug": "renegociar-dividas-e-trocar-divida-cara",
+  "titulo": {
+   "pt": "Renegociar dívidas e trocar dívida cara por barata: aula grátis",
+   "en": "Renegotiate debts and swap expensive debt for cheaper: free lesson"
+  },
+  "descricao": {
+   "pt": "Compare propostas de renegociação pelo custo total, entenda portabilidade e troca de dívida, e reconheça armadilhas na negociação. Aula grátis de educação financeira.",
+   "en": "Compare renegotiation offers by total cost, understand portability and debt swaps, and spot traps in negotiation. Free personal finance lesson."
+  }
+ },
+ "abertura": {
+  "pt": "A operadora do cartão ligou para Téo com uma \"proposta especial\" de acordo. Na mesma semana, a Cooperativa do Porto ofereceu um empréstimo para quitar o cartão. Nara senta com ele para comparar **com calma e por escrito**.",
+  "en": "The card company called Téo with a \"special\" settlement offer. The same week, the Porto Cooperative offered a loan to pay off the card. Nara sits down with him to compare **calmly and in writing**."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Renegociar é trocar as condições de uma dívida: prazo, parcela, juros. Uma boa renegociação **reduz o custo total** e cabe no orçamento; uma ruim só estica a dívida.",
+    "en": "Renegotiating means changing a debt's terms: term, payment, interest. A good renegotiation **cuts the total cost** and fits the budget; a bad one just stretches the debt."
+   },
+   {
+    "pt": "Também dá para **trocar dívida cara por barata**: pegar um crédito de juros menores para quitar o rotativo. Só funciona se a dívida antiga for fechada de verdade e não voltar.",
+    "en": "You can also **swap expensive debt for cheaper debt**: take lower-interest credit to pay off revolving credit. It only works if the old debt is truly closed and doesn't come back."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Renegociação",
+     "en": "Renegotiation"
+    },
+    "def": {
+     "pt": "Acordo novo com o credor para pagar uma dívida em outras condições.",
+     "en": "A new agreement with the lender to pay a debt on different terms."
+    },
+    "dia": {
+     "pt": "Trocar o rotativo por 10 parcelas fixas.",
+     "en": "Swapping revolving credit for 10 fixed payments."
+    },
+    "porto": {
+     "pt": "A proposta da Farol Cartões para Téo.",
+     "en": "Lighthouse Cards' offer to Téo."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Troca de dívida",
+     "en": "Debt swap"
+    },
+    "def": {
+     "pt": "Usar um crédito mais barato para quitar um mais caro.",
+     "en": "Using cheaper credit to pay off more expensive credit."
+    },
+    "dia": {
+     "pt": "Empréstimo a 2% ao mês para quitar cartão a 12%.",
+     "en": "A loan at 2% a month to clear a card at 12%."
+    },
+    "porto": {
+     "pt": "O empréstimo da Cooperativa do Porto.",
+     "en": "The Porto Cooperative loan."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Portabilidade",
+     "en": "Portability"
+    },
+    "def": {
+     "pt": "Levar uma dívida para outra instituição que cobra menos, mantendo o saldo.",
+     "en": "Moving a debt to another institution that charges less, keeping the balance."
+    },
+    "dia": {
+     "pt": "Outro banco assume o empréstimo com juros menores.",
+     "en": "Another bank takes over the loan at lower interest."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Dívida de ₳ 1.000. Proposta A: 5 × ₳ 240. Proposta B: 8 × ₳ 140.",
+    "en": "A ₳ 1,000 debt. Offer A: 5 × ₳ 240. Offer B: 8 × ₳ 140."
+   },
+   "passos": [
+    {
+     "pt": "A: 5 × 240 = **₳ 1.200**. B: 8 × 140 = **₳ 1.120**.",
+     "en": "A: 5 × 240 = **₳ 1,200**. B: 8 × 140 = **₳ 1,120**."
+    },
+    {
+     "pt": "B tem parcela menor **e** custo total menor. Nem sempre é assim: confira sempre o total.",
+     "en": "B has a smaller payment **and** a lower total cost. It isn't always so: always check the total."
+    }
+   ],
+   "conclusao": {
+    "pt": "Compare propostas pelo custo total e pelo custo efetivo, nunca só pela parcela.",
+    "en": "Compare offers by total cost and effective cost, never just by the payment."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Trocar o rotativo do cartão por um empréstimo mais barato só ajuda se…",
+    "en": "Swapping card revolving credit for a cheaper loan only helps if…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "o cartão continuar sendo usado como antes",
+      "en": "the card keeps being used as before"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Aí a pessoa fica com as duas dívidas.",
+      "en": "Then the person ends up with both debts."
+     }
+    },
+    {
+     "texto": {
+      "pt": "a dívida do cartão for quitada e não voltar",
+      "en": "the card debt is paid off and doesn't come back"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: a troca só vale se a dívida cara acabar.",
+      "en": "Right: the swap only works if the expensive debt ends."
+     }
+    },
+    {
+     "texto": {
+      "pt": "a parcela nova for a menor possível, em qualquer prazo",
+      "en": "the new payment is as small as possible, at any term"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Prazo muito longo pode deixar a troca cara.",
+      "en": "A very long term can make the swap expensive."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Téo deve **₳ 1.200** no cartão. Duas propostas chegaram. Calcule o custo de cada uma.",
+     "en": "Téo owes **₳ 1,200** on the card. Two offers came in. Work out the cost of each."
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Qual das duas deve sair mais barata no total?",
+     "en": "Which of the two should come out cheaper overall?"
+    },
+    "opcoes": [
+     {
+      "pt": "o acordo da Farol Cartões, com menos parcelas",
+      "en": "the Lighthouse Cards deal, with fewer payments"
+     },
+     {
+      "pt": "o empréstimo da Cooperativa, com parcela menor e mais meses",
+      "en": "the Cooperative loan, with a smaller payment and more months"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "Mesmo com 2 meses a mais, a Cooperativa custa ₳ 1.356 contra ₳ 1.500: os juros dela são bem menores (1,9% contra 4,3% ao mês).",
+     "en": "Even with 2 more months, the Cooperative costs ₳ 1,356 against ₳ 1,500: its interest is much lower (1.9% against 4.3% a month)."
+    }
+   },
+   "bancada": {
+    "tipo": "credito",
+    "titulo": {
+     "pt": "Duas saídas para o cartão de Téo",
+     "en": "Two ways out of Téo's card"
+    },
+    "preco": 1200,
+    "item": {
+     "pt": "dívida do cartão",
+     "en": "card debt"
+    },
+    "ofertas": [
+     {
+      "nome": {
+       "pt": "Acordo Farol Cartões",
+       "en": "Lighthouse Cards settlement"
+      },
+      "slogan": {
+       "pt": "“Saia do vermelho em 10 vezes!”",
+       "en": "“Out of the red in 10 payments!”"
+      },
+      "preco": 1200,
+      "entrada": 0,
+      "parcelas": 10,
+      "valorParcela": 150,
+      "tarifas": 0
+     },
+     {
+      "nome": {
+       "pt": "Empréstimo da Cooperativa do Porto",
+       "en": "Porto Cooperative loan"
+      },
+      "preco": 1200,
+      "entrada": 0,
+      "parcelas": 12,
+      "valorParcela": 113,
+      "tarifas": 0
+     }
+    ],
+    "instrucao": {
+     "pt": "Calcule o custo total das duas propostas.",
+     "en": "Work out the total cost of both offers."
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Qual proposta custa menos no total, e quanto a menos?",
+     "en": "Which offer costs less overall, and by how much?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "A Farol, porque acaba 2 meses antes",
+       "en": "Lighthouse, because it ends 2 months sooner"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Acabar antes não basta: compare os totais.",
+       "en": "Ending sooner isn't enough: compare the totals."
+      }
+     },
+     {
+      "texto": {
+       "pt": "A Cooperativa, ₳ 144 a menos",
+       "en": "The Cooperative, ₳ 144 less"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "1.500 − 1.356 = 144, com parcela que cabe melhor no mês.",
+       "en": "1,500 − 1,356 = 144, with a payment that fits the month better."
+      }
+     },
+     {
+      "texto": {
+       "pt": "As duas custam igual: a dívida é a mesma",
+       "en": "Both cost the same: the debt is the same"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "A dívida é a mesma, mas os juros embutidos não.",
+       "en": "The debt is the same, but the built-in interest isn't."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Clique em “Calcular o custo total” nas duas.",
+     "en": "Click “Work out the total cost” on both."
+    },
+    {
+     "pt": "Custo total = parcelas × valor.",
+     "en": "Total cost = payments × amount."
+    },
+    {
+     "pt": "Exemplo resolvido: Farol 10 × 150 = 1.500. Cooperativa 12 × 113 = 1.356. Diferença: 144.",
+     "en": "Worked example: Lighthouse 10 × 150 = 1,500. Cooperative 12 × 113 = 1,356. Difference: 144."
+    }
+   ],
+   "regra": {
+    "pt": "Na renegociação, compare custo total e custo efetivo, além de ver se a parcela cabe.",
+    "en": "In a renegotiation, compare total cost and effective cost, and check that the payment fits."
+   }
+  },
+  {
+   "quem": "teo",
+   "pergunta": [
+    {
+     "pt": "Antes de assinar, quero saber o que é cuidado e o que é armadilha numa negociação de dívida.",
+     "en": "Before signing, I want to know what's careful and what's a trap in a debt negotiation."
+    }
+   ],
+   "bancada": {
+    "tipo": "classificar",
+    "titulo": {
+     "pt": "Cuidado ou armadilha?",
+     "en": "Careful or a trap?"
+    },
+    "categorias": [
+     {
+      "id": "cuidado",
+      "texto": {
+       "pt": "Cuidado",
+       "en": "Careful"
+      }
+     },
+     {
+      "id": "armadilha",
+      "texto": {
+       "pt": "Armadilha",
+       "en": "Trap"
+      }
+     }
+    ],
+    "itens": [
+     {
+      "texto": {
+       "pt": "Pedir a proposta por escrito, com o custo total e o custo efetivo",
+       "en": "Ask for the offer in writing, with the total and effective cost"
+      },
+      "certa": "cuidado"
+     },
+     {
+      "texto": {
+       "pt": "Aceitar por telefone a primeira proposta, sem conferir os números",
+       "en": "Accept the first offer on the phone, without checking the numbers"
+      },
+      "certa": "armadilha",
+      "fb": {
+       "pt": "Pressa é o que o vendedor quer. Proposta boa continua boa amanhã, por escrito.",
+       "en": "Rush is what the seller wants. A good offer is still good tomorrow, in writing."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Conferir se a dívida é sua e se o valor bate com os seus registros",
+       "en": "Check the debt is yours and the amount matches your records"
+      },
+      "certa": "cuidado"
+     },
+     {
+      "texto": {
+       "pt": "Pagar uma “taxa de liberação” antes de receber o empréstimo",
+       "en": "Pay a “release fee” before getting the loan"
+      },
+      "certa": "armadilha",
+      "fb": {
+       "pt": "Cobrança adiantada para liberar crédito é um sinal clássico de golpe.",
+       "en": "An upfront charge to release credit is a classic scam sign."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Prometer uma parcela que não cabe no orçamento, para acabar logo",
+       "en": "Promise a payment that doesn't fit the budget, to finish soon"
+      },
+      "certa": "armadilha",
+      "fb": {
+       "pt": "Parcela que não cabe vira atraso, multa e dívida nova.",
+       "en": "A payment that doesn't fit turns into arrears, fines and new debt."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Guardar o comprovante de quitação no fim",
+       "en": "Keep the proof of payoff at the end"
+      },
+      "certa": "cuidado"
+     }
+    ],
+    "instrucao": {
+     "pt": "Marque cada atitude e confira.",
+     "en": "Mark each action, then check."
+    }
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "Cuidado é o que deixa a decisão informada e registrada.",
+     "en": "Careful is what keeps the decision informed and on record."
+    },
+    {
+     "pt": "Armadilha costuma ter pressa, cobrança adiantada ou parcela que não cabe.",
+     "en": "A trap usually has rush, an upfront charge or a payment that doesn't fit."
+    },
+    {
+     "pt": "Exemplo resolvido: cuidado = por escrito, conferir a dívida, comprovante. Armadilha = aceitar no telefone, taxa de liberação, parcela que não cabe.",
+     "en": "Worked example: careful = in writing, check the debt, proof of payoff. Trap = accepting on the phone, release fee, payment that doesn't fit."
+    }
+   ],
+   "regra": {
+    "pt": "Negociação boa é por escrito, com números conferidos e parcela que cabe. Ninguém sério cobra para liberar crédito.",
+    "en": "A good negotiation is in writing, with checked numbers and a payment that fits. No serious lender charges to release credit."
+   }
+  },
+  {
+   "quem": "nara",
+   "pergunta": [
+    {
+     "pt": "Téo pegou o empréstimo da Cooperativa e quitou o cartão. A fatura chegou zerada. No mês seguinte, uma loja oferece \"crédito pré-aprovado no cartão\".",
+     "en": "Téo took the Cooperative loan and paid off the card. The bill came at zero. The next month, a shop offers \"pre-approved credit on the card\"."
+    }
+   ],
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "O que protege a troca de dívida que Téo acabou de fazer?",
+     "en": "What protects the debt swap Téo just made?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Usar o limite livre do cartão, já que a fatura zerou",
+       "en": "Use the card's free limit, since the bill is at zero"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Aí Téo fica com o empréstimo **e** uma fatura nova: as duas dívidas.",
+       "en": "Then Téo has the loan **and** a new bill: both debts."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Baixar o limite do cartão e só usar o que cabe pagar inteiro na fatura",
+       "en": "Lower the card limit and only use what can be paid in full on the bill"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: a troca só funciona se a dívida cara não voltar.",
+       "en": "Right: the swap only works if the expensive debt doesn't come back."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Pegar outro empréstimo para ter folga",
+       "en": "Take another loan to have breathing room"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Mais dívida não é folga: é mais parcela e mais juros.",
+       "en": "More debt isn't breathing room: it's more payments and more interest."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "A troca terminou o cartão. O que faria a dívida cara voltar?",
+     "en": "The swap ended the card debt. What would bring the expensive debt back?"
+    },
+    {
+     "pt": "Pense no limite livre como tentação, não como dinheiro.",
+     "en": "Think of the free limit as temptation, not money."
+    },
+    {
+     "pt": "Exemplo resolvido: limite baixo e fatura paga inteira todo mês. Assim só sobra o empréstimo barato, até acabar.",
+     "en": "Worked example: a low limit and the bill paid in full every month. That leaves only the cheap loan, until it ends."
+    }
+   ],
+   "regra": {
+    "pt": "Depois de trocar dívida cara por barata, feche a porta da dívida cara.",
+    "en": "After swapping expensive debt for cheaper, close the door on the expensive debt."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "teo",
+  "pergunta": [
+   {
+    "pt": "Meu primo tem um empréstimo de ₳ 5.000 a **4% ao mês** no Banco Relâmpago. O Banco Cais aceita assumir o mesmo saldo, no mesmo prazo, a **2,5% ao mês**, sem tarifa.",
+    "en": "My cousin has a ₳ 5,000 loan at **4% a month** at Lightning Bank. Cais Bank will take on the same balance, same term, at **2.5% a month**, no fee."
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "pergunta": {
+    "pt": "O que a portabilidade faz pelo primo de Téo?",
+    "en": "What does portability do for Téo's cousin?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Nada: a dívida continua de ₳ 5.000",
+      "en": "Nothing: the debt is still ₳ 5,000"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "O saldo é o mesmo, mas cada mês cobra menos juros sobre ele.",
+      "en": "The balance is the same, but each month charges less interest on it."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Diminui os juros de cada mês e o custo total, sem dívida nova",
+      "en": "It lowers each month's interest and the total cost, without new debt"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: no 1º mês, ₳ 125 de juros em vez de ₳ 200.",
+      "en": "Right: in month 1, ₳ 125 of interest instead of ₳ 200."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Aumenta a dívida, porque muda de banco",
+      "en": "It increases the debt, because it changes bank"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Mudar de banco não aumenta o saldo; sem tarifa, só a taxa muda.",
+      "en": "Changing bank doesn't raise the balance; with no fee, only the rate changes."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "Compare os juros do primeiro mês nas duas taxas.",
+    "en": "Compare the first month's interest at both rates."
+   },
+   {
+    "pt": "4% de 5.000 e 2,5% de 5.000.",
+    "en": "4% of 5,000 and 2.5% of 5,000."
+   },
+   {
+    "pt": "Exemplo resolvido: ₳ 200 contra ₳ 125 no 1º mês; a diferença se repete, menor a cada mês, até o fim.",
+    "en": "Worked example: ₳ 200 against ₳ 125 in month 1; the gap repeats, smaller each month, to the end."
+   }
+  ],
+  "regra": {
+   "pt": "Portabilidade: mesma dívida, taxa menor. Confira tarifas antes.",
+   "en": "Portability: same debt, lower rate. Check fees first."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "nara",
+   "pergunta": {
+    "pt": "Um \"agente de crédito\" pede ₳ 200 adiantados para liberar um empréstimo. Isso é…",
+    "en": "A \"credit agent\" asks for ₳ 200 upfront to release a loan. That's…"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Normal, é a taxa de cadastro",
+       "en": "Normal, it's the registration fee"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Cobrança antecipada para liberar crédito é sinal de golpe.",
+       "en": "An upfront charge to release credit is a scam sign."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Sinal de golpe: não pague",
+       "en": "A scam sign: don't pay"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. Confira a instituição nos canais oficiais.",
+       "en": "Right. Check the institution through official channels."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Bom sinal: quem cobra é sério",
+       "en": "A good sign: those who charge are serious"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "É o contrário.",
+       "en": "It's the opposite."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Renegociar é trocar as condições da dívida; compare propostas pelo custo total e pelo custo efetivo, por escrito. Trocar dívida cara por barata e a portabilidade ajudam se a dívida cara acabar de vez. Taxa adiantada para liberar crédito é golpe.",
+  "en": "Renegotiating changes a debt's terms; compare offers by total and effective cost, in writing. Swapping expensive debt for cheaper and portability help if the expensive debt ends for good. An upfront fee to release credit is a scam."
+ }
+}

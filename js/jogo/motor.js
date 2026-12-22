@@ -244,6 +244,31 @@ export function abrirMissao(C, id, raiz, { aoTerminar, aoProxima }) {
         limpar(blocoResposta).append(r.pergunta ? rico(r.pergunta, 'p', { class: 'pergunta-final' }) : null,
           h('p', { class: 'campo' }, h('label', { for: inp.id }, t('suaResposta')), inp, r.unidade ? h('span', { class: 'unidade' }, tx(r.unidade)) : null,
             h('button', { class: 'btn primario', type: 'button', onclick: enviar }, t('responder'))));
+      } else if (r.tipo === 'explicar') {
+        // Desafio de explicação: escrever o raciocínio, conferir com a rubrica e comparar com uma resposta-modelo
+        const minimo = r.minimo || 120;
+        const salvo = E.textos()[`${id}:${i}`]?.texto || '';
+        const campo = h('textarea', { id: `exp-${i}`, class: 'explicar-campo', rows: '7', 'aria-describedby': `exp-${i}-conta` });
+        campo.value = salvo;
+        const conta = h('p', { id: `exp-${i}-conta`, class: 'explicar-conta small' });
+        const contar = () => { const n = campo.value.trim().length; conta.textContent = n >= minimo ? L(`${n} caracteres: tamanho suficiente.`, `${n} characters: long enough.`) : L(`${n} de pelo menos ${minimo} caracteres.`, `${n} of at least ${minimo} characters.`); };
+        campo.addEventListener('input', contar); contar();
+        const crits = (r.criterios || []).map((c, k) => h('li', {}, h('label', {}, h('input', { type: 'checkbox', 'data-crit': String(k) }), rico(c, 'span'))));
+        const enviar = () => {
+          if (resolvida) return;
+          const n = campo.value.trim().length;
+          const faltam = crits.filter(li => !li.querySelector('input').checked).length;
+          if (n < minimo) { limpar(ret).append(retorno('aviso', t('quase'), L(`Escreva um pouco mais: pelo menos ${minimo} caracteres, explicando o porquê de cada escolha.`, `Write a bit more: at least ${minimo} characters, explaining the why of each choice.`))); campo.focus(); return; }
+          if (faltam) { limpar(ret).append(retorno('aviso', t('quase'), L(`Releia o seu texto e confira a rubrica: falta marcar ${faltam} item${faltam > 1 ? 's' : ''}. Se o texto ainda não cobre, complete antes de marcar.`, `Reread your text and check the rubric: ${faltam} item${faltam > 1 ? 's are' : ' is'} still unticked. If your text doesn't cover it yet, add it before ticking.`))); crits.find(li => !li.querySelector('input').checked)?.querySelector('input').focus(); return; }
+          E.salvarTexto(id, i, campo.value.trim());
+          campo.readOnly = true;
+          resolver([r.modelo ? h('div', { class: 'modelo-resposta' }, h('p', { class: 'regra-tit' }, L('Compare com uma resposta-modelo', 'Compare with a model answer')), rico(r.modelo)) : null,
+            L('Sua explicação ficou guardada neste aparelho, no caderno.', 'Your explanation is saved on this device, in the notebook.')]);
+        };
+        limpar(blocoResposta).append(r.pergunta ? rico(r.pergunta, 'p', { class: 'pergunta-final' }) : null,
+          h('p', { class: 'campo-bloco' }, h('label', { for: campo.id }, r.rotulo ? tx(r.rotulo) : L('Sua explicação', 'Your explanation'))), campo, conta,
+          crits.length ? h('fieldset', { class: 'criterios-caixa' }, h('legend', {}, L('Rubrica: meu texto…', 'Rubric: my text…')), h('ul', { class: 'criterios' }, crits)) : null,
+          h('div', { class: 'acoes esq' }, h('button', { class: 'btn primario explicar-entregar', type: 'button', onclick: enviar }, L('Entregar a explicação', 'Hand in the explanation'))));
       }
     };
 

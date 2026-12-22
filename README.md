@@ -6,7 +6,7 @@ Curso de educação financeira grátis, do zero e jogando, da [Code Fauna](https
 - Jogar: https://yucavalcante.com/penguin-money/
 - Ementa: https://yucavalcante.com/penguin-money/ementa/
 
-> **Situação:** MVP em desenvolvimento, com os mundos 01 a 04 (Budget, Goals, Interest e Credit) e 8 missões jogáveis. Os mundos 05 a 14 aparecem no mapa como "Em breve".
+> **Situação:** curso completo: os 14 mundos em 4 atos, 28 missões jogáveis, um desafio de explicação no fim de cada ato e o projeto final (um plano financeiro de 12 meses avaliado por rubrica de 4 níveis). O mundo 10 usa regras reais do Brasil em R$, com data de conferência (dezembro de 2026) e fontes oficiais.
 
 ## O jogo
 
@@ -25,7 +25,7 @@ Moeda (austral, ₳) e empresas fictícias. O jogo ensina a decidir; não recome
 
 - HTML, CSS e JavaScript puros (módulos ES), sem build. A raiz (`index.html`) é o jogo; a ementa fica em `ementa/`.
 - Conteúdo gerado por Python: `ferramentas/gerar_missoes.py` (missões em `conteudo/`), `ferramentas/gerar_pagina.py` (raiz e ementa, a partir de `ferramentas/conteudo.py`) e `ferramentas/gerar_aulas.py` (páginas `aulas/<slug>/`, que imprimem as URLs do sitemap). O CI confere se tudo está em dia (`--conferir`).
-- Progresso no `localStorage` (`penguin-money:v1`); conta opcional (Google ou GitHub) pelo Supabase da Code Fauna, tabela `progresso_money` (`supabase/esquema.sql`). Certificado com código de validação emitido só para quem concluiu as 8 missões.
+- Progresso no `localStorage` (`penguin-money:v1`); conta opcional (Google ou GitHub) pelo Supabase da Code Fauna, tabela `progresso_money` (`supabase/esquema.sql`). Certificado com código de validação emitido só para quem concluiu as 28 missões.
 - Sons sintetizados com Web Audio, desligáveis em Ajustes. Animações respeitam "reduzir movimento".
 
 ## Rodar e testar localmente
@@ -34,7 +34,7 @@ Moeda (austral, ₳) e empresas fictícias. O jogo ensina a decidir; não recome
 python3 -m http.server 8765
 npm i --no-save playwright axe-core@4
 node testes/e2e.js http://localhost:8765/          # ementa, SEO, idioma, 404
-node testes/jogo.mjs http://localhost:8765/        # joga as 8 missões de ponta a ponta
+node testes/jogo.mjs http://localhost:8765/        # joga as 28 missões de ponta a ponta, com os desafios de explicação
 node testes/acessibilidade.mjs http://localhost:8765/  # WCAG 2.2 AA, computador, celular e 320 px
 ```
 
