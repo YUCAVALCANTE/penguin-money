@@ -29,7 +29,7 @@ DESC_JOGO = ("Educação financeira grátis e do zero, jogando: monte o orçamen
 TIT_EMENTA = "Educação financeira grátis, do zero: ementa · Penguin.money"
 DESC_EMENTA = ("Curso de educação financeira grátis e do zero, jogando: orçamento, metas, reserva, juros, crédito, "
                "inflação, dívidas e investimentos. 14 mundos.")
-OG_ALT = "O pinguim Penguin, de cachecol âmbar, no cais de Porto Austral, com o nome Penguin.money."
+OG_ALT = "O pinguim Penguin, de cachecol coral, no cais de Porto Austral, com o nome Penguin.money."
 
 MVP = {f"{n:02d}" for n in range(1, 15)}  # todos os 14 mundos jogáveis desde 22/12
 
@@ -52,13 +52,14 @@ with open(os.path.join(RAIZ, "js", "jogo", "pinguim.js"), encoding="utf-8") as _
     _FONTE_P = _f.read()
 GRADIENTES = re.search(r"export const GRADIENTES = `(.*?)`;", _FONTE_P, re.S).group(1)
 CORPO_P = re.search(r"export const PINGUIM = `(.*?)`;", _FONTE_P, re.S).group(1)
-PINGUIM = f'''<clipPath id="pg-recorte"><circle cx="60" cy="60" r="55"/></clipPath>
+PINGUIM = f'''<clipPath id="pg-recorte-2"><circle cx="60" cy="60" r="58"/></clipPath>
+    <clipPath id="pg-recorte"><circle cx="60" cy="60" r="55"/></clipPath>
     <g id="pinguim-corpo">{CORPO_P}</g>
     <symbol id="pinguim" viewBox="124 80 240 262"><use href="#pinguim-corpo"/></symbol>'''
 
-RETRATOS = '''<symbol id="retrato-penguin" viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="#DCEAF3" stroke="#2F6690" stroke-width="2"/><g clip-path="url(#pg-recorte)"><circle cx="60" cy="96" r="44" fill="#FFFFFF" opacity=".55"/><svg x="4" y="8" width="112" height="112" viewBox="168 84 152 152"><use href="#pinguim-corpo"/></svg></g></symbol>
-    <symbol id="retrato-nara" viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="#FCEBCF" stroke="#E8A33D" stroke-width="2"/><g fill="none" stroke="#8C5A0B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M30 50L60 32L90 50Z"/><path d="M36 54v26M52 54v26M68 54v26M84 54v26"/><path d="M28 86h64"/></g><circle cx="60" cy="44" r="4" fill="#8C5A0B"/></symbol>
-    <symbol id="retrato-teo" viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="#DDF0E6" stroke="#2E7D5B" stroke-width="2"/><g fill="none" stroke="#24634A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M30 34h60M30 34c0 30 12 52 30 52s30-22 30-52"/><path d="M42 34c0 24 6 44 18 52M78 34c0 24-6 44-18 52M60 34v52"/><path d="M33 52h54M38 68h44"/></g></symbol>'''
+RETRATOS = '''<symbol id="retrato-penguin" viewBox="0 0 120 120"><circle cx="60" cy="60" r="58" fill="#7DB6D3"/><path d="M3 74Q30 58 60 68T117 66A58 58 0 0 1 3 74Z" fill="#F1F7FA"/><g clip-path="url(#pg-recorte)"><svg x="4" y="6" width="112" height="112" viewBox="176 88 140 140"><use href="#pinguim-corpo"/></svg></g></symbol>
+    <symbol id="retrato-nara" viewBox="0 0 120 120"><circle cx="60" cy="60" r="58" fill="#FFD07A"/><g clip-path="url(#pg-recorte-2)"><path d="M2 78Q30 62 60 72T118 70A58 58 0 0 1 2 78Z" fill="#F2A33A"/><path d="M24 104C18 84 28 62 46 52L74 70C82 84 85 98 83 113A58 58 0 0 1 24 105Z" fill="#F7FBFD"/><path d="M16 98C16 84 24 74 36 70C44 84 45 100 42 115A58 58 0 0 1 16 98Z" fill="#174A70"/><path d="M34 46C34 26 50 16 64 20C78 24 82 38 78 50C74 66 60 76 48 70C38 66 34 58 34 46Z" fill="#F7FBFD"/><path d="M50 40Q62 31 76 38Q70 45 60 44Q54 44 50 40Z" fill="#0B2238"/><circle cx="66" cy="42" r="3.400" fill="#F7FBFD"/><circle cx="66.600" cy="42" r="1.900" fill="#0B2238"/><path d="M76 42C92 42 106 48 112 56C114 62 110 66 106 63C98 58 86 58 74 56Z" fill="#F2A33A"/><path d="M104 52C112 54 115 60 112 65C108 67 105 63 104 60Z" fill="#E2614A"/><path d="M75 50Q90 50 103 57" fill="none" stroke="#C4661C" stroke-width="1.800"/><path d="M36 64Q52 82 76 66L79 74Q56 92 34 74Z" fill="#174A70"/></g></symbol>
+    <symbol id="retrato-teo" viewBox="0 0 120 120"><circle cx="60" cy="60" r="58" fill="#2C6E9B"/><g clip-path="url(#pg-recorte-2)"><path d="M3 72Q30 60 60 70T117 68A58 58 0 0 1 3 72Z" fill="#174A70"/><path d="M21 102C18 78 34 60 58 58C84 58 100 78 98 104A58 58 0 0 1 21 102Z" fill="#7DB6D3"/><path d="M38 114C36 96 46 84 62 84C78 84 87 97 85 112A58 58 0 0 1 38 114Z" fill="#BFDDEA"/><path d="M28 48C28 28 44 16 62 16C82 16 96 30 96 50C96 70 80 82 62 82C42 82 28 68 28 48Z" fill="#7DB6D3"/><path d="M44 60C44 50 52 46 62 46C74 46 82 52 82 61C82 71 73 77 63 77C52 77 44 70 44 60Z" fill="#F1F7FA"/><path d="M55 48Q63 44 71 48Q70 56 63 57Q56 56 55 48Z" fill="#0B2238"/><path d="M63 57V63M63 63Q56 69 51 64M63 63Q70 69 75 64" fill="none" stroke="#0B2238" stroke-width="2.200" stroke-linecap="round"/><circle cx="45" cy="42" r="5.600" fill="#0B2238"/><circle cx="80" cy="42" r="5.600" fill="#0B2238"/><circle cx="46.800" cy="40" r="1.900" fill="#fff"/><circle cx="81.800" cy="40" r="1.900" fill="#fff"/><path d="M46 63l-20 -4M46 67l-19 3M80 63l20 -4M80 67l19 3" stroke="#F1F7FA" stroke-width="1.600" stroke-linecap="round"/><path d="M40 26l3 0M50 22l3 0M76 24l3 0M36 34l2 0M68 21l3 0" stroke="#2C6E9B" stroke-width="3" stroke-linecap="round"/><path d="M34 74Q60 94 92 74L95 83Q62 104 31 83Z" fill="#F2A33A"/></g></symbol>'''
 
 
 def simbolos():
@@ -258,7 +259,7 @@ def pagina_ementa():
       </div>
       <figure class="heroi-arte">
         <svg viewBox="0 0 360 330" role="img" aria-labelledby="arte-tit">
-          <title id="arte-tit" data-pt="O pinguim Penguin, de cachecol âmbar, num bloco de gelo no cais, com moedas empilhadas ao lado" data-en="Penguin the penguin, in an amber scarf, on an ice block at the dock, with stacked coins beside him">O pinguim Penguin, de cachecol âmbar, num bloco de gelo no cais, com moedas empilhadas ao lado</title>
+          <title id="arte-tit" data-pt="O pinguim Penguin, de cachecol coral, num bloco de gelo no cais, com moedas empilhadas ao lado" data-en="Penguin the penguin, in a coral scarf, on an ice block at the dock, with stacked coins beside him">O pinguim Penguin, de cachecol coral, num bloco de gelo no cais, com moedas empilhadas ao lado</title>
           <path class="mar" d="M0 262q30-10 60 0t60 0t60 0t60 0t60 0t60 0V330H0Z"/>
           <path class="gelo" d="M70 238h170l14 34H56Z"/>
           <g class="moedas"><ellipse cx="292" cy="250" rx="26" ry="8"/><ellipse cx="292" cy="238" rx="26" ry="8"/><ellipse cx="292" cy="226" rx="26" ry="8"/><ellipse cx="292" cy="214" rx="26" ry="8"/></g>

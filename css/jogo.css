@@ -33,7 +33,7 @@ html.sem-movimento *, html.sem-movimento *::before, html.sem-movimento *::after 
 
 *, *::before, *::after { box-sizing: border-box; }
 [hidden] { display: none !important; }
-html { scroll-padding-top: 80px; }
+html { scroll-padding: 80px 0 24px; }
 body {
   margin: 0; color: var(--grafite); font: 400 1.0625rem/1.6 var(--texto);
   background-color: var(--marfim);
@@ -454,11 +454,11 @@ dialog hr { border: 0; border-top: 1px solid var(--linha); margin: 14px 0; }
 .mascote-mini { width: 64px; height: auto; flex: none; }
 .m-ave { transform-origin: 244px 336px; animation: m-inclina 9s ease-in-out infinite; }
 .m-corpo { transform-origin: 244px 326px; animation: m-respira 3.4s ease-in-out infinite; }
-.m-ponta { transform-origin: 278px 222px; animation: m-cauda 2.8s ease-in-out infinite; }
-.m-olho { transform-origin: 244px 172px; animation: m-pisca 5.2s infinite; }
-.m-asa { transform-origin: 314px 208px; }
-.m-asa-e { transform-origin: 174px 208px; }
-.m-bico-baixo { transform-origin: 244px 191px; }
+.m-ponta { transform-origin: 218px 176px; animation: m-cauda 2.8s ease-in-out infinite; }
+.m-olho { transform-origin: 262px 116px; animation: m-pisca 5.2s infinite; }
+.m-asa { transform-origin:  282px 194px; }
+.m-asa-e { transform-origin: 222px 194px; }
+.m-bico-baixo { transform-origin: 271px 134px; }
 .m-pupila { transition: transform .25s ease-out; }
 .m-sombra { transform-origin: 244px 339px; }
 .m-bochecha { transition: opacity .3s; }
@@ -480,8 +480,8 @@ dialog hr { border: 0; border-top: 1px solid var(--linha); margin: 14px 0; }
 .m-chega .m-pulo { animation: m-chega .9s cubic-bezier(.3, .8, .4, 1) both; }
 .m-chega .m-sombra { animation: m-sombra-chega .9s ease both; }
 @keyframes m-pulo { 0%, 100% { transform: translateY(0) scale(1, 1); } 15% { transform: translateY(0) scale(1.04, .95); } 50% { transform: translateY(-26px) scale(.98, 1.03); } 85% { transform: translateY(0) scale(1.03, .97); } }
-@keyframes m-bate { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(-24deg); } }
-@keyframes m-bate-e { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(24deg); } }
+@keyframes m-bate { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(-46deg); } }
+@keyframes m-bate-e { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(-70deg); } }
 @keyframes m-sombra { 0%, 100% { transform: scale(1); opacity: .12; } 50% { transform: scale(.7); opacity: .06; } }
 @keyframes m-pensa { 0% { transform: rotate(0); } 25%, 75% { transform: rotate(-9deg); } 100% { transform: rotate(0); } }
 @keyframes m-susto { 0%, 100% { transform: translateY(0); } 40% { transform: translateY(-10px); } }
@@ -538,11 +538,6 @@ html.sem-movimento .m-pupila { transform: none !important; }
 .cena-reserva { margin: 0; background: linear-gradient(180deg, #FFFFFF, var(--papel)); border: 1px solid var(--linha); border-radius: 18px; box-shadow: var(--sombra); padding: 16px 16px 10px; display: flex; flex-direction: column; justify-content: center; }
 .cena-reserva .mapa-ilustrado { margin: 0; border: 0; box-shadow: none; background: transparent; }
 .cena-reserva figcaption { text-align: center; color: var(--grafite-2); font-size: .95rem; margin-top: 6px; }
-.onda { animation: onda 7s ease-in-out infinite; } .onda-2 { animation-duration: 9s; animation-direction: reverse; }
-@keyframes onda { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(-14px); } }
-.gaivota { transform-box: fill-box; transform-origin: center; animation: gaivota 6s ease-in-out infinite; }
-.gaivota-1 { animation-delay: -2s; } .gaivota-2 { animation-delay: -4s; }
-@keyframes gaivota { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(10px, -6px); } }
 .painel-jornada { background: #fff; border: 1px solid var(--linha); border-radius: 18px; box-shadow: var(--sombra); padding: 20px; display: flex; flex-direction: column; gap: 14px; }
 .jornada-fala { display: grid; grid-template-columns: 78px 1fr; gap: 14px; align-items: start; }
 .inicio-ave.retrato-vivo { width: 78px; height: 78px; }
@@ -692,8 +687,6 @@ details[open] > summary::before { transform: rotate(90deg); }
   .menu a { flex-direction: column; gap: 2px; font-size: .78rem; padding: 6px 4px; border-radius: 10px; min-height: 52px; justify-content: center; }
   .ico-menu { display: block; }
   body:not(.em-foco) { padding-bottom: calc(68px + env(safe-area-inset-bottom)); }
-  /* início: o cartão da jornada (com o Penguin falando e o botão) vem antes da cena do porto */
-  .inicio-topo .painel-jornada { order: -1; }
   .painel-jornada { padding: 16px; }
   /* fala do Penguin na lição: retrato pequeno em cima, texto com a largura toda */
   .licao-ideia .fala { grid-template-columns: 1fr; gap: 8px; }
@@ -803,30 +796,9 @@ h1, h2 { color: var(--polar); }
 .cena-reserva figcaption { color: #DCEDF6; margin: 0; padding: 10px 16px 12px; font-size: .95rem; }
 .cena-reserva figcaption b { color: #fff; }
 .cena-porto .mascote-vivo, .cena-porto .mascote-cena { width: 140px; height: 122px; }
-.cena-porto .mapa-rot { font: 700 13.5px var(--serifa); fill: var(--polar); }
-.cena-porto .mapa-sub { font: 700 11px var(--texto); fill: #3E5568; }
-.estrela { animation: estrela 3.6s ease-in-out infinite; }
-.estrela-1 { animation-delay: -1s; } .estrela-2 { animation-delay: -2.1s; animation-duration: 4.4s; } .estrela-3 { animation-delay: -.4s; animation-duration: 2.8s; }
-@keyframes estrela { 0%, 100% { opacity: .9; } 50% { opacity: .25; } }
-.aurora { transform-box: fill-box; transform-origin: center; animation: aurora 14s ease-in-out infinite; }
-.aurora-2 { animation-duration: 19s; animation-direction: reverse; }
-@keyframes aurora { 0%, 100% { transform: translateX(0) scaleY(1); opacity: .7; } 50% { transform: translateX(-24px) scaleY(1.18); opacity: .45; } }
-.onda { animation: onda 6s ease-in-out infinite; } .onda-1 { animation-duration: 8s; animation-direction: reverse; } .onda-2 { animation-duration: 7s; animation-delay: -2s; }
-.iceberg { animation: iceberg 9s ease-in-out infinite; }
-@keyframes iceberg { 0%, 100% { translate: 0 0; } 50% { translate: 0 3px; } }
 .floco { animation: floco 9s linear infinite; }
 .floco-1 { animation-duration: 12s; animation-delay: -3s; } .floco-2 { animation-duration: 10s; animation-delay: -6s; } .floco-3 { animation-duration: 14s; animation-delay: -1s; } .floco-4 { animation-duration: 11s; animation-delay: -8s; }
 @keyframes floco { from { transform: translate(0, 0); } 50% { transform: translate(12px, 230px); } to { transform: translate(-6px, 470px); } }
-.fumaca { transform-box: fill-box; transform-origin: center; animation: fumaca 3.6s ease-out infinite; }
-.fumaca-1 { animation-delay: -1.2s; } .fumaca-2 { animation-delay: -2.4s; }
-@keyframes fumaca { 0% { transform: translate(0, 0) scale(.6); opacity: .8; } 100% { transform: translate(8px, -30px) scale(1.6); opacity: 0; } }
-.farol-luz { animation: farol 3s ease-in-out infinite; }
-@keyframes farol { 0%, 100% { opacity: .2; } 50% { opacity: .65; } }
-.bandeira path:last-child { transform-box: fill-box; transform-origin: left center; animation: bandeira 1.6s ease-in-out infinite; }
-@keyframes bandeira { 0%, 100% { transform: skewY(0); } 50% { transform: skewY(-8deg) scaleX(.9); } }
-.predio-travado { opacity: .9; }
-.predio-travado path, .predio-travado rect, .predio-travado circle { fill: rgba(220, 237, 246, .28); stroke: #FFFFFF; stroke-width: 1.6; stroke-dasharray: 4 3; }
-.cena-porto .aqui { animation: aqui 2.2s ease-out infinite; }
 html.sem-movimento .floco, html.sem-movimento .fumaca { display: none; }
 @media (prefers-reduced-motion: reduce) { .floco, .fumaca, body::after { display: none; } }
 
@@ -863,15 +835,11 @@ html.sem-movimento .floco, html.sem-movimento .fumaca { display: none; }
 body.em-foco { background-image: var(--flocos), linear-gradient(180deg, #E3F0F7, #F4F9FC 600px); }
 
 /* ---------- Penguin: partes novas (gorro, olhos felizes, sobrancelhas) ---------- */
-.m-pompom { transform-origin: 244px 110px; animation: m-pompom 3.4s ease-in-out infinite; }
-@keyframes m-pompom { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(6deg); } }
 .m-asa-e { animation: m-acena 13s ease-in-out 3s infinite; }
-@keyframes m-acena { 0%, 84%, 100% { transform: rotate(0); } 87%, 93% { transform: rotate(38deg); } 90%, 96% { transform: rotate(22deg); } }
-.m-olho-feliz, .m-sobrancelha { transition: opacity .15s, transform .2s; transform-origin: 244px 156px; }
+@keyframes m-acena { 0%, 84%, 100% { transform: rotate(0); } 87%, 93% { transform: rotate(-104deg); } 90%, 96% { transform: rotate(-78deg); } }
+.m-olho-feliz, .m-sobrancelha { transition: opacity .15s, transform .2s; transform-origin: 262px 112px; }
 .m-feliz .m-olho { opacity: 0; }
 .m-feliz .m-olho-feliz { opacity: 1; }
-.m-feliz .m-pompom { animation: m-pompom-pula .25s ease-in-out 4; }
-@keyframes m-pompom-pula { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(-14deg) translateY(-3px); } }
 .m-pensa .m-sobrancelha { opacity: 1; transform: rotate(-4deg) translateY(-2px); }
 .m-surpresa .m-sobrancelha { opacity: 1; transform: translateY(-6px); }
 .m-chega .m-pulo { animation-name: m-chega-gingando; }
@@ -921,43 +889,7 @@ main { overflow-x: clip; }
 .barra-nivel { position: relative; height: 16px; border: 1px solid var(--gelo-borda-forte); }
 .barra-nivel::after { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(90deg, transparent 0 calc(10% - 1px), rgba(11, 34, 56, .18) calc(10% - 1px) 10%); pointer-events: none; }
 
-/* ---------- o mar de Porto Austral: os mundos como icebergs numa trilha ---------- */
-.mar-mundos { position: relative; isolation: isolate; margin-top: 70px; padding: 40px 0 80px; color: #fff;
-  border-image: linear-gradient(180deg, #2C6A9A 0%, #1B4F7C 22%, #123657 70%, #0E2A40 100%) fill 0 // 0 100vw; }
-.mar-mundos::before { content: ""; position: absolute; left: -100vw; right: -100vw; top: -27px; height: 28px; z-index: -1;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='28' viewBox='0 0 160 28'%3E%3Cpath d='M0 14Q20 2 40 12T80 12T120 12T160 14V28H0Z' fill='%232C6A9A'/%3E%3Cpath d='M0 14Q20 2 40 12T80 12T120 12T160 14' fill='none' stroke='%23DCEDF6' stroke-width='2' opacity='.7'/%3E%3C/svg%3E") repeat-x bottom; background-size: 160px 28px; animation: mar-onda 18s linear infinite; }
-@keyframes mar-onda { from { background-position: 0 100%; } to { background-position: 160px 100%; } }
-.mar-mundos > h2 { color: #fff; }
-.mar-mundos > h2::after { filter: brightness(1.6); opacity: .7; }
-.mar-mundos .ato-tit { color: #fff; }
-.mar-mundos .ato-tit .sobre { color: #FFD58A; }
-.mar-mundos .ato-sub { color: #DCEDF6; }
-.mar-mundos .ato-tit::before { background: #DCEDF6; }
-.mar-mundos .ato { margin: 34px 0 10px; }
-.mar-mundos .mundos { display: flex; flex-direction: column; gap: 58px; margin: 26px 0 0; padding: 10px 0 30px; position: relative;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='240' viewBox='0 0 200 240'%3E%3Cpath d='M100 0C170 40 170 80 100 120S30 200 100 240' fill='none' stroke='%23DCEDF6' stroke-width='3' stroke-dasharray='2 10' stroke-linecap='round' opacity='.55'/%3E%3C/svg%3E") repeat-y center top; background-size: 200px 240px; }
-.mar-mundos .mundo { position: relative; width: min(100%, 600px); align-self: flex-start; color: var(--grafite);
-  border-radius: 34px 46px 28px 40px / 30px 26px 40px 34px; border: 1px solid #FFFFFF;
-  background: linear-gradient(170deg, #FFFFFF 0%, #F1F8FC 55%, #DCEDF6 100%);
-  box-shadow: inset 0 -10px 0 rgba(169, 205, 227, .45), 0 26px 40px -22px rgba(0, 0, 0, .55); padding: 24px 26px 30px; }
-.mar-mundos .mundo:nth-child(even) { align-self: flex-end; }
-/* a parte submersa do iceberg */
-.mar-mundos .mundo::after { content: ""; position: absolute; z-index: -1; left: 8%; right: 12%; top: calc(100% - 6px); height: 46px;
-  background: linear-gradient(180deg, rgba(159, 194, 217, .55), rgba(159, 194, 217, 0)); clip-path: polygon(0 0, 100% 0, 86% 70%, 62% 100%, 34% 76%, 12% 92%); }
-.mar-mundos .mundo:not(.mundo-futuro)::before { left: 26px; right: 30px; }
-.mar-mundos .mundo-atual { box-shadow: inset 0 -10px 0 rgba(169, 205, 227, .45), 0 0 0 4px rgba(242, 181, 78, .65), 0 26px 40px -22px rgba(0, 0, 0, .55); }
-.ave-iceberg { position: absolute; width: 92px; height: auto; right: 26px; top: -66px; z-index: 2; pointer-events: none; }
-.bandeira-iceberg { position: absolute; left: 30px; top: -40px; width: 34px; height: 42px; pointer-events: none; }
-.bandeira-iceberg::before { content: ""; position: absolute; left: 0; bottom: 0; width: 3px; height: 42px; background: #0E2A40; border-radius: 2px; }
-.bandeira-iceberg::after { content: ""; position: absolute; left: 3px; top: 0; width: 28px; height: 18px; background: var(--ambar-claro); border: 1.5px solid #0E2A40; border-radius: 0 6px 6px 0; transform-origin: left center; animation: bandeira-css 1.8s ease-in-out infinite; }
 @keyframes bandeira-css { 0%, 100% { transform: skewY(0); } 50% { transform: skewY(-7deg) scaleX(.92); } }
-.mar-mundos .mundo-futuro { width: min(100%, 440px); background: rgba(255, 255, 255, .1); border: 1.5px dashed rgba(220, 237, 246, .6); box-shadow: none; color: #fff; backdrop-filter: blur(2px); }
-.mar-mundos .mundo-futuro::after { background: linear-gradient(180deg, rgba(220, 237, 246, .18), rgba(220, 237, 246, 0)); }
-.mar-mundos .mundo-futuro h3 { color: #fff; }
-.mar-mundos .mundo-futuro .mundo-tema { color: #DCEDF6; }
-.mar-mundos .mundo-futuro .em-breve { color: #FFD58A; }
-.mar-mundos .mundo-futuro .mundo-num { background: rgba(255, 255, 255, .14); border-color: rgba(220, 237, 246, .6); color: #fff; }
-.mar-mundos .missao-link { border-radius: 16px 20px 14px 18px; }
 
 /* ---------- campo de neve: as conquistas como bandeiras e peixes ---------- */
 .conquistas { position: relative; isolation: isolate; margin: 0; padding: 46px 0 30px; border-image: linear-gradient(180deg, #FFFFFF, #EEF6FA) fill 0 // 0 100vw; }
@@ -1004,22 +936,11 @@ body.em-foco { background-color: #EAF4FA;
   .instrumentos { gap: 6px; }
   .inst-mostrador { width: 54px; height: 54px; }
   .inst-nota { display: none; }
-  .mar-mundos .mundos { gap: 54px; background-size: 140px 240px; }
-  .mar-mundos .mundo { padding: 22px 16px 26px; }
-  .ave-iceberg { width: 74px; top: -54px; right: 14px; }
   .campo-neve { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .objeto-svg { width: 84px; height: 84px; }
 }
 @media (prefers-reduced-motion: reduce) { .mar-mundos::before { animation: none; } }
 
-/* mundos ainda por vir: dois icebergs na névoa por linha, levemente desencontrados */
-.mar-mundos .mundos:not(:has(.mundo:not(.mundo-futuro))) { flex-direction: row; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 40px 24px; }
-.mar-mundos .mundos:not(:has(.mundo:not(.mundo-futuro))) .mundo-futuro { width: calc(50% - 12px); align-self: auto; }
-.mar-mundos .mundos:not(:has(.mundo:not(.mundo-futuro))) .mundo-futuro:nth-child(even) { margin-top: 44px; }
-@media (max-width: 640px) {
-  .mar-mundos .mundos:not(:has(.mundo:not(.mundo-futuro))) .mundo-futuro { width: 100%; }
-  .mar-mundos .mundos:not(:has(.mundo:not(.mundo-futuro))) .mundo-futuro:nth-child(even) { margin-top: 0; }
-}
 
 /* Laboratórios do Ato II ao IV (22/12): imposto por faixas e resposta explicada */
 .imp-f0 { background: var(--gelo, #EEF5F8); color: var(--grafite); }
@@ -1038,3 +959,162 @@ body.em-foco { background-color: #EAF4FA;
 .plano-textos article { background: #fff; border: 1px solid var(--linha); border-radius: 12px; padding: 12px 16px; }
 .plano-textos h3 { margin: 0 0 6px; font-size: 1rem; }
 .plano-textos p { white-space: pre-wrap; margin: 0; }
+
+/* =========================================================================================
+   Porto Austral em ilustração editorial (23/12): página de revista em papel cor de neve, pinturas granuladas
+   sem contorno (img/cenas) e texto direto no papel. Noite, azul glacial, âmbar e coral. Uma cena da vida do Penguin por mundo.
+   ========================================================================================= */
+:root { --noite: #0B2238; --coral: #E2614A; --coral-txt: #A63A2B; --ouro: #FFD07A; --neve: #EEF5F8; --aurora-1: #7DB6D3; --aurora-2: #FFD07A; --aurora-3: #E2614A; }
+body { background: var(--neve); }
+body::before { display: none; }
+.icone { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.icone-seguir { fill: currentColor; }
+.metas li { display: flex; gap: 8px; align-items: baseline; }
+.metas .icone { align-self: center; }
+.pintura { height: auto; }
+
+/* topo chapado, sem brilho */
+.topo, .foco-topo { background: var(--noite); box-shadow: none; }
+.topo::after { height: 4px; animation: none; background: linear-gradient(90deg, var(--ambar-claro) 0 34%, var(--coral) 34% 56%, #7DB6D3 56%); }
+
+/* botões chapados, em forma de comprimido */
+.btn { border-radius: 999px; }
+.btn.primario, .btn.primario:hover { background: #1F5F8C; border-color: #1F5F8C; box-shadow: none; }
+.btn.primario:hover { background: var(--noite); border-color: var(--noite); }
+.btn.primario::after { display: none; }
+.btn.primario:active, .btn.alt:active { box-shadow: none; }
+.btn.alt, .botao-alt { background: transparent; border: 1.5px solid #6E9AB5; box-shadow: none; }
+.btn.alt:hover { background: #fff; border-color: var(--noite); }
+.btn.primario:disabled { background: #DCE9F0; border-color: #DCE9F0; }
+.btn-jornada { display: inline-flex; align-items: center; justify-content: center; gap: 10px; border-radius: 999px; background: var(--ambar-claro); border-color: var(--ambar-claro); color: var(--noite); }
+.btn.primario.btn-jornada, .btn.primario.btn-jornada:visited { background: #F2A33A; border-color: #F2A33A; color: var(--noite); }
+.btn.primario.btn-jornada:hover { background: var(--ouro); border-color: var(--ouro); }
+
+/* abertura: a cidade pintada e, ao lado, a página de texto */
+.inicio-topo { gap: 34px; grid-template-columns: minmax(0, 1.3fr) minmax(320px, 1fr); align-items: center; }
+.cena-reserva { background: none; border: 0; box-shadow: none; border-radius: 0; overflow: visible; }
+.cena-moldura { background: var(--noite); border-radius: 38% 62% 44% 56% / 11% 14% 9% 13%; overflow: hidden; aspect-ratio: 720 / 440; }
+.cena-porto { width: 100%; height: 100%; min-height: 0; aspect-ratio: auto; }
+.cena-porto .mascote-vivo, .cena-porto .mascote-cena { width: 226px; height: 196px; }
+.cena-reserva figcaption { color: var(--grafite-2); padding: 12px 0 0; }
+.cena-reserva figcaption b { color: var(--noite); font-family: var(--serifa); }
+.casa-luz { animation: casa-luz 4s ease-in-out infinite; }
+@keyframes casa-luz { 0%, 100% { opacity: 1; } 50% { opacity: .82; } }
+.casa-bandeira { transform-box: fill-box; transform-origin: left center; animation: bandeira-css 1.8s ease-in-out infinite; }
+.painel-jornada { background: none; border: 0; box-shadow: none; padding: 6px 0; gap: 16px; }
+.painel-jornada::before { display: none; }
+.jornada-balao { background: none; border: 0; padding: 0; }
+.jornada-balao::before { display: none; }
+.jornada-balao h2 { font-size: clamp(1.7rem, 2.6vw, 2.3rem); line-height: 1.06; margin: 2px 0 8px; }
+.inicio-ave.retrato-vivo, .retrato-vivo { background: #7DB6D3; border: 0; box-shadow: none; }
+.nivel-pilula { border-radius: 999px; }
+.barra-nivel { border: 0; background: #CFE0EA; box-shadow: none; height: 12px; }
+.barra-nivel::after, .barra-nivel-int::after { display: none; }
+.barra-nivel-int { background: #1F5F8C; }
+.instrumentos { gap: 0; }
+.instrumento { background: none; border: 0; box-shadow: none; border-radius: 0; padding: 4px 8px; }
+.instrumento + .instrumento { border-left: 1.5px solid #C3D8E4; }
+.inst-caixa { fill: var(--noite); stroke: none; }
+.inst-xp .inst-arco { stroke: #F2A33A; }
+.inst-bussola .inst-arco { stroke: #7DB6D3; }
+.inst-lampiao .inst-arco { stroke: var(--coral); }
+.jornada-botoes .btn { box-shadow: none; border-radius: 999px; }
+
+/* revisão do dia: pescar de novo o que já aprendeu */
+.revisao-cartao { background: none; border: 0; box-shadow: none; padding: 0; margin: 34px 0 10px; display: grid; grid-template-columns: minmax(200px, 330px) 1.2fr 1fr; gap: 34px; align-items: center; }
+.revisao-cartao::before { display: none; }
+.revisao-cartao h2 { font-size: 1.7rem; }
+.rev-pintura { width: 100%; }
+.meta-semana { border-left: 1.5px solid #C3D8E4; padding-left: 26px; }
+.meta-pontos svg { width: 34px; height: 20px; fill: none; stroke: #4E7FA3; stroke-width: 1.6; stroke-linejoin: round; }
+.meta-pontos svg.on { fill: #F2A33A; stroke: #C4661C; }
+
+/* os 14 mundos: matérias de revista, pintura de um lado e texto do outro */
+.jornada-mapa { margin-top: 46px; padding: 0 0 50px; }
+.jornada-mapa > h2 { font-size: clamp(2rem, 4.4vw, 3.2rem); display: block; }
+.jornada-mapa > h2::after { display: none; }
+.ato { margin: 40px 0 0; }
+.ato-tit { font-size: 1.7rem; border-top: 3px solid var(--noite); padding-top: 12px; }
+.ato-tit::before { display: none; }
+.ato-tit .sobre { color: var(--coral-txt); font-size: .85rem; margin-right: 6px; }
+.jornada-mapa .mundos { display: grid; grid-template-columns: 1fr; gap: 8px; margin: 10px 0 0; }
+.jornada-mapa .mundo { background: none; border: 0; border-radius: 0; box-shadow: none; padding: 0; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 20px 54px; align-items: center; }
+.jornada-mapa .mundo::before { display: none; }
+.jornada-mapa .mundo:nth-child(even) .mundo-arte { order: 2; }
+.mundo-arte { position: relative; }
+.mundo-arte .pintura { width: 100%; }
+/* rastro de esqui de uma cena até a outra */
+.jornada-mapa .mundo { position: relative; padding-bottom: 46px; }
+.jornada-mapa .mundo:not(:last-child)::after { content: ""; position: absolute; left: 27%; width: 48%; bottom: -92px; height: 200px; z-index: -1; pointer-events: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 200' preserveAspectRatio='none' fill='none' stroke='%239CC6DC' stroke-width='3.5' stroke-linecap='round'%3E%3Cpath d='M8 0C0 90 110 118 270 102S540 96 548 200M24 0C18 74 118 102 268 87S556 78 562 200'/%3E%3C/svg%3E") center / 100% 100% no-repeat; }
+.jornada-mapa .mundo:nth-child(even)::after { transform: scaleX(-1); }
+.jornada-mapa .mundo-cab { align-items: flex-end; gap: 18px; margin-bottom: 10px; }
+.jornada-mapa .mundo-num, .jornada-mapa .mundo-num.completo { width: auto; height: auto; background: none; border: 0; box-shadow: none; border-radius: 0; font: 500 clamp(3rem, 5.4vw, 4.6rem)/.8 var(--serifa); font-style: italic; color: #1F5F8C; letter-spacing: -.03em; }
+.jornada-mapa .mundo-atual .mundo-num { color: var(--coral-txt); }
+.jornada-mapa .mundo h3 { font-size: clamp(1.5rem, 2.4vw, 2rem); line-height: 1; }
+.jornada-mapa .mundo-tema { margin-top: 5px; }
+.jornada-mapa .trilha-missoes { gap: 0; margin: 14px 0 0; }
+.jornada-mapa .trilha-missoes::before { display: none; }
+.jornada-mapa .trilha-missoes li + li { border-top: 1.5px solid #C3D8E4; }
+.jornada-mapa .missao-link, .jornada-mapa .missao-link.concluida, .jornada-mapa .missao-link.travada { background: none; border: 0; border-radius: 14px; box-shadow: none; padding: 14px 10px; }
+.jornada-mapa a.missao-link:hover { background: #fff; transform: none; box-shadow: none; }
+.jornada-mapa .missao-link b { font: 600 1.16rem/1.2 var(--serifa); }
+.jornada-mapa .no-icone { width: 36px; height: 36px; background: none; border: 2px solid #4E7FA3; color: #1F4E73; }
+.jornada-mapa .missao-link.concluida .no-icone, .jornada-mapa .missao-link.pulada .no-icone { background: #1F5F8C; border-color: #1F5F8C; color: #fff; }
+.jornada-mapa .missao-link.concluida .ml-status { color: var(--grafite-2); }
+.jornada-mapa .missao-link.travada .no-icone { border-style: dashed; color: #3E5568; }
+.jornada-mapa a.missao-link.atual { background: #FFE9BF; border: 0; box-shadow: none; }
+.jornada-mapa a.missao-link.atual:hover { background: var(--ouro); }
+.jornada-mapa .missao-link.atual .no-icone { background: #F2A33A; border-color: #F2A33A; color: var(--noite); }
+
+/* cartões que sobram: papel mais claro, sem borda nem sombra */
+.cartao, .caderno, .rev-item, .pagina-diario, dialog.ajustes { background: #FBFDFE; border: 0; border-radius: 26px 32px 24px 30px; }
+.cartao, .caderno, .rev-item, .pagina-diario { box-shadow: none; }
+
+.pagina-diario.vazia { opacity: 1; background: transparent; border: 1.5px dashed #6E9AB5; }
+.pagina-diario.vazia .small { color: var(--grafite-2); }
+.criterios input { width: 26px; height: 26px; flex: none; accent-color: #1F5F8C; }
+.explicar-campo { max-height: 42vh; }
+
+/* conquistas no mesmo papel */
+.conquistas { border-image: none; padding-top: 20px; }
+.conquistas::before { display: none; }
+.conq-cab h2 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); }
+
+html:has(body.em-foco) { scroll-padding: 90px 0 110px; }
+@media (max-width: 640px) { html:not(:has(body.em-foco)) { scroll-padding-bottom: 90px; } }
+
+/* lição e missão: folha de papel com a cena do mundo no alto */
+body.em-foco { background: #D5E6EF; }
+.foco-barra { background: #24425C; }
+.foco-barra-int { background: #F2A33A; }
+.foco-corpo { background: #FBFDFE; border: 0; box-shadow: none; border-radius: 34px 44px 30px 40px / 30px 28px 40px 34px; padding: 30px 36px 36px; }
+.foco-corpo::before { display: none; }
+.foco-corpo::after, .foco-corpo .licao::after, .foco-corpo .missao::after { content: ""; display: block; clear: both; }
+.pintura-foco { float: right; width: 300px; margin: -48px -60px 0 20px; shape-outside: ellipse(50% 50% at 50% 50%); }
+.kicker-foco { background: none; border: 0; padding: 0; color: var(--coral-txt); }
+.fala, .foco-corpo .bancada-area, .foco-corpo .caderno { clear: both; }
+.fala-balao { border: 0; background: #E8F1F6; box-shadow: none; }
+.foco-rodape { background: #FBFDFE; border-top: 0; box-shadow: none; }
+.companheiro-gelo { background: #FBFDFE; border: 0; box-shadow: 0 8px 0 #7DB6D3; }
+
+@media (max-width: 880px) {
+  .inicio-topo { grid-template-columns: 1fr; gap: 20px; }
+  .revisao-cartao { grid-template-columns: 190px 1fr; gap: 18px 24px; }
+  .meta-semana { grid-column: 1 / -1; border-left: 0; padding-left: 0; }
+  .jornada-mapa .mundo { gap: 10px 28px; }
+}
+@media (max-width: 640px) {
+  .menu { background: #FBFDFE; box-shadow: none; border-top: 1.5px solid #C3D8E4; }
+  .cena-moldura { margin: 0 -14px; }
+  .revisao-cartao { grid-template-columns: 1fr; }
+  .rev-pintura { max-width: 270px; margin: 0 auto; }
+  .jornada-mapa .mundo { grid-template-columns: 1fr; gap: 6px; padding-bottom: 54px; }
+  .jornada-mapa .mundo:nth-child(even) .mundo-arte { order: 0; }
+  .jornada-mapa .mundo:not(:last-child)::after { display: none; }
+  .mundo-arte { margin: 0 -10px; }
+  .foco-corpo { padding: 14px 18px 24px; }
+  .licao-ideia .fala > .retrato { margin-bottom: -14px; position: relative; z-index: 1; }
+  .licao-ideia .fala .fala-balao { padding-top: 22px; }
+  .pintura-foco { float: none; display: block; width: 230px; margin: -8px auto 6px; }
+}

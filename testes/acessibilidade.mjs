@@ -6,7 +6,7 @@
 //
 // Uso, com o repositório servido localmente (python3 -m http.server 8000):
 //   npm i --no-save playwright axe-core
-//   node testes/acessibilidade.mjs [http://localhost:8000/]
+//   node testes/acessibilidade.mjs [http://localhost:8000/]      (MODO=celular confere só um tamanho)
 import { createRequire } from 'node:module';
 import { readFileSync } from 'node:fs';
 const require = createRequire(import.meta.url);
@@ -43,7 +43,25 @@ async function auditar(p, nome) {
   const pequenos = await p.evaluate(() => [...document.querySelectorAll('button,a,summary,input,select,[role="slider"],[role="radio"]')]
     .filter(e => { const r = e.getBoundingClientRect(); const st = getComputedStyle(e); return r.width > 0 && st.visibility !== 'hidden' && !e.closest('.visualmente-oculto') && (r.width < 24 || r.height < 24) && !e.closest('p, li, td, dd'); })
     .map(e => (e.textContent || e.getAttribute('aria-label') || e.tagName).trim().slice(0, 30)));
-  const erros = [...v, ...(sobra > 0 ? [`rolagem horizontal de ${sobra}px`] : []), ...pequenos.map(x => `alvo menor que 24px: ${x}`)];
+  // Foco à vista (WCAG 2.4.11): o que recebe foco não pode ficar atrás do topo nem do rodapé presos na tela
+  // (um campo alto pode ter uma ponta coberta, desde que sobrem 24 px ou mais à vista)
+  const cobertos = await p.evaluate(() => {
+    const presas = [...document.querySelectorAll('body *')].filter(e => ['sticky', 'fixed'].includes(getComputedStyle(e).position) && getComputedStyle(e).pointerEvents !== 'none' && e.getBoundingClientRect().height > 0);
+    const antes = document.activeElement, y = scrollY, out = [];
+    document.documentElement.style.scrollBehavior = 'auto';
+    antes?.blur?.(); // quem já está em foco não rolaria de novo
+    for (const e of document.querySelectorAll('main a[href], main button, main input, main select, main textarea, main summary, main [tabindex="0"]')) {
+      if (e.disabled || !e.getClientRects().length) continue;
+      e.focus();
+      if (document.activeElement !== e) continue;
+      const q = e.getBoundingClientRect(), m = q.top + q.height / 2, x = q.left + q.width / 2;
+      if (presas.some(b => { const k = b.getBoundingClientRect(); return !b.contains(e) && !e.contains(b) && m > k.top && m < k.bottom && x > k.left && x < k.right && Math.max(k.top - q.top, q.bottom - k.bottom) < 24; })) out.push((e.getAttribute('aria-label') || e.textContent || e.tagName).trim().slice(0, 30));
+    }
+    if (antes && antes !== document.body) antes.focus({ preventScroll: true }); else document.activeElement?.blur();
+    scrollTo(0, y); document.documentElement.style.scrollBehavior = '';
+    return out;
+  });
+  const erros = [...v, ...cobertos.map(x => `foco coberto por barra fixa: ${x}`), ...(sobra > 0 ? [`rolagem horizontal de ${sobra}px`] : []), ...pequenos.map(x => `alvo menor que 24px: ${x}`)];
   problemas += erros.length;
   console.log(`${erros.length ? '✗' : '✓'} ${nome}`);
   erros.forEach(e => console.log('    ' + e));
@@ -74,7 +92,7 @@ for (const [modo, opts] of [
   ['computador', { viewport: { width: 1280, height: 900 }, locale: 'pt-BR', bypassCSP: true }],
   ['celular', { ...devices['iPhone 13'], locale: 'pt-BR', bypassCSP: true }],
   ['320 px', { viewport: { width: 320, height: 640 }, locale: 'pt-BR', bypassCSP: true }],
-]) {
+].filter(([m]) => !process.env.MODO || m === process.env.MODO)) { // MODO=celular confere só um tamanho
   console.log(`\n== ${modo}`);
   const ctx = await b.newContext(opts);
   const p = await ctx.newPage();

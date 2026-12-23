@@ -4,6 +4,7 @@ import { t, tx, L } from './i18n.js';
 import { h, anunciar, limpar, fala, retorno, escolha, rico } from './ui.js';
 import { mascoteAnimado } from './mascote.js';
 import { abrirFoco } from './foco.js';
+import { pinturaMundo } from './cena.js';
 import * as E from './estado.js';
 import { criarBancada } from './bancadas.js';
 import { ev } from './metricas.js';
@@ -115,7 +116,7 @@ export function mostrarLicao(C, id, raiz, { aoComecar }) {
       p.tipo === 'termo' ? L('Entendi', 'Got it') : p.tipo === 'confira' ? t('comecarMissao') : L('Continuar', 'Continue'));
     let conteudo;
     if (p.tipo === 'ideia') {
-      conteudo = [h('p', { class: 'kicker-foco' }, `${t('mundo', { n: mundo.numero })} · ${t('licaoTitulo')}`),
+      conteudo = [pinturaMundo(mundo.numero, 'pintura-foco', false), h('p', { class: 'kicker-foco' }, `${t('mundo', { n: mundo.numero })} · ${t('licaoTitulo')}`),
         h('h1', { tabindex: '-1' }, tx(def.titulo)),
         fala(def.quem, ...[].concat(L0.ideia).map(x => rico(x)))];
     } else if (p.tipo === 'termo') {
@@ -172,6 +173,7 @@ export function abrirMissao(C, id, raiz, { aoTerminar, aoProxima }) {
     h('p', { class: 'small' }, h('a', { href: `#/licao/${id}` }, L('Rever a lição', 'Review the lesson'))));
   const area = h('section', { class: 'bancada-area' });
   limpar(f.corpo).append(h('div', { class: 'missao' },
+    pinturaMundo(mundo.numero, 'pintura-foco', false),
     h('p', { class: 'kicker-foco' }, `${t('mundo', { n: mundo.numero })} · ${L('Missão', 'Mission')}`),
     h('h1', { tabindex: '-1' }, tx(def.titulo)),
     area, caderno));

@@ -3,7 +3,7 @@
 // (o mesmo conceito num contexto novo, como pede o GDD) e as etapas que não dependem da bancada.
 // Caixas de Leitner: acertar empurra a pergunta para mais longe (1, 3, 7, 16 e 35 dias); errar a traz de volta.
 import { t, tx, L } from './i18n.js';
-import { h, anunciar, limpar, fala, retorno, escolha, rico } from './ui.js';
+import { h, s, anunciar, limpar, fala, retorno, escolha, rico } from './ui.js';
 import * as E from './estado.js';
 import { criarBancada } from './bancadas.js';
 import { conferirNumero } from './logica.js';
@@ -69,7 +69,7 @@ export function cartaoRevisao(C) {
   const txt = h('span', { class: 'meta-txt' });
   const desenharMeta = m => {
     txt.textContent = textoMeta(m, feitos);
-    limpar(pontos).append(...Array.from({ length: m }, (_, i) => h('i', { class: i < feitos ? 'on' : '' })));
+    limpar(pontos).append(...Array.from({ length: m }, (_, i) => s('svg', { viewBox: '0 0 34 20', class: i < feitos ? 'on' : '' }, s('path', { d: 'M1 10Q11 -3 24 8L33 2Q30 10 33 18L24 12Q11 23 1 10Z' }))));
   };
   const sel = h('select', { id: 'meta-semana' },
     [0, 1, 2, 3, 5].map(n => h('option', { value: n, selected: n === meta }, n ? L(`${n} ${n === 1 ? 'dia' : 'dias'} por semana`, `${n} ${n === 1 ? 'day' : 'days'} a week`) : L('Sem meta', 'No goal'))));
@@ -90,6 +90,7 @@ export function cartaoRevisao(C) {
     corpo = [h('p', {}, L('Conclua uma missão: as perguntas dela voltam aqui a partir de amanhã, em intervalos cada vez maiores.', 'Complete a mission: its questions come back here from tomorrow, at growing intervals.'))];
   }
   return h('section', { class: 'revisao-cartao', 'aria-labelledby': 'rev-t' },
+    h('img', { class: 'pintura rev-pintura', src: 'img/cenas/pesca.webp', alt: '', width: 760, height: 540, loading: 'lazy', decoding: 'async' }),
     h('div', { class: 'rev-corpo' }, h('h2', { id: 'rev-t' }, L('Revisão do dia', 'Daily review')), ...corpo),
     h('div', { class: 'meta-semana' }, h('label', { for: 'meta-semana' }, L('Meta semanal (opcional)', 'Weekly goal (optional)')), sel, pontos, txt));
 }

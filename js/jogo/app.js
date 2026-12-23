@@ -2,8 +2,8 @@
 // #/ (início: cena, jornada e os 14 mundos), #/diagnostico, #/diario, #/revisao, #/certificado,
 // #/licao/<missao> e #/missao/<missao> (tela focada). #/mapa e #/antes, de versões antigas, abrem o início.
 import { t, tx, L, setLang, getLang } from './i18n.js';
-import { h, s, anunciar, limpar, retrato, rico, retorno } from './ui.js';
-import { cenaPorto } from './cena.js';
+import { h, s, anunciar, limpar, retrato, rico, retorno, icone } from './ui.js';
+import { cenaPorto, pinturaMundo } from './cena.js';
 import { mascoteAnimado, retratoVivo } from './mascote.js';
 import { abrirFoco, fecharFoco } from './foco.js';
 import { xpTotal, nivelAtual, sequencia, liberada, proxima, feita } from './jornada.js';
@@ -88,7 +88,7 @@ function abrirAjustes() {
   } }, t('apagarProgresso'));
   const fechar = () => { dlg.close(); dlg.remove(); voltar?.focus?.(); };
   const dlg = h('dialog', { class: 'ajustes', 'aria-labelledby': 'aj-t' },
-    h('div', { class: 'aj-cab' }, h('h2', { id: 'aj-t' }, t('ajustes')), h('button', { class: 'botao-icone', type: 'button', 'aria-label': t('fechar'), onclick: () => fechar() }, '✕')),
+    h('div', { class: 'aj-cab' }, h('h2', { id: 'aj-t' }, t('ajustes')), h('button', { class: 'botao-icone', type: 'button', 'aria-label': t('fechar'), onclick: () => fechar() }, icone('fechar'))),
     caixa(t('textoMaior'), !!a.textoMaior, v => E.ajustar('textoMaior', v)),
     caixa(t('contraste'), !!a.contraste, v => E.ajustar('contraste', v)),
     caixa(t('animacoes'), !document.documentElement.classList.contains('sem-movimento'), v => E.ajustar('animacoes', v)),
@@ -113,11 +113,11 @@ function statusMissao(id) {
   const st = E.estado();
   const r = st.missoes[id];
   const total = C.missoes[id].etapas.length;
-  if (r?.concluida) return { classe: 'concluida', texto: `${t('concluida')} · ${t(`nivel${nivel(r, total) || 1}`)}`, icone: '✓' };
-  if (!liberada(C, st, id)) return { classe: 'travada', texto: L('Conclua a missão anterior', 'Finish the previous mission'), icone: '🔒' };
-  if (r?.pulada && !(r.passo > 0)) return { classe: 'pulada', texto: L('Você já sabe · pode jogar quando quiser', 'You already know it · play any time'), icone: '✓' };
-  if (r && (r.passo > 0 || Object.keys(r.etapas || {}).length)) return { classe: 'andamento', texto: t('emAndamento'), icone: '▶' };
-  return { classe: 'nova', texto: t('nova'), icone: '▶' };
+  if (r?.concluida) return { classe: 'concluida', texto: `${t('concluida')} · ${t(`nivel${nivel(r, total) || 1}`)}`, icone: 'visto' };
+  if (!liberada(C, st, id)) return { classe: 'travada', texto: L('Conclua a missão anterior', 'Finish the previous mission'), icone: 'cadeado' };
+  if (r?.pulada && !(r.passo > 0)) return { classe: 'pulada', texto: L('Você já sabe · pode jogar quando quiser', 'You already know it · play any time'), icone: 'visto' };
+  if (r && (r.passo > 0 || Object.keys(r.etapas || {}).length)) return { classe: 'andamento', texto: t('emAndamento'), icone: 'seguir' };
+  return { classe: 'nova', texto: t('nova'), icone: 'seguir' };
 }
 
 // Instrumento polar do painel: mostrador redondo (decorativo) + número e rótulo em texto
@@ -156,7 +156,7 @@ function telaInicio() {
 
   const ave = retratoVivo('inicio-ave');
   const botao = def
-    ? h('a', { class: 'btn primario btn-jornada', href: destinoMissao(id), onclick: () => E.marcarAntes() }, h('span', { 'aria-hidden': 'true' }, '▶ '), primeiraVez ? L('Começar a jornada', 'Start the journey') : L('Continuar a jornada', 'Continue the journey'))
+    ? h('a', { class: 'btn primario btn-jornada', href: destinoMissao(id), onclick: () => E.marcarAntes() }, icone('seguir'), primeiraVez ? L('Começar a jornada', 'Start the journey') : L('Continuar a jornada', 'Continue the journey'))
     : h('a', { class: 'btn primario btn-jornada', href: '#/certificado' }, L('Ver o certificado', 'See the certificate'));
   const fracNivel = nv.prox ? (total - nv.base) / (nv.prox - nv.base) : 1;
 
@@ -195,25 +195,25 @@ function telaInicio() {
       const f = futuros[numero];
       return h('li', { class: 'mundo mundo-futuro' },
         h('div', { class: 'mundo-cab' }, h('span', { class: 'mundo-num' }, numero),
-          h('div', {}, h('h3', {}, h('span', { lang: 'en' }, f.nome), h('span', { class: 'cadeado', 'aria-hidden': 'true' }, ' 🔒')),
+          h('div', {}, h('h3', {}, h('span', { lang: 'en' }, f.nome), icone('cadeado', 'cadeado')),
             h('p', { class: 'mundo-tema' }, tx(f.tema)), h('p', { class: 'em-breve' }, t('emBreve')))));
     }
     const feitos = m.missoes.filter(x => st.missoes[x]?.concluida).length;
     const aqui = id && m.missoes.includes(id);
-    return h('li', { class: `mundo${aqui ? ' mundo-atual' : ''}${feitos === m.missoes.length ? ' mundo-feito' : ''}` },
-      aqui ? mascoteAnimado({ tamanho: 'mini', classe: 'ave-iceberg' }).el : null,
-      feitos === m.missoes.length ? h('span', { class: 'bandeira-iceberg', 'aria-hidden': 'true' }) : null,
-      h('div', { class: 'mundo-cab' },
-        h('span', { class: `mundo-num ${feitos === m.missoes.length ? 'completo' : ''}` }, numero),
+    const completo = feitos === m.missoes.length;
+    return h('li', { class: `mundo${aqui ? ' mundo-atual' : ''}${completo ? ' mundo-feito' : ''}` },
+      h('div', { class: 'mundo-arte' }, pinturaMundo(numero)),
+      h('div', { class: 'mundo-texto' }, h('div', { class: 'mundo-cab' },
+        h('span', { class: `mundo-num ${completo ? 'completo' : ''}` }, numero),
         h('div', {}, h('h3', {}, h('span', { lang: 'en' }, m.nome)), h('p', { class: 'mundo-tema' }, `${tx(m.tema)} · ${feitos}/${m.missoes.length}`))),
       h('ol', { class: 'trilha-missoes' }, m.missoes.map(x => {
         const sm = statusMissao(x);
         const atual = x === id;
-        const conteudo = [h('span', { class: 'no-icone', 'aria-hidden': 'true' }, sm.icone), h('span', { class: 'no-texto' }, h('b', {}, tx(C.missoes[x].titulo)), h('span', { class: 'ml-status' }, atual ? L('Próxima da jornada', 'Next on the journey') : sm.texto))];
+        const conteudo = [h('span', { class: 'no-icone', 'aria-hidden': 'true' }, icone(sm.icone)), h('span', { class: 'no-texto' }, h('b', {}, tx(C.missoes[x].titulo)), h('span', { class: 'ml-status' }, atual ? L('Próxima da jornada', 'Next on the journey') : sm.texto))];
         return h('li', {}, sm.classe === 'travada'
           ? h('span', { class: `missao-link ${sm.classe}`, 'aria-disabled': 'true' }, ...conteudo)
           : h('a', { class: `missao-link ${sm.classe}${atual ? ' atual' : ''}`, href: destinoMissao(x), 'aria-current': atual ? 'step' : null }, ...conteudo));
-      })));
+      }))));
   };
 
   limpar(raiz).append(h('article', { class: 'inicio envelope' },
@@ -277,6 +277,7 @@ function telaDiagnostico() {
       else resultado();
     } }, L('Verificar', 'Check'));
     limpar(f.corpo).append(
+      pinturaMundo(mundo.numero, 'pintura-foco', false),
       h('p', { class: 'kicker-foco' }, `${t('mundo', { n: mundo.numero })} · ${tx(def.titulo)}`),
       h('h1', { tabindex: '-1' }, L('Já sei um pouco', 'I know a bit')),
       rico(q.pergunta, 'p', { class: 'pergunta-diag' }), grupo, ret);

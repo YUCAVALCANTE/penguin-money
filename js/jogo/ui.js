@@ -45,7 +45,11 @@ export function svgUso(simbolo, viewBox, classe) {
   return s('svg', { viewBox, 'aria-hidden': 'true', class: classe }, s('use', { href: `#${simbolo}` }));
 }
 
-// Retratos: o Penguin é o pinguim desenhado na página; Nara e Téo usam emblemas (o GDD só define o mascote).
+// Ícones de traço da própria página (nada de emoji)
+const ICONES = { visto: 'M5 13l4.500 4.500L19 7', seguir: 'M8 5.500l10 6.500l-10 6.500Z', cadeado: 'M7 11V8a5 5 0 0 1 10 0v3M5.500 11h13v9h-13ZM12 14.500v2', aberto: 'M12 5a7 7 0 1 0 .01 0', fechar: 'M6 6l12 12M18 6L6 18' };
+export const icone = (nome, classe = '') => s('svg', { viewBox: '0 0 24 24', class: `icone icone-${nome} ${classe}`, 'aria-hidden': 'true', focusable: 'false' }, s('path', { d: ICONES[nome] }));
+
+// Retratos: o Penguin (pinguim-rei), Nara (albatroz-de-sobrancelha) e Téo (foca), desenhados na página.
 export function retrato(quem, classe = '') {
   return s('svg', { viewBox: '0 0 120 120', 'aria-hidden': 'true', class: `retrato retrato-${quem} ${classe}` }, s('use', { href: `#retrato-${quem}` }));
 }
