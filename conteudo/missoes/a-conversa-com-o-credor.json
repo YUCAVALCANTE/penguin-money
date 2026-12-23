@@ -412,8 +412,8 @@
     "opcoes": [
      {
       "texto": {
-       "pt": "Usar o limite livre do cartão, já que a fatura zerou",
-       "en": "Use the card's free limit, since the bill is at zero"
+       "pt": "Usar o limite livre do cartão nas compras do mês, já que a fatura zerou",
+       "en": "Use the card's free limit for the month's shopping, since the bill is at zero"
       },
       "ok": false,
       "fb": {
@@ -504,8 +504,8 @@
     },
     {
      "texto": {
-      "pt": "Aumenta a dívida, porque muda de banco",
-      "en": "It increases the debt, because it changes bank"
+      "pt": "Aumenta a dívida, porque mudar de banco soma um empréstimo ao que já existia",
+      "en": "It increases the debt, because changing bank adds a loan to the one he had"
      },
      "ok": false,
      "fb": {

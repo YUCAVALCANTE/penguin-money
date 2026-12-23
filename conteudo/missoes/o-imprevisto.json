@@ -236,8 +236,8 @@
     "opcoes": [
      {
       "texto": {
-       "pt": "Não: o curso atrasou, então a reserva só atrapalhou",
-       "en": "No: the course got delayed, so the fund only got in the way"
+       "pt": "Não: o curso atrasou, então a reserva só atrapalhou; era melhor ter posto tudo no curso e pedido emprestado",
+       "en": "No: the course got delayed, so the fund only got in the way; better to put it all in the course and borrow"
       },
       "ok": false,
       "fb": {
@@ -362,8 +362,8 @@
     "opcoes": [
      {
       "texto": {
-       "pt": "Usar a reserva: promoção também é oportunidade",
-       "en": "Use the fund: a sale is an opportunity too"
+       "pt": "Usar a reserva: promoção também é imprevisto, e dá para repor o dinheiro depois",
+       "en": "Use the fund: a sale is a surprise too, and the money can always be put back later on"
       },
       "ok": false,
       "fb": {
@@ -432,8 +432,8 @@
    "opcoes": [
     {
      "texto": {
-      "pt": "Menor, porque nos meses bons ele ganha mais",
-      "en": "Smaller, because he earns more in good months"
+      "pt": "Menor, porque nos meses bons ele ganha mais e consegue repor tudo bem rápido",
+      "en": "Smaller, because he earns more in good months and can build it back up very quickly"
      },
      "ok": false,
      "fb": {
@@ -518,8 +518,8 @@
      },
      {
       "texto": {
-       "pt": "Para render o máximo possível",
-       "en": "To earn as much as possible"
+       "pt": "Para render o máximo possível, mesmo que o dinheiro fique preso",
+       "en": "To earn as much as possible, even if the money gets locked away"
       },
       "ok": false,
       "fb": {

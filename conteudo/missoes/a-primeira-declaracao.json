@@ -104,8 +104,8 @@
    "opcoes": [
     {
      "texto": {
-      "pt": "toda a renda",
-      "en": "all of their income"
+      "pt": "toda a renda, inclusive a que estava nas faixas de baixo",
+      "en": "all of their income, including the part in the lower brackets"
      },
      "ok": false,
      "fb": {
@@ -290,8 +290,8 @@
     "opcoes": [
      {
       "texto": {
-       "pt": "Ele ganha menos: passa a pagar 20% sobre tudo",
-       "en": "He takes home less: he pays 20% on everything"
+       "pt": "Ele ganha menos: passa a pagar 20% de imposto sobre tudo",
+       "en": "He takes home less: he now pays 20% tax on everything"
       },
       "ok": false,
       "fb": {
@@ -469,8 +469,8 @@
     "opcoes": [
      {
       "texto": {
-       "pt": "a alíquota da faixa mais alta",
-       "en": "the highest bracket's rate"
+       "pt": "a alíquota da faixa mais alta que você atinge",
+       "en": "the rate of the highest bracket that you reach"
       },
       "ok": false,
       "fb": {

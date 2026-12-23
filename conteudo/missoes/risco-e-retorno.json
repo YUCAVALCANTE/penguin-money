@@ -413,8 +413,8 @@
      },
      {
       "texto": {
-       "pt": "Aumentou o retorno em todos os cenários",
-       "en": "It raised the return in every scenario"
+       "pt": "Aumentou o retorno em todos os cenários, do pior até o melhor deles",
+       "en": "It raised the return in every single scenario, from the worst to the best"
       },
       "ok": false,
       "fb": {
@@ -460,8 +460,8 @@
     "opcoes": [
      {
       "texto": {
-       "pt": "Porque o Título sempre rende mais",
-       "en": "Because the Bond always earns more"
+       "pt": "Porque o Título sempre rende mais, qualquer que seja o prazo ou o ano em que ele precisar",
+       "en": "Because the Bond always earns more, whatever the horizon or the year in which he needs it"
       },
       "ok": false,
       "fb": {
@@ -552,8 +552,8 @@
     },
     {
      "texto": {
-      "pt": "Que vale entrar com pouco, para testar",
-      "en": "That it's worth going in with a little, to test"
+      "pt": "Que vale entrar com pouco, para testar, e aumentar se os primeiros meses pagarem",
+      "en": "That it's worth going in with a little, to test, and adding more if it pays at first"
      },
      "ok": false,
      "fb": {

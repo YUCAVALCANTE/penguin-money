@@ -80,7 +80,7 @@ peixe_caro = {
                         "meta": {"condicoes": [{"stat": "periodos", "op": ">=", "valor": 10, "texto": P("Chegar a 10 anos", "Reach 10 years")}]}, "solucao": {"periodos": 10}},
             "esperarMeta": True,
             "resposta": {"tipo": "escolha", "pergunta": P("Em 10 anos, o que aconteceu com o poder de compra da caixinha?", "In 10 years, what happened to the pot's purchasing power?"), "opcoes": [
-                op("Subiu 79%, como o saldo", "It rose 79%, like the balance", False, "O saldo subiu 79%, mas a cesta subiu 116%. Compare as duas linhas.", "The balance rose 79%, but the basket rose 116%. Compare the two lines."),
+                op("Subiu 79%, igual ao saldo: compra quase o dobro", "It rose 79%, like the balance: it buys almost double", False, "O saldo subiu 79%, mas a cesta subiu 116%. Compare as duas linhas.", "The balance rose 79%, but the basket rose 116%. Compare the two lines."),
                 op("Caiu: compra só uns 83% de uma cesta", "It fell: it buys only about 83% of a basket", True, "Isso: 1.791 ÷ 2.159 ≈ 0,83. Rendeu, mas menos que os preços.", "Right: 1,791 ÷ 2,159 ≈ 0.83. It earned, but less than prices rose."),
                 op("Ficou igual, porque os dois cresceram", "It stayed the same, because both grew", False, "Cresceram em ritmos diferentes: 6% contra 8% ao ano.", "They grew at different paces: 6% against 8% a year."),
             ]},
@@ -223,7 +223,7 @@ reajuste = {
                  "resposta": {"tipo": "escolha", "opcoes": [
                      op("Porque o índice oficial está errado", "Because the official index is wrong", False, "Ele mede uma cesta média, de muita gente. Não é erro.", "It measures an average basket for many people. It's not a mistake."),
                      op("Porque o peso de cada grupo no seu gasto é diferente da cesta média", "Because each group's weight in your spending differs from the average basket", True, "Isso: quem gasta mais com o que subiu sente mais.", "Right: whoever spends more on what rose feels it more."),
-                     op("Porque inflação só vale para empresas", "Because inflation only applies to companies", False, "Inflação mexe com o preço de tudo o que as pessoas compram.", "Inflation affects the price of everything people buy.")]}}],
+                     op("Porque inflação só vale para empresas, e as famílias só sentem parte dela", "Because inflation only applies to companies, and families only feel part of it", False, "Inflação mexe com o preço de tudo o que as pessoas compram.", "Inflation affects the price of everything people buy.")]}}],
     "diario": P("Sua inflação depende dos pesos do seu gasto: some peso × alta de cada grupo. Metas de longo prazo precisam ser corrigidas pela inflação (preço × (1 + inflação)^anos) antes de dividir pelos meses. Contratos com reajuste por índice sobem pelo índice do período.",
                 "Your inflation depends on the weights of your spending: add up weight × rise for each group. Long-term goals must be adjusted for inflation (price × (1 + inflation)^years) before dividing by the months. Index-linked contracts rise by the period's index."),
 }
@@ -328,7 +328,7 @@ mapa_dividas = {
         "resposta": {"tipo": "escolha", "pergunta": P("Que método combina com o que ela contou?", "Which method fits what she said?"), "opcoes": [
             op("Bola de neve: quitar logo a menor dá a vitória rápida que ela precisa", "Snowball: clearing the smallest soon gives her the quick win she needs", True, "Isso. Pode custar um pouco mais de juros, mas um plano seguido vence um plano abandonado.", "Right. It may cost a little more interest, but a plan she follows beats a plan she drops."),
             op("Nenhum: com cinco dívidas, só um empréstimo novo resolve", "Neither: with five debts, only a new loan fixes it", False, "Trocar por dívida mais barata pode ajudar, mas não substitui um método.", "Swapping for cheaper debt can help, but doesn't replace a method."),
-            op("Pagar um pouco de cada, sem ordem", "Pay a little of each, in no order", False, "Espalhar o extra deixa todas abertas por mais tempo: nenhuma acaba logo.", "Spreading the extra keeps them all open longer: none finishes soon."),
+            op("Pagar um pouco de cada uma, sem ordem, até todas acabarem no mesmo mês", "Pay a little of each, in no order, until all of them end in the same month", False, "Espalhar o extra deixa todas abertas por mais tempo: nenhuma acaba logo.", "Spreading the extra keeps them all open longer: none finishes soon."),
         ]},
         "pistas": [P("O que ela mais precisa: pagar menos juros ou ver progresso?", "What does she need most: less interest or visible progress?"),
                    P("Qual método fecha uma dívida mais cedo?", "Which method closes a debt sooner?"),
@@ -427,7 +427,7 @@ credor = {
             "quem": "nara",
             "pergunta": [P("Téo pegou o empréstimo da Cooperativa e quitou o cartão. A fatura chegou zerada. No mês seguinte, uma loja oferece \"crédito pré-aprovado no cartão\".", "Téo took the Cooperative loan and paid off the card. The bill came at zero. The next month, a shop offers \"pre-approved credit on the card\".")],
             "resposta": {"tipo": "escolha", "pergunta": P("O que protege a troca de dívida que Téo acabou de fazer?", "What protects the debt swap Téo just made?"), "opcoes": [
-                op("Usar o limite livre do cartão, já que a fatura zerou", "Use the card's free limit, since the bill is at zero", False, "Aí Téo fica com o empréstimo **e** uma fatura nova: as duas dívidas.", "Then Téo has the loan **and** a new bill: both debts."),
+                op("Usar o limite livre do cartão nas compras do mês, já que a fatura zerou", "Use the card's free limit for the month's shopping, since the bill is at zero", False, "Aí Téo fica com o empréstimo **e** uma fatura nova: as duas dívidas.", "Then Téo has the loan **and** a new bill: both debts."),
                 op("Baixar o limite do cartão e só usar o que cabe pagar inteiro na fatura", "Lower the card limit and only use what can be paid in full on the bill", True, "Isso: a troca só funciona se a dívida cara não voltar.", "Right: the swap only works if the expensive debt doesn't come back."),
                 op("Pegar outro empréstimo para ter folga", "Take another loan to have breathing room", False, "Mais dívida não é folga: é mais parcela e mais juros.", "More debt isn't breathing room: it's more payments and more interest."),
             ]},
@@ -443,7 +443,7 @@ credor = {
         "resposta": {"tipo": "escolha", "pergunta": P("O que a portabilidade faz pelo primo de Téo?", "What does portability do for Téo's cousin?"), "opcoes": [
             op("Nada: a dívida continua de ₳ 5.000", "Nothing: the debt is still ₳ 5,000", False, "O saldo é o mesmo, mas cada mês cobra menos juros sobre ele.", "The balance is the same, but each month charges less interest on it."),
             op("Diminui os juros de cada mês e o custo total, sem dívida nova", "It lowers each month's interest and the total cost, without new debt", True, "Isso: no 1º mês, ₳ 125 de juros em vez de ₳ 200.", "Right: in month 1, ₳ 125 of interest instead of ₳ 200."),
-            op("Aumenta a dívida, porque muda de banco", "It increases the debt, because it changes bank", False, "Mudar de banco não aumenta o saldo; sem tarifa, só a taxa muda.", "Changing bank doesn't raise the balance; with no fee, only the rate changes."),
+            op("Aumenta a dívida, porque mudar de banco soma um empréstimo ao que já existia", "It increases the debt, because changing bank adds a loan to the one he had", False, "Mudar de banco não aumenta o saldo; sem tarifa, só a taxa muda.", "Changing bank doesn't raise the balance; with no fee, only the rate changes."),
         ]},
         "pistas": [P("Compare os juros do primeiro mês nas duas taxas.", "Compare the first month's interest at both rates."),
                    P("4% de 5.000 e 2,5% de 5.000.", "4% of 5,000 and 2.5% of 5,000."),
@@ -500,7 +500,7 @@ golpes = {
             "pergunta": P("Alguém liga dizendo ser do seu banco e pede o código que chegou por mensagem. O que fazer?", "Someone calls saying they're from your bank and asks for the code that came by text. What do you do?"),
             "opcoes": [op("Passar o código, já que sabem seu nome", "Give the code, since they know your name", False, "Golpistas compram listas com nomes. Banco não pede código.", "Scammers buy lists with names. Banks don't ask for codes."),
                        op("Desligar e ligar para o número oficial do banco", "Hang up and call the bank's official number", True, "Isso: canal que você mesmo procurou.", "Right: a channel you looked up yourself."),
-                       op("Pedir o nome do atendente e passar o código", "Ask for the agent's name and give the code", False, "Nome não prova nada. Não passe o código.", "A name proves nothing. Don't give the code.")],
+                       op("Pedir o nome do atendente, anotar e só então passar o código", "Ask for the agent's name, note it down and only then give the code", False, "Nome não prova nada. Não passe o código.", "A name proves nothing. Don't give the code.")],
         },
     },
     "etapas": [
@@ -545,7 +545,7 @@ golpes = {
             "resposta": {"tipo": "escolha", "pergunta": P("O que a tia de Téo deve fazer?", "What should Téo's aunt do?"), "opcoes": [
                 op("Transferir rápido, antes que a compra passe", "Transfer quickly, before the purchase goes through", False, "A pressa é o gancho. Banco nenhum pede para transferir para \"conta de segurança\".", "Rush is the hook. No bank asks you to transfer to a \"safety account\"."),
                 op("Desligar e ligar ela mesma para o número do verso do cartão", "Hang up and call the number on the back of the card herself", True, "Isso: se houver mesmo compra estranha, o banco resolve por ali.", "Right: if there really is an odd purchase, the bank sorts it out there."),
-                op("Pedir o nome e o número do atendente e então transferir", "Ask for the agent's name and number, then transfer", False, "Nome e número inventados não provam nada.", "A made-up name and number prove nothing."),
+                op("Pedir o nome e o número do atendente, anotar tudo e então transferir", "Ask for the agent's name and number, write them down and only then transfer", False, "Nome e número inventados não provam nada.", "A made-up name and number prove nothing."),
             ]},
             "pistas": [P("Quais ganchos aparecem na ligação?", "Which hooks show up in the call?"),
                        P("Quem escolheu o canal: a tia ou quem ligou?", "Who chose the channel: the aunt or the caller?"),
@@ -557,7 +557,7 @@ golpes = {
         "quem": "penguin",
         "pergunta": [P("Na peixaria, um cliente leva ₳ 380 em peixe e mostra no celular: \"já paguei, olha o comprovante\". O dinheiro ainda não aparece na conta da peixaria.", "At the fishmonger's, a customer takes ₳ 380 of fish and shows their phone: \"I've paid, look at the receipt\". The money isn't in the shop's account yet.")],
         "resposta": {"tipo": "escolha", "pergunta": P("O que a peixaria deve fazer antes de entregar o peixe?", "What should the shop do before handing over the fish?"), "opcoes": [
-            op("Aceitar o comprovante: tem até o logotipo do banco", "Accept the receipt: it even has the bank's logo", False, "Logotipo se copia. Comprovante pode ser falso ou de um pagamento só agendado.", "A logo can be copied. A receipt can be fake or for a payment only scheduled."),
+            op("Aceitar o comprovante: tem até o logotipo do banco e o horário", "Accept the receipt: it even has the bank's logo and the time", False, "Logotipo se copia. Comprovante pode ser falso ou de um pagamento só agendado.", "A logo can be copied. A receipt can be fake or for a payment only scheduled."),
             op("Conferir no próprio aplicativo se o dinheiro entrou", "Check in its own app that the money arrived", True, "Isso: o que vale é o saldo da peixaria, não a tela do cliente.", "Right: what counts is the shop's balance, not the customer's screen."),
             op("Tirar foto do comprovante e liberar", "Take a photo of the receipt and let it go", False, "A foto guarda a prova do golpe, mas o peixe já foi.", "The photo keeps proof of the scam, but the fish is gone."),
         ]},
@@ -570,7 +570,7 @@ golpes = {
                  "resposta": {"tipo": "escolha", "opcoes": [
                      op("Porque o governo fecha todas", "Because the government shuts them all", False, "Algumas são fechadas antes, mas o motivo de fundo é matemático.", "Some are shut first, but the underlying reason is mathematical."),
                      op("Porque precisa de gente nova sem fim e a gente acaba", "Because it needs endless new people and people run out", True, "Isso: de 5 em 5, a cidade acaba no nível 8.", "Right: fivefold, the city runs out at level 8."),
-                     op("Porque os fundadores sempre perdem dinheiro", "Because the founders always lose money", False, "Os de cima costumam ganhar; quem perde é a maioria, que entrou depois.", "Those at the top usually win; the majority, who joined later, lose.")]}}],
+                     op("Porque os fundadores sempre perdem dinheiro e desistem cedo", "Because the founders always lose their money and give up early", False, "Os de cima costumam ganhar; quem perde é a maioria, que entrou depois.", "Those at the top usually win; the majority, who joined later, lose.")]}}],
     "diario": P("Golpes usam pressa, promessa boa demais, segredo e pedido de código, senha, taxa ou transferência. Pare, desligue e confira por um canal oficial que você mesmo procurou. Pirâmide precisa de gente nova sem fim e sempre quebra. Quem recebe confere o dinheiro na própria conta, não no comprovante dos outros.",
                 "Scams use rush, a too-good promise, secrecy and a request for a code, password, fee or transfer. Stop, hang up and check through an official channel you looked up yourself. A pyramid needs endless new people and always collapses. Whoever receives checks the money in their own account, not in someone else's receipt."),
 }
@@ -629,11 +629,11 @@ seguro = {
             "quem": "penguin",
             "pergunta": [P("O seguro do barco custa **₳ 450 por ano**, mais que os ₳ 300 da perda esperada. Então é dinheiro jogado fora, né?", "The boat insurance costs **₳ 450 a year**, more than the ₳ 300 expected loss. So it's money thrown away, right?")],
             "previsao": {"pergunta": P("Para Penguin e Téo, o seguro do barco…", "For Penguin and Téo, the boat insurance…"),
-                         "opcoes": [P("não vale: custa mais que a perda esperada", "isn't worth it: it costs more than the expected loss"), P("pode valer: perder o barco seria um rombo que eles não pagariam", "may be worth it: losing the boat would be a hole they couldn't pay")], "certa": 1,
+                         "opcoes": [P("não vale: custa mais que a perda esperada, e isso basta para decidir", "isn't worth it: it costs more than the expected loss, and that settles it"), P("pode valer: perder o barco seria um rombo que eles não pagariam", "may be worth it: losing the boat would be a hole they couldn't pay")], "certa": 1,
                          "explica": P("Na média, o prêmio custa mais. Mas sem o barco, os dois perdem o trabalho e ₳ 15.000 que não têm. Seguro é para isso.", "On average, the premium costs more. But without the boat, both lose their work and ₳ 15,000 they don't have. That's what insurance is for.")},
             "resposta": {"tipo": "escolha", "pergunta": P("Por que um seguro pode valer a pena mesmo custando mais que a perda esperada?", "Why can insurance be worth it even when it costs more than the expected loss?"), "opcoes": [
                 op("Porque troca uma perda grande e incerta por um custo pequeno e certo", "Because it swaps a large, uncertain loss for a small, certain cost", True, "Isso: protege contra o rombo que derrubaria o orçamento e o trabalho.", "Right: it protects against the hole that would knock down the budget and the work."),
-                op("Porque a seguradora sempre perde dinheiro", "Because the insurer always loses money", False, "Na média ela ganha: o prêmio passa da perda esperada.", "On average it wins: the premium beats the expected loss."),
+                op("Porque a seguradora sempre perde dinheiro, e o cliente fica com essa diferença", "Because the insurer always loses money, and the customer pockets the difference", False, "Na média ela ganha: o prêmio passa da perda esperada.", "On average it wins: the premium beats the expected loss."),
                 op("Porque todo seguro é obrigatório", "Because all insurance is mandatory", False, "Alguns são obrigatórios por lei; este é escolha.", "Some are required by law; this one is a choice."),
             ]},
             "pistas": [P("Pense no pior caso: o barco some. O que acontece com os dois?", "Think of the worst case: the boat is gone. What happens to the two?"),
@@ -675,7 +675,7 @@ seguro = {
                  "resposta": {"tipo": "escolha", "opcoes": [
                      op("Desistir: quem comprou assumiu o risco", "Give up: the buyer took the risk", False, "Quem compra tem direitos: produto com defeito tem conserto, troca ou devolução previstos.", "Buyers have rights: faulty products have repair, exchange or refund remedies."),
                      op("Registrar a reclamação na empresa, guardar o protocolo e, sem solução, ir ao órgão de defesa do consumidor", "Complain to the company, keep the reference number and, with no fix, go to the consumer protection agency", True, "Isso: canal oficial e registro de tudo.", "Right: official channel and a record of everything."),
-                     op("Postar a nota fiscal e os dados do cartão para provar", "Post the receipt and card details to prove it", False, "Nunca exponha dados do cartão.", "Never expose card details.")]}}],
+                     op("Postar a nota fiscal e os dados do cartão nas redes, para provar a compra e fazer a empresa responder logo", "Post the receipt and card details on social media, to prove the purchase and make the company reply soon", False, "Nunca exponha dados do cartão.", "Never expose card details.")]}}],
     "diario": P("Seguro divide um risco: prêmio pequeno e certo contra perda grande e incerta. Perda esperada = chance × valor; o prêmio costuma passar dela, então segure o que te derrubaria e deixe o pequeno para a reserva. Com franquia, a seguradora paga o prejuízo menos a franquia.",
                 "Insurance shares a risk: a small, certain premium against a large, uncertain loss. Expected loss = chance × amount; the premium usually beats it, so insure what would knock you down and leave the small stuff to savings. With a deductible, the insurer pays the loss minus the deductible."),
 }
@@ -766,7 +766,7 @@ potes = {
             "quem": "nara",
             "pergunta": [P("Lembra do exemplo de Téo? Um imprevisto de ₳ 1.000 pago no rotativo a 12% ao mês custa ₳ 120 de juros **num mês só**.", "Remember Téo's example? A ₳ 1,000 surprise paid on revolving credit at 12% a month costs ₳ 120 of interest **in a single month**.")],
             "resposta": {"tipo": "escolha", "pergunta": P("Onde Penguin deve deixar a reserva de ₳ 3.000?", "Where should Penguin keep the ₳ 3,000 fund?"), "opcoes": [
-                op("No Depósito Maré: rende ₳ 173 a mais", "In the Maré Deposit: it earns ₳ 173 more", False, "Os ₳ 173 a mais somem com um mês de rotativo se a reserva estiver presa.", "The extra ₳ 173 vanish with one month of revolving credit if the fund is locked."),
+                op("No Depósito Maré: rende ₳ 173 a mais, e imprevisto quase nunca acontece mesmo", "In the Maré Deposit: it earns ₳ 173 more, and surprises hardly ever happen anyway", False, "Os ₳ 173 a mais somem com um mês de rotativo se a reserva estiver presa.", "The extra ₳ 173 vanish with one month of revolving credit if the fund is locked."),
                 op("Na Conta Cais: rende um pouco menos, mas está lá no dia do imprevisto", "In the Cais Account: it earns a bit less, but it's there on the day of the surprise", True, "Isso: a reserva precisa de liquidez. O Depósito Maré pode servir para uma meta com data.", "Right: the fund needs liquidity. The Maré Deposit can serve a goal with a date."),
                 op("Metade em cada, para ter os dois", "Half in each, to have both", False, "Metade presa é metade da reserva que não aparece na emergência.", "Half locked is half the fund missing in an emergency."),
             ]},
@@ -780,7 +780,7 @@ potes = {
         "quem": "teo",
         "pergunta": [P("Coloquei ₳ 2.000 num depósito que só paga juros se eu deixar **12 meses**; se tirar antes, recebo só o que pus. No **mês 5**, o motor do barco pifou e o conserto custa ₳ 1.500.", "I put ₳ 2,000 in a deposit that only pays interest if I leave it **12 months**; if I take it out early, I get back only what I put in. In **month 5**, the boat engine died and the repair costs ₳ 1,500.")],
         "resposta": {"tipo": "escolha", "pergunta": P("O que esse caso mostra?", "What does this case show?"), "opcoes": [
-            op("Que Téo deveria ter procurado o maior rendimento", "That Téo should have looked for the highest return", False, "Rendimento maior costuma vir com mais prazo, o problema dele.", "Higher return usually comes with a longer term, his problem."),
+            op("Que Téo deveria ter procurado o maior rendimento, para o imprevisto pesar menos no bolso", "That Téo should have looked for the highest return, so that the surprise would weigh less on him", False, "Rendimento maior costuma vir com mais prazo, o problema dele.", "Higher return usually comes with a longer term, his problem."),
             op("Que dinheiro para imprevistos não pode ficar preso: Téo perde os juros ou cai no crédito caro", "That money for surprises can't be locked: Téo loses the interest or falls into expensive credit", True, "Isso: liquidez é o trabalho da reserva.", "Right: liquidity is the fund's job."),
             op("Que depósitos a prazo são golpe", "That term deposits are scams", False, "Não são: servem bem para dinheiro com data, não para imprevistos.", "They're not: they suit money with a date, not surprises."),
         ]},
@@ -791,7 +791,7 @@ potes = {
     },
     "revisao": [{"quem": "nara", "pergunta": P("Liquidez é…", "Liquidity is…"),
                  "resposta": {"tipo": "escolha", "opcoes": [
-                     op("quanto um investimento rende", "how much an investment earns", False, "Isso é rendimento.", "That's return."),
+                     op("quanto um investimento rende depois de descontar os impostos", "how much an investment earns once taxes have been taken out", False, "Isso é rendimento.", "That's return."),
                      op("a rapidez para virar dinheiro na mão sem perder valor", "how fast it turns into cash without losing value", True, "Isso.", "Right."),
                      op("a garantia de receber de volta", "the guarantee of getting it back", False, "Isso é segurança.", "That's safety.")]}}],
     "diario": P("Liquidez, segurança e rendimento quase nunca vêm todos no máximo. Separe o dinheiro pelo trabalho: reserva (liquidez e segurança), metas com data (vencimento perto da data) e longo prazo (aceita esperar). Prazo de resgate tem que combinar com o prazo de uso.",
@@ -831,7 +831,7 @@ garantia = {
         },
         "confira": {
             "pergunta": P("Um banco oferece rendimento muito acima de todos os outros. Isso costuma indicar…", "A bank offers a return far above all the others. That usually signals…"),
-            "opcoes": [op("Que ele é mais eficiente que os outros", "That it's more efficient than the others", False, "Às vezes, mas o mais comum é precisar de dinheiro com urgência.", "Sometimes, but more often it urgently needs money."),
+            "opcoes": [op("Que ele é mais eficiente que os outros e divide o ganho", "That it's more efficient than the others and shares the gain", False, "Às vezes, mas o mais comum é precisar de dinheiro com urgência.", "Sometimes, but more often it urgently needs money."),
                        op("Mais risco: ele precisa pagar mais para atrair dinheiro", "More risk: it has to pay more to attract money", True, "Isso: retorno alto é o preço de um risco maior.", "Right: a high return is the price of a higher risk."),
                        op("Nenhum risco, se for um banco", "No risk, if it's a bank", False, "Bancos também quebram; por isso existem garantias com limite.", "Banks fail too; that's why guarantees with limits exist.")],
         },
@@ -854,7 +854,7 @@ garantia = {
             "resposta": {"tipo": "escolha", "pergunta": P("O que esse anúncio deveria ter acendido nos clientes?", "What should that advert have flagged to customers?"), "opcoes": [
                 op("Que era a melhor oportunidade do porto", "That it was the best opportunity in the harbour", False, "Retorno muito acima da média raramente é presente.", "A return far above average is rarely a gift."),
                 op("Alerta: quem paga muito mais que todos pode estar com problema ou ser golpe", "A warning: whoever pays far more than everyone may be in trouble or be a scam", True, "Isso: confira a instituição e não passe do limite da garantia.", "Right: check the institution and don't go above the guarantee limit."),
-                op("Nada: com garantia, o rendimento não importa", "Nothing: with a guarantee, the return doesn't matter", False, "A garantia tem limite e pode demorar; e nem todo produto é coberto.", "The guarantee has a limit and can take time; and not every product is covered."),
+                op("Nada: com garantia, o rendimento não importa, porque o cliente nunca perde", "Nothing: with a guarantee, the return doesn't matter, because clients never lose", False, "A garantia tem limite e pode demorar; e nem todo produto é coberto.", "The guarantee has a limit and can take time; and not every product is covered."),
             ]},
             "pistas": [P("Por que um banco pagaria quase 4 vezes mais que os outros?", "Why would a bank pay almost 4 times more than the others?"),
                        P("Retorno e risco andam juntos.", "Return and risk go together."),
@@ -905,7 +905,7 @@ garantia = {
         "resposta": {"tipo": "escolha", "pergunta": P("Como Téo deixa os ₳ 40.000 inteiros dentro da garantia?", "How does Téo keep the whole ₳ 40,000 inside the guarantee?"), "opcoes": [
             op("Tudo no banco que paga mais", "All of it at the bank that pays most", False, "Numa instituição só, ₳ 15.000 ficam acima do limite.", "At a single institution, ₳ 15,000 sit above the limit."),
             op("Dividir entre duas instituições, ₳ 20.000 em cada", "Split across two institutions, ₳ 20,000 at each", True, "Isso: cada parte fica abaixo de ₳ 25.000.", "Right: each part stays below ₳ 25,000."),
-            op("Duas contas no mesmo banco", "Two accounts at the same bank", False, "O limite é por instituição, não por conta.", "The limit is per institution, not per account."),
+            op("Duas contas no mesmo banco, com ₳ 20.000 em cada uma", "Two accounts at the same bank, with ₳ 20,000 in each one", False, "O limite é por instituição, não por conta.", "The limit is per institution, not per account."),
         ]},
         "pistas": [P("O limite vale para cada instituição.", "The limit applies to each institution."),
                    P("Quantas instituições precisam para cada uma ficar até ₳ 25.000?", "How many institutions are needed for each to stay within ₳ 25,000?"),
@@ -916,7 +916,7 @@ garantia = {
                  "resposta": {"tipo": "escolha", "opcoes": [
                      op("qualquer valor, em qualquer produto", "any amount, in any product", False, "Tem limite e só cobre depósitos.", "It has a limit and covers only deposits."),
                      op("depósitos até ₳ 25.000 por pessoa por instituição", "deposits up to ₳ 25,000 per person per institution", True, "Isso.", "Right."),
-                     op("ações, se a empresa for grande", "shares, if the company is big", False, "Ações não são depósitos.", "Shares aren't deposits.")]}}],
+                     op("ações, se a empresa for grande e estiver na bolsa há anos", "shares, if the company is big and has been listed for many years", False, "Ações não são depósitos.", "Shares aren't deposits.")]}}],
     "diario": P("Guardar no banco é emprestar ao banco: existe risco de crédito. A garantia de depósitos devolve até um limite por pessoa e por instituição (₳ 25.000 em Porto Austral; cada país tem a sua regra). Rendimento muito acima dos outros é alerta. Para ampliar a proteção, divida entre instituições.",
                 "Keeping money in a bank is lending to the bank: there's credit risk. The deposit guarantee repays up to a limit per person and per institution (₳ 25,000 in Porto Austral; each country has its own rule). A return far above the rest is a warning. To widen protection, split across institutions."),
 }

@@ -115,8 +115,8 @@
    "opcoes": [
     {
      "texto": {
-      "pt": "₳ 1.000, o valor inicial",
-      "en": "₳ 1,000, the starting amount"
+      "pt": "₳ 1.000, o valor inicial, em todos os anos",
+      "en": "₳ 1,000, the starting amount, in every single year"
      },
      "ok": false,
      "fb": {
@@ -505,8 +505,8 @@
     "opcoes": [
      {
       "texto": {
-       "pt": "Porque a taxa dos compostos é sempre maior",
-       "en": "Because the compound rate is always higher"
+       "pt": "Porque a taxa dos compostos é sempre maior que a taxa dos simples",
+       "en": "Because the compound rate is always higher than the simple interest rate"
       },
       "ok": false,
       "fb": {

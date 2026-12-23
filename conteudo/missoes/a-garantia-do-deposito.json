@@ -108,8 +108,8 @@
    "opcoes": [
     {
      "texto": {
-      "pt": "Que ele é mais eficiente que os outros",
-      "en": "That it's more efficient than the others"
+      "pt": "Que ele é mais eficiente que os outros e divide o ganho",
+      "en": "That it's more efficient than the others and shares the gain"
      },
      "ok": false,
      "fb": {
@@ -239,8 +239,8 @@
      },
      {
       "texto": {
-       "pt": "Nada: com garantia, o rendimento não importa",
-       "en": "Nothing: with a guarantee, the return doesn't matter"
+       "pt": "Nada: com garantia, o rendimento não importa, porque o cliente nunca perde",
+       "en": "Nothing: with a guarantee, the return doesn't matter, because clients never lose"
       },
       "ok": false,
       "fb": {
@@ -484,8 +484,8 @@
     },
     {
      "texto": {
-      "pt": "Duas contas no mesmo banco",
-      "en": "Two accounts at the same bank"
+      "pt": "Duas contas no mesmo banco, com ₳ 20.000 em cada uma",
+      "en": "Two accounts at the same bank, with ₳ 20,000 in each one"
      },
      "ok": false,
      "fb": {
@@ -548,8 +548,8 @@
      },
      {
       "texto": {
-       "pt": "ações, se a empresa for grande",
-       "en": "shares, if the company is big"
+       "pt": "ações, se a empresa for grande e estiver na bolsa há anos",
+       "en": "shares, if the company is big and has been listed for many years"
       },
       "ok": false,
       "fb": {

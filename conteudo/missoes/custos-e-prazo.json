@@ -104,8 +104,8 @@
    "opcoes": [
     {
      "texto": {
-      "pt": "Que vai render bem este ano",
-      "en": "That it'll do well this year"
+      "pt": "Que ele vai render bem este ano também, ou quase isso",
+      "en": "That it'll do just as well this year, or very nearly so"
      },
      "ok": false,
      "fb": {
@@ -369,8 +369,8 @@
     "opcoes": [
      {
       "texto": {
-       "pt": "Que ele deve ir para o mais arriscado, para compensar",
-       "en": "That he should go riskier, to make up for it"
+       "pt": "Que ele deve ir para o mais arriscado, para compensar o que perdeu com a venda",
+       "en": "That he should go for something riskier, to make up for what he lost by selling"
       },
       "ok": false,
       "fb": {
@@ -439,8 +439,8 @@
    "opcoes": [
     {
      "texto": {
-      "pt": "Os 20% do ano passado",
-      "en": "Last year's 20%"
+      "pt": "Os 20% do ano passado: uma diferença de rendimento dessas paga qualquer taxa que o fundo cobrar",
+      "en": "Last year's 20%: a gap in returns like that pays for any fee the fund may charge"
      },
      "ok": false,
      "fb": {

@@ -383,8 +383,8 @@
     "opcoes": [
      {
       "texto": {
-       "pt": "A alíquota única de 17,5% da MP",
-       "en": "The MP's flat 17.5%"
+       "pt": "A alíquota única de 17,5% da MP, que foi anunciada",
+       "en": "The MP's flat 17.5% rate, which was announced"
       },
       "ok": false,
       "fb": {
@@ -544,8 +544,8 @@
     },
     {
      "texto": {
-      "pt": "Ele passa a pagar mais",
-      "en": "He starts paying more"
+      "pt": "Ele passa a pagar mais, porque a tabela foi corrigida pela inflação",
+      "en": "He starts paying more, because the table was adjusted for inflation"
      },
      "ok": false,
      "fb": {

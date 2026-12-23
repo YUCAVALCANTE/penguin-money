@@ -389,8 +389,8 @@
     "opcoes": [
      {
       "texto": {
-       "pt": "No Depósito Maré: rende ₳ 173 a mais",
-       "en": "In the Maré Deposit: it earns ₳ 173 more"
+       "pt": "No Depósito Maré: rende ₳ 173 a mais, e imprevisto quase nunca acontece mesmo",
+       "en": "In the Maré Deposit: it earns ₳ 173 more, and surprises hardly ever happen anyway"
       },
       "ok": false,
       "fb": {
@@ -459,8 +459,8 @@
    "opcoes": [
     {
      "texto": {
-      "pt": "Que Téo deveria ter procurado o maior rendimento",
-      "en": "That Téo should have looked for the highest return"
+      "pt": "Que Téo deveria ter procurado o maior rendimento, para o imprevisto pesar menos no bolso",
+      "en": "That Téo should have looked for the highest return, so that the surprise would weigh less on him"
      },
      "ok": false,
      "fb": {
@@ -523,8 +523,8 @@
     "opcoes": [
      {
       "texto": {
-       "pt": "quanto um investimento rende",
-       "en": "how much an investment earns"
+       "pt": "quanto um investimento rende depois de descontar os impostos",
+       "en": "how much an investment earns once taxes have been taken out"
       },
       "ok": false,
       "fb": {

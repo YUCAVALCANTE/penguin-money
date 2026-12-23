@@ -104,8 +104,8 @@
    "opcoes": [
     {
      "texto": {
-      "pt": "só ter as contas certas",
-      "en": "just have the right sums"
+      "pt": "só ter as contas certas, com todos os valores somados até o último austral",
+      "en": "just have the right sums, with every amount added up to the last austral"
      },
      "ok": false,
      "fb": {
@@ -491,8 +491,8 @@
      },
      {
       "texto": {
-       "pt": "Que é melhor esperar o cenário otimista para guardar",
-       "en": "That it's better to wait for the optimistic case to save"
+       "pt": "Que é melhor esperar o cenário otimista chegar para só então começar a guardar dinheiro",
+       "en": "That it's better to wait for the optimistic case to arrive and only then start saving money"
       },
       "ok": false,
       "fb": {
@@ -626,8 +626,8 @@
     },
     {
      "texto": {
-      "pt": "Pegar crédito para não mexer em nada",
-      "en": "Take credit to avoid changing anything"
+      "pt": "Pegar crédito para não mexer em nada, e deixar para pagar quando a renda voltar ao normal",
+      "en": "Take credit to avoid changing anything, and pay it back when income returns"
      },
      "ok": false,
      "fb": {

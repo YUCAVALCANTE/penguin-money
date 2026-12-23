@@ -75,7 +75,7 @@ salario = {
         },
         "confira": {
             "pergunta": P("A conta de luz de Penguin é uma despesa…", "Penguin's electricity bill is a…"),
-            "opcoes": [op("Fixa, porque chega todo mês", "Fixed expense, because it comes every month", False, "Ela chega todo mês, mas o valor muda com o uso. Fixa é a que tem o **mesmo valor**.", "It comes every month, but the amount changes with use. Fixed means the **same amount**."),
+            "opcoes": [op("Fixa, porque chega todo mês e não dá para ficar sem", "Fixed expense, because it comes every month and you can't go without it", False, "Ela chega todo mês, mas o valor muda com o uso. Fixa é a que tem o **mesmo valor**.", "It comes every month, but the amount changes with use. Fixed means the **same amount**."),
                        op("Variável, porque o valor muda conforme o uso", "Variable expense, because the amount changes with use", True, "Isso: mais banho quente, conta maior.", "Right: more hot showers, bigger bill.")],
         },
     },
@@ -93,7 +93,7 @@ salario = {
             ], "instrucao": P("Marque cada conta como fixa ou variável e confira.", "Mark each bill as fixed or variable, then check.")},
             "esperarMeta": True,
             "resposta": {"tipo": "escolha", "pergunta": P("Se um mês apertar, que grupo Penguin consegue ajustar mais rápido?", "If a month gets tight, which group can Penguin adjust fastest?"), "opcoes": [
-                op("As fixas: são as maiores", "The fixed ones: they're the biggest", False, "Mudar aluguel ou plano leva tempo (contrato, mudança). Elas pesam, mas mudam devagar.", "Changing rent or a plan takes time (contracts, moving). They weigh a lot, but change slowly."),
+                op("As fixas: são as maiores, então o corte rende mais", "The fixed ones: they're the biggest, so cuts go further", False, "Mudar aluguel ou plano leva tempo (contrato, mudança). Elas pesam, mas mudam devagar.", "Changing rent or a plan takes time (contracts, moving). They weigh a lot, but change slowly."),
                 op("As variáveis: dependem das escolhas do mês", "The variable ones: they depend on the month's choices", True, "Isso. Comprar menos lanche ou economizar luz já muda a conta deste mês.", "Right. Buying fewer snacks or saving electricity changes this month's bill."),
             ]},
             "pistas": [P("Fixa: mesmo valor todo mês. Variável: muda com o uso.", "Fixed: same amount every month. Variable: changes with use."),
@@ -253,7 +253,7 @@ mes_fecha = {
             "resposta": {"tipo": "escolha", "pergunta": P("As necessidades passam de 50%. O que isso quer dizer?", "Needs are over 50%. What does that mean?"), "opcoes": [
                 op("Que Penguin errou e precisa trocar de quarto já", "That Penguin got it wrong and must move rooms right away", False, "Pode ser um objetivo no futuro, mas não é obrigatório agora: o mês fecha e a reserva começou.", "It could be a future goal, but it isn't required now: the month closes and savings have started."),
                 op("Que a regra é ponto de partida: com renda menor as necessidades pesam mais; o importante é fechar o mês e aumentar a reserva aos poucos", "That the rule is a starting point: on a lower income needs weigh more; what matters is closing the month and growing savings bit by bit", True, "Isso. Com o tempo, cada aumento de renda pode ir em parte para a reserva, até chegar perto dos 20%.", "Right. Over time, part of each pay rise can go to savings, until it gets close to 20%."),
-                op("Que é melhor parar de guardar até as necessidades caírem", "That it's better to stop saving until needs come down", False, "Parar de guardar deixa Penguin sem proteção para imprevistos. Guardar pouco é melhor que nada.", "Stopping saving leaves Penguin unprotected against surprises. Saving a little beats nothing."),
+                op("Que é melhor parar de guardar até as necessidades caírem para 50%, porque a regra só funciona com os números exatos", "That it's better to stop saving until needs drop to 50%, because the rule only works with the exact numbers", False, "Parar de guardar deixa Penguin sem proteção para imprevistos. Guardar pouco é melhor que nada.", "Stopping saving leaves Penguin unprotected against surprises. Saving a little beats nothing."),
             ]},
             "pistas": [P("A regra 50/30/20 é uma referência, não uma prova.", "The 50/30/20 rule is a guide, not a test."),
                        P("O mês fecha? A reserva existe? Então o orçamento funciona.", "Does the month close? Do savings exist? Then the budget works."),
@@ -356,7 +356,7 @@ meta_data = {
             "quem": "nara",
             "pergunta": [P("Más notícias: o curso só tem turma daqui a **6 meses**, e depois só no ano que vem. Faltam ₳ 1.350. Para chegar em 6 meses, Penguin teria que guardar ₳ 225 por mês, mas a sobra do orçamento é **₳ 210**.", "Bad news: the course only has a class in **6 months**, and then not until next year. ₳ 1,350 is missing. To get there in 6 months, Penguin would need to save ₳ 225 a month, but the budget's room is **₳ 210**.")],
             "resposta": {"tipo": "escolha", "pergunta": P("O que faz mais sentido?", "What makes most sense?"), "opcoes": [
-                op("Pagar o curso no cartão agora e ver depois", "Put the course on the card now and figure it out later", False, "Isso troca uma meta por uma dívida com juros. Primeiro vale tentar mexer nas peças da meta.", "That swaps a goal for a debt with interest. First it's worth trying to move the goal's pieces."),
+                op("Pagar o curso no cartão agora, em quantas parcelas der, e ver depois como encaixar isso no orçamento do mês", "Put the course on the card now, in as many payments as possible, and figure out the budget later", False, "Isso troca uma meta por uma dívida com juros. Primeiro vale tentar mexer nas peças da meta.", "That swaps a goal for a debt with interest. First it's worth trying to move the goal's pieces."),
                 op("Mexer numa das peças: achar ₳ 15 por mês nos desejos (ou um trabalho extra), ou esperar a turma seguinte", "Move one of the pieces: find ₳ 15 a month in wants (or extra work), or wait for the next class", True, "Isso. ₳ 15 por mês é um lanche a menos por semana. Se não der, esticar o prazo também é um plano.", "Right. ₳ 15 a month is one fewer snack a week. If that doesn't work, extending the deadline is also a plan."),
                 op("Desistir do curso, porque a conta não fecha", "Give up on the course, because the numbers don't work", False, "A diferença é pequena (₳ 15 por mês). Meta se ajusta, não precisa ser abandonada.", "The gap is small (₳ 15 a month). Goals can be adjusted, not abandoned."),
             ]},
@@ -440,7 +440,7 @@ imprevisto = {
                         "meta": {"condicoes": [{"stat": "cobertos", "op": ">=", "valor": 1}]}, "solucao": {"paraReserva": 120}},
             "esperarMeta": True,
             "resposta": {"tipo": "escolha", "pergunta": P("Com a reserva, o curso demorou um pouco mais. Valeu a pena?", "With the fund, the course took a bit longer. Was it worth it?"), "opcoes": [
-                op("Não: o curso atrasou, então a reserva só atrapalhou", "No: the course got delayed, so the fund only got in the way", False, "O dinheiro do curso ficou intacto e Penguin continua protegido. Sem reserva, um imprevisto maior viraria dívida.", "The course money stayed untouched and Penguin is still protected. Without a fund, a bigger surprise would become debt."),
+                op("Não: o curso atrasou, então a reserva só atrapalhou; era melhor ter posto tudo no curso e pedido emprestado", "No: the course got delayed, so the fund only got in the way; better to put it all in the course and borrow", False, "O dinheiro do curso ficou intacto e Penguin continua protegido. Sem reserva, um imprevisto maior viraria dívida.", "The course money stayed untouched and Penguin is still protected. Without a fund, a bigger surprise would become debt."),
                 op("Sim: o conserto não tocou no dinheiro do curso, e a reserva volta a crescer para o próximo imprevisto", "Yes: the repair didn't touch the course money, and the fund builds back up for the next surprise", True, "Isso. A reserva não acelera metas: ela protege as metas e evita dívida.", "Right. A fund doesn't speed up goals: it protects goals and avoids debt."),
             ]},
             "pistas": [P("Arraste a faixa da reserva para a direita e olhe a linha “Imprevistos cobertos pela reserva”.", "Drag the fund slider to the right and look at the “Surprises covered by savings” line."),
@@ -465,7 +465,7 @@ imprevisto = {
             "quem": "teo",
             "pergunta": [P("Penguin, vi um fone em promoção por **₳ 400**, só hoje! Você tem ₳ 600 na reserva…", "Penguin, I saw headphones on sale for **₳ 400**, today only! You have ₳ 600 in the fund…")],
             "resposta": {"tipo": "escolha", "pergunta": P("O que Penguin deve fazer?", "What should Penguin do?"), "opcoes": [
-                op("Usar a reserva: promoção também é oportunidade", "Use the fund: a sale is an opportunity too", False, "Promoção não é imprevisto. Se a roupa rasgar de novo amanhã, não haverá reserva.", "A sale isn't a surprise expense. If the suit tears again tomorrow, there'll be no fund."),
+                op("Usar a reserva: promoção também é imprevisto, e dá para repor o dinheiro depois", "Use the fund: a sale is a surprise too, and the money can always be put back later on", False, "Promoção não é imprevisto. Se a roupa rasgar de novo amanhã, não haverá reserva.", "A sale isn't a surprise expense. If the suit tears again tomorrow, there'll be no fund."),
                 op("Não usar a reserva; se quiser o fone, criar uma meta própria para ele", "Not touch the fund; if Penguin wants the headphones, make a separate goal for them", True, "Isso. Reserva é só para imprevistos; desejos ganham metas próprias.", "Right. The fund is only for surprises; wants get their own goals."),
                 op("Usar metade da reserva", "Use half the fund", False, "Metade da proteção some por um desejo. A regra é: reserva só para imprevisto.", "Half the protection disappears for a want. The rule is: the fund is only for surprises."),
             ]},
@@ -479,7 +479,7 @@ imprevisto = {
         "quem": "teo",
         "pergunta": [P("Eu sou autônomo: tem mês que recebo bem, tem mês que quase não entra nada. Penguin tem salário fixo todo mês.", "I'm self-employed: some months I earn well, some months almost nothing comes in. Penguin has a fixed salary every month.")],
         "resposta": {"tipo": "escolha", "pergunta": P("Comparada à de Penguin, a reserva de Téo deve ser…", "Compared to Penguin's, Téo's fund should be…"), "opcoes": [
-            op("Menor, porque nos meses bons ele ganha mais", "Smaller, because he earns more in good months", False, "Os meses bons não garantem os ruins. É justamente a renda instável que pede mais proteção.", "Good months don't guarantee the bad ones. It's precisely unstable income that needs more protection."),
+            op("Menor, porque nos meses bons ele ganha mais e consegue repor tudo bem rápido", "Smaller, because he earns more in good months and can build it back up very quickly", False, "Os meses bons não garantem os ruins. É justamente a renda instável que pede mais proteção.", "Good months don't guarantee the bad ones. It's precisely unstable income that needs more protection."),
             op("Maior, perto dos 6 meses de gastos ou mais, porque a renda dele é instável", "Bigger, around 6 months of costs or more, because his income is unstable", True, "Isso. A reserva também cobre os meses sem renda, não só as coisas que quebram.", "Right. The fund also covers months without income, not just things that break."),
             op("Igual: a regra vale para todo mundo do mesmo jeito", "The same: the rule applies the same way to everyone", False, "A referência de 3 a 6 meses se ajusta ao risco de cada um.", "The 3-to-6-month guide adjusts to each person's risk."),
         ]},
@@ -492,7 +492,7 @@ imprevisto = {
                  "resposta": {"tipo": "escolha", "opcoes": [
                      op("Para aproveitar promoções", "To catch sales", False, "Promoção é desejo. A reserva é para imprevistos.", "A sale is a want. The fund is for surprises."),
                      op("Para pagar imprevistos sem mexer nas metas nem fazer dívida", "To pay for surprises without touching goals or taking on debt", True, "Isso.", "Right."),
-                     op("Para render o máximo possível", "To earn as much as possible", False, "Para a reserva, segurança e acesso rápido valem mais que rendimento alto.", "For the fund, safety and quick access matter more than high returns.")]}}],
+                     op("Para render o máximo possível, mesmo que o dinheiro fique preso", "To earn as much as possible, even if the money gets locked away", False, "Para a reserva, segurança e acesso rápido valem mais que rendimento alto.", "For the fund, safety and quick access matter more than high returns.")]}}],
     "diario": P("Imprevistos acontecem. A reserva de emergência é dinheiro separado, seguro e fácil de sacar, só para eles; não acelera metas, mas impede que o imprevisto coma a meta ou vire dívida. Referência: 3 a 6 meses de gastos essenciais, maior para quem tem renda instável. Comece pequeno.",
                 "Surprises happen. An emergency fund is money set aside, safe and easy to withdraw, only for them; it doesn't speed up goals, but it stops surprises eating goals or becoming debt. Guide: 3 to 6 months of essential costs, more for unstable income. Start small."),
 }
@@ -534,7 +534,7 @@ juros_sobre_juros = {
         },
         "confira": {
             "pergunta": P("Nos juros compostos (₳ 1.000 a 10% ao ano), os juros do 2º ano são calculados sobre…", "With compound interest (₳ 1,000 at 10% a year), year 2's interest is calculated on…"),
-            "opcoes": [op("₳ 1.000, o valor inicial", "₳ 1,000, the starting amount", False, "Isso é juros simples. Nos compostos, a base é o saldo.", "That's simple interest. With compound, the base is the balance."),
+            "opcoes": [op("₳ 1.000, o valor inicial, em todos os anos", "₳ 1,000, the starting amount, in every single year", False, "Isso é juros simples. Nos compostos, a base é o saldo.", "That's simple interest. With compound, the base is the balance."),
                        op("₳ 1.100, o saldo do fim do 1º ano", "₳ 1,100, the balance at the end of year 1", True, "Isso: 10% de 1.100 = 110.", "Right: 10% of 1,100 = 110.")],
         },
     },
@@ -601,7 +601,7 @@ juros_sobre_juros = {
     },
     "revisao": [{"quem": "nara", "pergunta": P("Por que os juros compostos ganham dos simples no longo prazo?", "Why does compound interest beat simple interest over the long run?"),
                  "resposta": {"tipo": "escolha", "opcoes": [
-                     op("Porque a taxa dos compostos é sempre maior", "Because the compound rate is always higher", False, "A taxa pode ser a mesma; o que muda é a base.", "The rate can be the same; what changes is the base."),
+                     op("Porque a taxa dos compostos é sempre maior que a taxa dos simples", "Because the compound rate is always higher than the simple interest rate", False, "A taxa pode ser a mesma; o que muda é a base.", "The rate can be the same; what changes is the base."),
                      op("Porque os juros entram no saldo e passam a render juros também", "Because interest joins the balance and starts earning interest too", True, "Isso: juros sobre juros.", "Right: interest on interest."),
                      op("Porque o banco dá um bônus no fim", "Because the bank gives a bonus at the end", False, "Não há bônus: é só a base crescendo a cada período.", "There's no bonus: it's just the base growing each period.")]}}],
     "diario": P("Juros são o preço do dinheiro no tempo. Simples: a taxa vale sempre sobre o valor inicial (reta). Compostos: a taxa vale sobre o saldo, que inclui os juros anteriores (curva que acelera). Regra do 72: 72 ÷ taxa anual ≈ anos para dobrar. O mesmo vale contra quem deve.",
@@ -661,7 +661,7 @@ tempo_trabalha = {
             "resposta": {"tipo": "escolha", "pergunta": P("Por que os 10 anos a mais valem tanto?", "Why are the extra 10 years worth so much?"), "opcoes": [
                 op("Porque Penguin depositou mais por ano", "Because Penguin deposited more each year", False, "Os dois depositam ₳ 1.200 por ano. A diferença é o tempo.", "Both deposit ₳ 1,200 a year. The difference is time."),
                 op("Porque o dinheiro dos primeiros anos fica mais tempo rendendo juros sobre juros", "Because the early years' money spends longer earning interest on interest", True, "Isso. O primeiro aporte de Penguin rendeu 40 anos; o primeiro de Téo, 30.", "Right. Penguin's first deposit grew for 40 years; Téo's first, for 30."),
-                op("Porque a taxa de Penguin é maior", "Because Penguin's rate is higher", False, "A taxa é a mesma para os dois no laboratório.", "The rate is the same for both in the lab."),
+                op("Porque a taxa de Penguin é maior: quem começa cedo recebe juros melhores do banco", "Because Penguin's rate is higher: whoever starts early gets better interest from the bank", False, "A taxa é a mesma para os dois no laboratório.", "The rate is the same for both in the lab."),
             ]},
             "pistas": [P("Compare quanto cada um depositou com quanto cada um tem no fim.", "Compare how much each deposited with how much each has at the end."),
                        P("Quanto tempo o primeiro aporte de cada um ficou rendendo?", "How long did each one's first deposit grow?"),
@@ -690,7 +690,7 @@ tempo_trabalha = {
             "quem": "teo",
             "pergunta": [P("Olha esse anúncio no mural do cais: **“Rendimento garantido de 10% ao mês! Sem risco nenhum! Traga um amigo e ganhe bônus.”** Com isso eu recupero os dez anos perdidos!", "Look at this ad on the dock noticeboard: **“Guaranteed 10% a month! Zero risk! Bring a friend and get a bonus.”** With this I can make up for the ten lost years!")],
             "resposta": {"tipo": "escolha", "pergunta": P("O que Penguin responde?", "What does Penguin say?"), "opcoes": [
-                op("Ótimo negócio: pela regra do 72, dobra em uns 7 meses", "Great deal: by the rule of 72, it doubles in about 7 months", False, "A conta está certa, e é justamente por isso que é suspeito: nenhuma aplicação séria promete isso com garantia.", "The maths is right, and that's exactly why it's suspicious: no serious investment promises that with a guarantee."),
+                op("Ótimo negócio: pela regra do 72, dobra em uns 7 meses, e com o bônus por indicar os amigos dobra antes ainda", "Great deal: by the rule of 72, it doubles in about 7 months, and with the referral bonus it doubles even sooner", False, "A conta está certa, e é justamente por isso que é suspeito: nenhuma aplicação séria promete isso com garantia.", "The maths is right, and that's exactly why it's suspicious: no serious investment promises that with a guarantee."),
                 op("Desconfiar: retorno altíssimo, “garantido”, “sem risco” e bônus por indicar são sinais clássicos de golpe (pirâmide)", "Be suspicious: sky-high, “guaranteed”, “risk-free” returns and referral bonuses are classic scam signs (a pyramid)", True, "Isso. Retorno alto sempre vem com risco alto; promessa de garantia junto é sinal de golpe. Antes de qualquer aplicação, confira se a instituição é autorizada.", "Right. High returns always come with high risk; a guarantee on top is a scam sign. Before any investment, check the institution is authorised."),
                 op("Colocar só a metade da reserva, para testar", "Put in just half the fund, to test it", False, "Golpes costumam pagar no começo para atrair mais dinheiro. Testar com a reserva é arriscar a proteção.", "Scams often pay out at first to attract more money. Testing with the fund risks your protection."),
             ]},
@@ -790,7 +790,7 @@ duas_ofertas = {
             "quem": "nara",
             "pergunta": [P("Agora dois empréstimos pessoais de ₳ 2.400 em 12 vezes. O Crédito Gaivota anuncia **juros menores**, mas tem um seguro embutido.", "Now two ₳ 2,400 personal loans over 12 months. Gaivota Credit advertises **lower interest**, but it has bundled insurance.")],
             "previsao": {"pergunta": P("O Crédito Gaivota, com juros anunciados menores, é o mais barato?", "Is Gaivota Credit, with lower advertised interest, the cheaper one?"),
-                         "opcoes": [P("Sim: juros menores, custo menor", "Yes: lower interest, lower cost"), P("Não necessariamente: tarifas e seguros também entram no custo", "Not necessarily: fees and insurance count in the cost too")], "certa": 1,
+                         "opcoes": [P("Sim: juros menores querem dizer custo total menor, seja qual for o prazo", "Yes: lower interest means a lower total cost, whatever the term may be"), P("Não necessariamente: tarifas e seguros também entram no custo", "Not necessarily: fees and insurance count in the cost too")], "certa": 1,
                          "explica": P("Com o seguro de ₳ 240, o custo efetivo da Gaivota sobe para 3,4% ao mês, acima dos 2,2% do Banco Cais.", "With the ₳ 240 insurance, Gaivota's effective cost rises to 3.4% a month, above Cais Bank's 2.2%.")},
             "bancada": {"tipo": "credito", "titulo": P("Empréstimos de ₳ 2.400", "₳ 2,400 loans"), "preco": 2400, "item": P("valor emprestado", "amount borrowed"), "ofertas": [
                 {"nome": P("Banco Cais", "Cais Bank"), "preco": 2400, "entrada": 0, "parcelas": 12, "valorParcela": 230, "tarifas": 0, "taxaAnuncio": 0.022},
@@ -799,7 +799,7 @@ duas_ofertas = {
             "esperarMeta": True,
             "resposta": {"tipo": "escolha", "pergunta": P("Por que comparar o custo efetivo (CET), e não só os juros anunciados?", "Why compare the effective cost (APR), not just the advertised interest?"), "opcoes": [
                 op("Porque o CET inclui tarifas e seguros, e mostra o custo real", "Because the effective cost includes fees and insurance, and shows the real cost", True, "Isso. A Gaivota anuncia 1,6%, mas custa 3,4% ao mês com o seguro.", "Right. Gaivota advertises 1.6%, but costs 3.4% a month with the insurance."),
-                op("Porque o CET é sempre menor que os juros", "Because the effective cost is always lower than the interest", False, "É o contrário: o CET é igual ou maior, porque soma os custos extras.", "It's the opposite: the effective cost is equal or higher, because it adds extra costs."),
+                op("Porque o CET é sempre menor que os juros, e por isso mostra a oferta mais vantajosa", "Because the effective cost is always lower than the interest, so it shows the best offer", False, "É o contrário: o CET é igual ou maior, porque soma os custos extras.", "It's the opposite: the effective cost is equal or higher, because it adds extra costs."),
                 op("Porque os juros anunciados são proibidos", "Because advertised interest is forbidden", False, "Anunciar juros é permitido; o problema é olhar só para eles.", "Advertising interest is allowed; the problem is looking only at it."),
             ]},
             "pistas": [P("Calcule as duas ofertas e olhe a linha “Custo efetivo”.", "Work out both offers and look at the “Effective cost” line."),
@@ -838,7 +838,7 @@ duas_ofertas = {
                  "resposta": {"tipo": "escolha", "opcoes": [
                      op("A de parcela menor", "The one with the smaller payment", False, "Parcela menor pode ser mais meses e mais tarifas.", "A smaller payment can mean more months and more fees."),
                      op("O custo total e o custo efetivo, e se a parcela cabe no orçamento", "The total cost and the effective cost, and whether the payment fits the budget", True, "Isso.", "Right."),
-                     op("A que tem o slogan mais convincente", "The one with the most convincing slogan", False, "Slogan é propaganda; a conta é que decide.", "A slogan is advertising; the maths decides.")]}}],
+                     op("A que tem o slogan mais convincente e aprova o pedido na hora, sem perguntas", "The one with the most convincing slogan, which approves you on the spot, no questions", False, "Slogan é propaganda; a conta é que decide.", "A slogan is advertising; the maths decides.")]}}],
     "diario": P("Crédito é usar hoje o dinheiro de amanhã, pagando juros e tarifas. Compare pelo custo total (entrada + parcelas + tarifas) e pelo custo efetivo (CET), não pela parcela. A melhor oferta é a de menor custo entre as que cabem no orçamento. “Sem juros” com total maior que à vista tem juros escondidos.",
                 "Credit is using tomorrow's money today, paying interest and fees. Compare by total cost (down payment + instalments + fees) and effective cost (APR), not by the payment. The best offer is the cheapest among those that fit the budget. “Interest-free” with a total above the cash price hides interest."),
 }
@@ -892,7 +892,7 @@ minimo_cartao = {
                         "instrucao": P("Observe a curva e o painel: quanto tempo e quanto de juros.", "Look at the curve and the panel: how long and how much interest.")},
             "resposta": {"tipo": "escolha", "pergunta": P("O que mais pesa nesse caminho?", "What weighs most on this path?"), "opcoes": [
                 op("Quase ₳ 1.800 de juros e mais de dois anos e meio pagando", "Almost ₳ 1,800 of interest and over two and a half years paying", True, "Isso. O “alívio” do mínimo custa quase outra dívida inteira.", "Right. The minimum's “relief” costs almost another whole debt."),
-                op("Nada: o mínimo é pensado para ajudar e sai barato", "Nothing: the minimum is designed to help and is cheap", False, "Olhe o painel: os juros quase igualam a dívida original.", "Look at the panel: the interest almost matches the original debt."),
+                op("Nada: o mínimo é pensado para ajudar e sai barato para quem não atrasa", "Nothing: the minimum is designed to help and is cheap for anyone who pays on time", False, "Olhe o painel: os juros quase igualam a dívida original.", "Look at the panel: the interest almost matches the original debt."),
             ]},
             "pistas": [P("Leia a linha “Só o mínimo” no painel.", "Read the “Minimum only” line in the panel."),
                        P("Compare os juros pagos com a dívida original de ₳ 2.000.", "Compare the interest paid with the original ₳ 2,000 debt."),
@@ -952,7 +952,7 @@ minimo_cartao = {
         "quem": "teo",
         "pergunta": [P("Tenho duas dívidas: **₳ 800 no rotativo do cartão** (8% ao mês) e **₳ 1.500 num empréstimo da Cooperativa** (2% ao mês). Pago as parcelas de sempre nas duas, e este mês sobraram **₳ 300 extras**.", "I have two debts: **₳ 800 on card revolving credit** (8% a month) and **₳ 1,500 on a Cooperative loan** (2% a month). I pay the usual instalments on both, and this month I have **₳ 300 extra**.")],
         "resposta": {"tipo": "escolha", "pergunta": P("Onde os ₳ 300 extras rendem mais?", "Where does the extra ₳ 300 go furthest?"), "opcoes": [
-            op("No empréstimo da Cooperativa, que é a dívida maior", "On the Cooperative loan, the bigger debt", False, "Maior não é mais cara. Cada austral no cartão economiza 8% ao mês; no empréstimo, 2%.", "Bigger isn't more expensive. Each austral on the card saves 8% a month; on the loan, 2%."),
+            op("No empréstimo da Cooperativa, que é a dívida maior e tem mais parcelas", "On the Cooperative loan, which is the bigger debt and has more payments left", False, "Maior não é mais cara. Cada austral no cartão economiza 8% ao mês; no empréstimo, 2%.", "Bigger isn't more expensive. Each austral on the card saves 8% a month; on the loan, 2%."),
             op("No rotativo do cartão, que tem os juros mais altos", "On the card's revolving credit, which has the highest interest", True, "Isso. Atacar primeiro a dívida mais cara (o método “avalanche”) economiza mais juros.", "Right. Tackling the most expensive debt first (the “avalanche” method) saves the most interest."),
             op("Metade em cada uma", "Half on each", False, "Dividir é melhor que nada, mas cada austral rende mais na dívida de 8%.", "Splitting beats nothing, but each austral goes further on the 8% debt."),
         ]},

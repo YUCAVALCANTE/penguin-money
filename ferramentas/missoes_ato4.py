@@ -89,7 +89,7 @@ juntar = {
             "resposta": {"tipo": "escolha", "pergunta": P("Por que adiar 10 anos quase dobra o esforço?", "Why does a 10-year delay almost double the effort?"), "opcoes": [
                 op("Porque a taxa de juros cai com a idade", "Because the interest rate falls with age", False, "A taxa é a mesma nos dois casos.", "The rate is the same in both cases."),
                 op("Porque o dinheiro dos primeiros anos é o que fica mais tempo rendendo juros sobre juros", "Because the early years' money is what earns compound interest for longest", True, "Isso: é a lição do mundo 03 aplicada à vida inteira.", "Right: it's world 03's lesson applied to a whole life."),
-                op("Porque a previdência pública diminui", "Because the public pension shrinks", False, "A pública não muda neste caso.", "The public pension doesn't change here."),
+                op("Porque a previdência pública diminui a cada ano que a pessoa demora para começar a juntar", "Because the public pension shrinks for every year a person waits before starting to save", False, "A pública não muda neste caso.", "The public pension doesn't change here."),
             ]},
             "pistas": [P("Lembre a aposta de Penguin e Téo no mundo 03.", "Remember Penguin and Téo's bet in world 03."),
                        P("Quantos anos o primeiro depósito rende em cada caso?", "How many years does the first deposit grow in each case?"),
@@ -151,7 +151,7 @@ resiste = {
         },
         "confira": {
             "pergunta": P("O mercado caiu 10% numa semana. Para um plano de aposentadoria de 30 anos, o mais sensato é…", "The market fell 10% in a week. For a 30-year retirement plan, the most sensible thing is…"),
-            "opcoes": [op("Vender tudo antes que caia mais", "Sell everything before it falls further", False, "Vender na baixa transforma queda temporária em perda real.", "Selling at the bottom turns a temporary drop into a real loss."),
+            "opcoes": [op("Vender tudo antes que caia mais e voltar quando acalmar", "Sell everything before it falls further, and return when it calms", False, "Vender na baixa transforma queda temporária em perda real.", "Selling at the bottom turns a temporary drop into a real loss."),
                        op("Manter o plano; revisar só se algo da vida mudou", "Keep the plan; review only if something in life changed", True, "Isso: quedas fazem parte do cenário de longo prazo.", "Right: drops are part of the long-term scenario."),
                        op("Parar de aportar até subir", "Stop depositing until it rises", False, "Parar os aportes atrasa o plano justo quando os preços estão baixos.", "Stopping deposits delays the plan just when prices are low.")],
         },
@@ -212,7 +212,7 @@ resiste = {
         "resposta": {"tipo": "escolha", "pergunta": P("O que muda no plano de aposentadoria de Téo?", "What changes in Téo's retirement plan?"), "opcoes": [
             op("Nada: ele recebe a pública igual a todos", "Nothing: he gets the public pension like everyone", False, "A pública depende de contribuição.", "The public pension depends on contributions."),
             op("Sem contribuir, a parte pública some: ele precisa contribuir por conta própria ou juntar muito mais", "Without contributing, the public part disappears: he must contribute himself or build up much more", True, "Isso: sem os ₳ 1.500 da pública, a diferença a juntar cresce muito.", "Right: without the ₳ 1,500 from the public pension, the gap to build grows a lot."),
-            op("Ele não precisa de plano: autônomo trabalha para sempre", "He needs no plan: self-employed people work forever", False, "A idade e a saúde chegam para todos.", "Age and health come for everyone."),
+            op("Ele não precisa de plano: autônomo trabalha enquanto quiser, então a renda dele nunca para na velhice", "He needs no plan: self-employed people work as long as they like, so his income never stops in old age", False, "A idade e a saúde chegam para todos.", "Age and health come for everyone."),
         ]},
         "pistas": [P("Lembre o exemplo da lição: Téo contava com ₳ 1.500 da pública.", "Remember the lesson example: Téo counted on ₳ 1,500 from the public pension."),
                    P("Sem essa parte, quanto falta por ano?", "Without that part, how much is missing a year?"),
@@ -319,7 +319,7 @@ vieses = {
         "quem": "nara",
         "pergunta": [P("No cais, um vendedor anuncia: \"Motor de popa: **de ₳ 9.000 por ₳ 6.500**! Só até amanhã\". Em outras três lojas, motores parecidos custam entre **₳ 5.800 e ₳ 6.200**.", "At the dock, a seller advertises: \"Outboard motor: **was ₳ 9,000, now ₳ 6,500**! Until tomorrow only\". At three other shops, similar motors cost between **₳ 5,800 and ₳ 6,200**.")],
         "resposta": {"tipo": "escolha", "pergunta": P("O que a comparação mostra?", "What does the comparison show?"), "opcoes": [
-            op("Que é uma pechincha de ₳ 2.500", "That it's a ₳ 2,500 bargain", False, "Os ₳ 9.000 são a âncora. Comparado ao mercado, está caro.", "The ₳ 9,000 is the anchor. Compared with the market, it's expensive."),
+            op("Que é uma pechincha: são ₳ 2.500 de desconto só hoje", "That it's a bargain: you get ₳ 2,500 off, only today", False, "Os ₳ 9.000 são a âncora. Comparado ao mercado, está caro.", "The ₳ 9,000 is the anchor. Compared with the market, it's expensive."),
             op("Que a âncora de ₳ 9.000 esconde um preço acima do mercado", "That the ₳ 9,000 anchor hides a price above the market", True, "Isso: ₳ 300 a ₳ 700 mais caro que as outras lojas, com pressa de brinde.", "Right: ₳ 300 to ₳ 700 dearer than the other shops, with rush thrown in."),
             op("Que precisa comprar hoje", "That you must buy today", False, "A pressa é outro gancho.", "Rush is another hook."),
         ]},
@@ -389,7 +389,7 @@ plano = {
         },
         "confira": {
             "pergunta": P("No nível \"Avaliar\" da rubrica, o plano precisa…", "At the rubric's \"Evaluate\" level, the plan must…"),
-            "opcoes": [op("só ter as contas certas", "just have the right sums", False, "Isso é \"Aplicar\".", "That's \"Apply\"."),
+            "opcoes": [op("só ter as contas certas, com todos os valores somados até o último austral", "just have the right sums, with every amount added up to the last austral", False, "Isso é \"Aplicar\".", "That's \"Apply\"."),
                        op("comparar cenários e justificar as escolhas, com fontes datadas", "compare scenarios and justify the choices, with dated sources", True, "Isso.", "Right."),
                        op("nomear os conceitos", "name the concepts", False, "Isso é \"Reconhecer\".", "That's \"Recognise\".")],
         },
@@ -432,7 +432,7 @@ plano = {
             "resposta": {"tipo": "escolha", "pergunta": P("O que esses cenários ensinam sobre um plano de 12 meses?", "What do these scenarios teach about a 12-month plan?"), "opcoes": [
                 op("Que o rendimento é o que mais pesa", "That the return is what matters most", False, "Em 12 meses, a diferença entre os cenários é de uns ₳ 100; os ₳ 3.000 vêm dos depósitos.", "In 12 months, the gap between scenarios is about ₳ 100; the ₳ 3,000 comes from deposits."),
                 op("Que no prazo curto quem manda é o quanto se guarda; o plano deve contar com o pessimista", "That in the short run what you save is what counts; the plan should count on the pessimistic case", True, "Isso: ₳ 3.050 a ₳ 3.153. Planeje com ₳ 3.050 e trate o resto como bônus.", "Right: ₳ 3,050 to ₳ 3,153. Plan on ₳ 3,050 and treat the rest as a bonus."),
-                op("Que é melhor esperar o cenário otimista para guardar", "That it's better to wait for the optimistic case to save", False, "Esperar é viés do presente: o depósito é o que faz o saldo.", "Waiting is present bias: the deposit is what builds the balance."),
+                op("Que é melhor esperar o cenário otimista chegar para só então começar a guardar dinheiro", "That it's better to wait for the optimistic case to arrive and only then start saving money", False, "Esperar é viés do presente: o depósito é o que faz o saldo.", "Waiting is present bias: the deposit is what builds the balance."),
             ]},
             "pistas": [P("Olhe a linha do depositado e os três saldos finais.", "Look at the deposited line and the three final balances."),
                        P("Quanto da diferença vem dos depósitos e quanto dos juros?", "How much of the difference comes from deposits and how much from interest?"),
@@ -461,7 +461,7 @@ plano = {
         "resposta": {"tipo": "escolha", "pergunta": P("O que muda primeiro no plano?", "What changes first in the plan?"), "opcoes": [
             op("Usar a reserva para manter tudo como estava", "Use the fund to keep everything as it was", False, "A reserva é para imprevistos, não para bancar um padrão que a renda nova não sustenta.", "The fund is for surprises, not for funding a lifestyle the new income can't sustain."),
             op("Refazer o orçamento: cortar desejos, pausar a meta e manter a reserva e as necessidades", "Redo the budget: cut wants, pause the goal and keep the fund and needs", True, "Isso: o plano se adapta; a proteção fica.", "Right: the plan adapts; the protection stays."),
-            op("Pegar crédito para não mexer em nada", "Take credit to avoid changing anything", False, "Crédito para cobrir uma renda menor vira bola de neve.", "Credit to cover lower income becomes a snowball."),
+            op("Pegar crédito para não mexer em nada, e deixar para pagar quando a renda voltar ao normal", "Take credit to avoid changing anything, and pay it back when income returns", False, "Crédito para cobrir uma renda menor vira bola de neve.", "Credit to cover lower income becomes a snowball."),
         ]},
         "pistas": [P("Volte ao mundo 01: o que se ajusta mais rápido quando o mês aperta?", "Go back to world 01: what adjusts fastest when the month gets tight?"),
                    P("E ao mundo 02: para que serve a reserva?", "And to world 02: what is the fund for?"),

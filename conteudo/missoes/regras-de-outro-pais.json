@@ -104,8 +104,8 @@
    "opcoes": [
     {
      "texto": {
-      "pt": "Sim: dica de finanças vale em qualquer lugar",
-      "en": "Yes: money tips apply anywhere"
+      "pt": "Sim: dica de finanças vale em qualquer lugar, porque dinheiro e imposto funcionam igual em todo país",
+      "en": "Yes: money tips apply anywhere, because money and taxes work the same way in every country"
      },
      "ok": false,
      "fb": {
@@ -439,8 +439,8 @@
     },
     {
      "texto": {
-      "pt": "Abrir a conta X pela internet mesmo assim",
-      "en": "Open account X online anyway"
+      "pt": "Abrir a conta X pela internet mesmo assim, porque o benefício fiscal acompanha quem abre a conta",
+      "en": "Open account X online anyway, because the tax benefit goes with whoever opens the account, anywhere"
      },
      "ok": false,
      "fb": {
