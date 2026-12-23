@@ -32,6 +32,10 @@
     "en": "In Brazil, fixed income (such as CDBs and Treasury bonds) follows a **regressive table**: the longer the money stays, the lower the rate on the gain: 22.5% up to 180 days, 20% up to 360, 17.5% up to 720 and 15% beyond. In 2025, Provisional Measure 1,303 proposed a flat 17.5% instead, but it **lapsed** in October 2025 without a vote: the regressive table stayed."
    },
    {
+    "pt": "Outra proposta **virou lei**. A **Lei 15.588, de 15 de dezembro de 2026**, criou IR de 5% na fonte sobre os rendimentos de LCI, LCA, CRI, CRA e LIG de pessoas físicas. Ela traz uma **regra de transição**: títulos emitidos e integralizados (já pagos) até 31 de dezembro de 2026 seguem isentos, mesmo se forem revendidos depois; os emitidos a partir de 1º de janeiro de 2027 pagam. Dois títulos iguais, duas regras: o que decide é a data.",
+    "en": "Another proposal **did become law**. **Law 15,588 of 15 December 2026** created a 5% withholding tax on individuals' returns from LCI, LCA, CRI, CRA and LIG. It has a **transition rule**: securities issued and fully paid in by 31 December 2026 stay tax-free, even if resold later; those issued from 1 January 2027 pay. Two identical securities, two rules: the date decides."
+   },
+   {
     "pt": "Fontes oficiais (conferidas em dezembro de 2026): Banco Central do Brasil (bcb.gov.br), Tesouro Direto (tesourodireto.com.br), Fundo Garantidor de Créditos (fgc.org.br), Caixa (FGTS), INSS (gov.br/inss) e Receita Federal (gov.br/receitafederal). Regras mudam: confira sempre a data.",
     "en": "Official sources (checked in December 2026): Central Bank of Brazil (bcb.gov.br), Tesouro Direto (tesourodireto.com.br), the Credit Guarantee Fund (fgc.org.br), Caixa (FGTS), INSS (gov.br/inss) and the Federal Revenue (gov.br/receitafederal). Rules change: always check the date."
    }
@@ -431,8 +435,8 @@
     }
    ],
    "regra": {
-    "pt": "Proposta não é lei: confira se foi aprovada e desde quando vale.",
-    "en": "A proposal isn't law: check whether it was approved and since when it applies."
+    "pt": "Proposta não é lei: confira se foi aprovada e desde quando vale. A MP 1.303 caducou; já a Lei 15.588/2026 foi aprovada e põe 5% de IR em LCI e LCA emitidas a partir de 1º de janeiro de 2027.",
+    "en": "A proposal isn't law: check whether it was approved and since when it applies. MP 1,303 lapsed; Law 15,588/2026 was approved and puts 5% income tax on LCI and LCA issued from 1 January 2027."
    }
   },
   {
@@ -622,7 +626,7 @@
   }
  ],
  "diario": {
-  "pt": "Regra de imposto tem vigência: confira fonte oficial, data e se ainda vale. No Brasil, a renda fixa segue a tabela regressiva (22,5%, 20%, 17,5%, 15% conforme o prazo, só sobre o ganho); a MP 1.303/2025, que a mudaria, caducou. Desde 2026, a Lei 15.270/2025 zera o IR sobre rendimentos de até R$ 5 mil por mês. Escolha investimentos por objetivo, comparando risco, custo, imposto e prazo.",
-  "en": "Tax rules have an effective period: check the official source, the date and whether it still applies. In Brazil, fixed income follows the regressive table (22.5%, 20%, 17.5%, 15% by term, only on the gain); MP 1,303/2025, which would have changed it, lapsed. Since 2026, Law 15,270/2025 zeroes income tax on earnings up to R$ 5k a month. Choose investments by goal, comparing risk, cost, tax and term."
+  "pt": "Regra de imposto tem vigência: confira fonte oficial, data e se ainda vale. No Brasil, a renda fixa segue a tabela regressiva (22,5%, 20%, 17,5%, 15% conforme o prazo, só sobre o ganho); a MP 1.303/2025, que a mudaria, caducou. A Lei 15.588/2026 põe 5% de IR em LCI, LCA, CRI, CRA e LIG emitidas a partir de 1/1/2027; as emitidas e integralizadas até 31/12/2026 seguem isentas. Desde 2026, a Lei 15.270/2025 zera o IR sobre rendimentos de até R$ 5 mil por mês. Escolha investimentos por objetivo, comparando risco, custo, imposto e prazo.",
+  "en": "Tax rules have an effective period: check the official source, the date and whether it still applies. In Brazil, fixed income follows the regressive table (22.5%, 20%, 17.5%, 15% by term, only on the gain); MP 1,303/2025, which would have changed it, lapsed. Law 15,588/2026 puts 5% income tax on LCI, LCA, CRI, CRA and LIG issued from 1 Jan 2027; those issued and paid in by 31 Dec 2026 stay tax-free. Since 2026, Law 15,270/2025 zeroes income tax on earnings up to R$ 5k a month. Choose investments by goal, comparing risk, cost, tax and term."
  }
 }

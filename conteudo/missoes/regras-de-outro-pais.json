@@ -24,8 +24,8 @@
  "licao": {
   "ideia": [
    {
-    "pt": "Em vários países, o crédito é anunciado pela **APR** (annual percentage rate): uma taxa **anual** que soma juros e custos, calculada como a taxa do período × número de períodos no ano. O custo real no ano, com juros sobre juros, é um pouco maior: a taxa **efetiva**.",
-    "en": "In several countries, credit is advertised by its **APR** (annual percentage rate): a **yearly** rate including interest and costs, worked out as the period rate × periods per year. The real yearly cost, with compounding, is a bit higher: the **effective** rate."
+    "pt": "Nos Estados Unidos, o crédito é anunciado pela **APR** (annual percentage rate): uma taxa **anual** que soma juros e custos, calculada como a taxa do período × número de períodos no ano. O custo real no ano, com juros sobre juros, é um pouco maior: a taxa **efetiva**. Na União Europeia, a sigla é a mesma, mas a conta já é efetiva, com juros sobre juros. Confira a definição do país. Porto Boreal usa a conta americana.",
+    "en": "In the United States, credit is advertised by its **APR** (annual percentage rate): a **yearly** rate including interest and costs, worked out as the period rate × periods per year. The real yearly cost, with compounding, is a bit higher: the **effective** rate. In the European Union the acronym is the same, but the figure is already effective, with compounding. Check the country's definition. Porto Boreal uses the US calculation."
    },
    {
     "pt": "Instrumentos com o mesmo nome podem não existir, ou ter outra regra, em outro país. Nos Estados Unidos, por exemplo, há contas de aposentadoria como a **401(k)** e a **IRA**, e a garantia de depósitos é a **FDIC**. No Brasil, nada disso vale: lá há FGTS, Tesouro Direto e FGC.",
@@ -39,8 +39,8 @@
      "en": "APR"
     },
     "def": {
-     "pt": "Taxa anual que inclui juros e custos, usada para anunciar crédito em vários países. É nominal: taxa do mês × 12.",
-     "en": "A yearly rate including interest and costs, used to advertise credit in several countries. It's nominal: monthly rate × 12."
+     "pt": "Taxa anual que inclui juros e custos, usada para anunciar crédito. Nos Estados Unidos (e em Porto Boreal) é nominal: taxa do mês × 12. Na União Europeia, já é efetiva.",
+     "en": "A yearly rate including interest and costs, used to advertise credit. In the United States (and in Porto Boreal) it's nominal: monthly rate × 12. In the European Union, it's already effective."
     },
     "dia": {
      "pt": "2% ao mês → APR de 24%.",
@@ -193,8 +193,8 @@
     }
    ],
    "regra": {
-    "pt": "APR = taxa do mês × 12 (nominal). Serve para comparar crédito no mesmo país.",
-    "en": "APR = monthly rate × 12 (nominal). It's for comparing credit in the same country."
+    "pt": "Pela conta americana, APR = taxa do mês × 12 (nominal). Na União Europeia, a APR já é efetiva. Compare só ofertas do mesmo país.",
+    "en": "By the US calculation, APR = monthly rate × 12 (nominal). In the European Union, APR is already effective. Only compare offers from the same country."
    }
   },
   {
@@ -294,8 +294,8 @@
     }
    ],
    "regra": {
-    "pt": "Efetiva anual = (1 + taxa do mês)¹² − 1; é sempre maior que a APR quando há juros sobre juros.",
-    "en": "Effective annual = (1 + monthly rate)¹² − 1; it's always above APR when interest compounds."
+    "pt": "Efetiva anual = (1 + taxa do mês)¹² − 1; é sempre maior que a APR nominal quando há juros sobre juros.",
+    "en": "Effective annual = (1 + monthly rate)¹² − 1; it's always above a nominal APR when interest compounds."
    }
   },
   {
@@ -517,7 +517,7 @@
   }
  ],
  "diario": {
-  "pt": "APR é a taxa anual nominal (taxa do mês × 12) usada para anunciar crédito em vários países; a efetiva, com juros sobre juros, é maior: (1 + taxa do mês)¹² − 1. Cada país tem seus instrumentos e garantias (EUA: 401(k), IRA, FDIC; Brasil: FGTS, Tesouro Direto, FGC). Dica de fora: confira se a regra vale onde você mora.",
-  "en": "APR is the nominal annual rate (monthly rate × 12) used to advertise credit in several countries; the effective rate, with compounding, is higher: (1 + monthly rate)¹² − 1. Each country has its own instruments and guarantees (US: 401(k), IRA, FDIC; Brazil: FGTS, Tesouro Direto, FGC). A tip from abroad: check whether the rule applies where you live."
+  "pt": "Nos Estados Unidos, a APR é nominal (taxa do mês × 12); na União Europeia, já é efetiva. Com juros sobre juros, a taxa efetiva é maior que a nominal: (1 + taxa do mês)¹² − 1. Cada país tem seus instrumentos e garantias (EUA: 401(k), IRA, FDIC; Brasil: FGTS, Tesouro Direto, FGC). Dica de fora: confira se a regra vale onde você mora.",
+  "en": "In the United States, APR is nominal (monthly rate × 12); in the European Union, it's already effective. With compounding, the effective rate is higher than the nominal one: (1 + monthly rate)¹² − 1. Each country has its own instruments and guarantees (US: 401(k), IRA, FDIC; Brazil: FGTS, Tesouro Direto, FGC). A tip from abroad: check whether the rule applies where you live."
  }
 }
