@@ -512,8 +512,8 @@
     },
     {
      "texto": {
-      "pt": "Pagar um pouco de cada, sem ordem",
-      "en": "Pay a little of each, in no order"
+      "pt": "Pagar um pouco de cada uma, sem ordem, até todas acabarem no mesmo mês",
+      "en": "Pay a little of each, in no order, until all of them end in the same month"
      },
      "ok": false,
      "fb": {

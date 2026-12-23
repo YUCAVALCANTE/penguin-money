@@ -104,8 +104,8 @@
    "opcoes": [
     {
      "texto": {
-      "pt": "Sim: sem tarifa, sem custo",
-      "en": "Yes: no fee, no cost"
+      "pt": "Sim: sem tarifa quer dizer sem custo nenhum",
+      "en": "Yes: no fee means there's no cost whatsoever"
      },
      "ok": false,
      "fb": {
@@ -288,8 +288,8 @@
     "opcoes": [
      {
       "texto": {
-       "pt": "Nada: continuam sendo 3.000 boreais",
-       "en": "Nothing: it's still 3,000 boreals"
+       "pt": "Nada: continuam sendo 3.000 boreais, então o valor é o mesmo",
+       "en": "Nothing: it's still 3,000 boreals, so the value is exactly the same"
       },
       "ok": false,
       "fb": {

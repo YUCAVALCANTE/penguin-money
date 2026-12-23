@@ -330,8 +330,8 @@
     "opcoes": [
      {
       "texto": {
-       "pt": "Sim, sempre",
-       "en": "Yes, always"
+       "pt": "Sim, sempre: a dedução do PGBL vale em qualquer declaração",
+       "en": "Yes, always: the PGBL deduction applies in any kind of return"
       },
       "ok": false,
       "fb": {
@@ -422,8 +422,8 @@
     },
     {
      "texto": {
-      "pt": "O FGTS substitui o INSS para autônomos",
-      "en": "FGTS replaces INSS for the self-employed"
+      "pt": "O FGTS substitui o INSS para autônomos: basta depositar 8% da renda todo mês",
+      "en": "FGTS replaces INSS for the self-employed: they deposit 8% of income every month"
      },
      "ok": false,
      "fb": {

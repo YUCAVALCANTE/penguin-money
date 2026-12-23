@@ -267,8 +267,8 @@
      },
      {
       "texto": {
-       "pt": "Porque a taxa de Penguin é maior",
-       "en": "Because Penguin's rate is higher"
+       "pt": "Porque a taxa de Penguin é maior: quem começa cedo recebe juros melhores do banco",
+       "en": "Because Penguin's rate is higher: whoever starts early gets better interest from the bank"
       },
       "ok": false,
       "fb": {
@@ -432,8 +432,8 @@
     "opcoes": [
      {
       "texto": {
-       "pt": "Ótimo negócio: pela regra do 72, dobra em uns 7 meses",
-       "en": "Great deal: by the rule of 72, it doubles in about 7 months"
+       "pt": "Ótimo negócio: pela regra do 72, dobra em uns 7 meses, e com o bônus por indicar os amigos dobra antes ainda",
+       "en": "Great deal: by the rule of 72, it doubles in about 7 months, and with the referral bonus it doubles even sooner"
       },
       "ok": false,
       "fb": {

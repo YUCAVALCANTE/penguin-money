@@ -104,8 +104,8 @@
    "opcoes": [
     {
      "texto": {
-      "pt": "Vender tudo antes que caia mais",
-      "en": "Sell everything before it falls further"
+      "pt": "Vender tudo antes que caia mais e voltar quando acalmar",
+      "en": "Sell everything before it falls further, and return when it calms"
      },
      "ok": false,
      "fb": {
@@ -477,8 +477,8 @@
     },
     {
      "texto": {
-      "pt": "Ele não precisa de plano: autônomo trabalha para sempre",
-      "en": "He needs no plan: self-employed people work forever"
+      "pt": "Ele não precisa de plano: autônomo trabalha enquanto quiser, então a renda dele nunca para na velhice",
+      "en": "He needs no plan: self-employed people work as long as they like, so his income never stops in old age"
      },
      "ok": false,
      "fb": {

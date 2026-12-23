@@ -214,8 +214,8 @@
      },
      {
       "texto": {
-       "pt": "Nada: o mínimo é pensado para ajudar e sai barato",
-       "en": "Nothing: the minimum is designed to help and is cheap"
+       "pt": "Nada: o mínimo é pensado para ajudar e sai barato para quem não atrasa",
+       "en": "Nothing: the minimum is designed to help and is cheap for anyone who pays on time"
       },
       "ok": false,
       "fb": {
@@ -490,8 +490,8 @@
    "opcoes": [
     {
      "texto": {
-      "pt": "No empréstimo da Cooperativa, que é a dívida maior",
-      "en": "On the Cooperative loan, the bigger debt"
+      "pt": "No empréstimo da Cooperativa, que é a dívida maior e tem mais parcelas",
+      "en": "On the Cooperative loan, which is the bigger debt and has more payments left"
      },
      "ok": false,
      "fb": {

@@ -301,8 +301,8 @@
     },
     "opcoes": [
      {
-      "pt": "Sim: juros menores, custo menor",
-      "en": "Yes: lower interest, lower cost"
+      "pt": "Sim: juros menores querem dizer custo total menor, seja qual for o prazo",
+      "en": "Yes: lower interest means a lower total cost, whatever the term may be"
      },
      {
       "pt": "Não necessariamente: tarifas e seguros também entram no custo",
@@ -382,8 +382,8 @@
      },
      {
       "texto": {
-       "pt": "Porque o CET é sempre menor que os juros",
-       "en": "Because the effective cost is always lower than the interest"
+       "pt": "Porque o CET é sempre menor que os juros, e por isso mostra a oferta mais vantajosa",
+       "en": "Because the effective cost is always lower than the interest, so it shows the best offer"
       },
       "ok": false,
       "fb": {
@@ -596,8 +596,8 @@
      },
      {
       "texto": {
-       "pt": "A que tem o slogan mais convincente",
-       "en": "The one with the most convincing slogan"
+       "pt": "A que tem o slogan mais convincente e aprova o pedido na hora, sem perguntas",
+       "en": "The one with the most convincing slogan, which approves you on the spot, no questions"
       },
       "ok": false,
       "fb": {

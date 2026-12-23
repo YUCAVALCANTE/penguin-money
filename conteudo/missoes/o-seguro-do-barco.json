@@ -215,8 +215,8 @@
     },
     "opcoes": [
      {
-      "pt": "não vale: custa mais que a perda esperada",
-      "en": "isn't worth it: it costs more than the expected loss"
+      "pt": "não vale: custa mais que a perda esperada, e isso basta para decidir",
+      "en": "isn't worth it: it costs more than the expected loss, and that settles it"
      },
      {
       "pt": "pode valer: perder o barco seria um rombo que eles não pagariam",
@@ -249,8 +249,8 @@
      },
      {
       "texto": {
-       "pt": "Porque a seguradora sempre perde dinheiro",
-       "en": "Because the insurer always loses money"
+       "pt": "Porque a seguradora sempre perde dinheiro, e o cliente fica com essa diferença",
+       "en": "Because the insurer always loses money, and the customer pockets the difference"
       },
       "ok": false,
       "fb": {
@@ -495,8 +495,8 @@
      },
      {
       "texto": {
-       "pt": "Postar a nota fiscal e os dados do cartão para provar",
-       "en": "Post the receipt and card details to prove it"
+       "pt": "Postar a nota fiscal e os dados do cartão nas redes, para provar a compra e fazer a empresa responder logo",
+       "en": "Post the receipt and card details on social media, to prove the purchase and make the company reply soon"
       },
       "ok": false,
       "fb": {

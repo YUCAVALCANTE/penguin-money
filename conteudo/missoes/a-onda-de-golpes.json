@@ -134,8 +134,8 @@
     },
     {
      "texto": {
-      "pt": "Pedir o nome do atendente e passar o código",
-      "en": "Ask for the agent's name and give the code"
+      "pt": "Pedir o nome do atendente, anotar e só então passar o código",
+      "en": "Ask for the agent's name, note it down and only then give the code"
      },
      "ok": false,
      "fb": {
@@ -432,8 +432,8 @@
      },
      {
       "texto": {
-       "pt": "Pedir o nome e o número do atendente e então transferir",
-       "en": "Ask for the agent's name and number, then transfer"
+       "pt": "Pedir o nome e o número do atendente, anotar tudo e então transferir",
+       "en": "Ask for the agent's name and number, write them down and only then transfer"
       },
       "ok": false,
       "fb": {
@@ -480,8 +480,8 @@
    "opcoes": [
     {
      "texto": {
-      "pt": "Aceitar o comprovante: tem até o logotipo do banco",
-      "en": "Accept the receipt: it even has the bank's logo"
+      "pt": "Aceitar o comprovante: tem até o logotipo do banco e o horário",
+      "en": "Accept the receipt: it even has the bank's logo and the time"
      },
      "ok": false,
      "fb": {
@@ -566,8 +566,8 @@
      },
      {
       "texto": {
-       "pt": "Porque os fundadores sempre perdem dinheiro",
-       "en": "Because the founders always lose money"
+       "pt": "Porque os fundadores sempre perdem dinheiro e desistem cedo",
+       "en": "Because the founders always lose their money and give up early"
       },
       "ok": false,
       "fb": {

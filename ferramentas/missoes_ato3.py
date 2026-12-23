@@ -91,7 +91,7 @@ risco = {
             "resposta": {"tipo": "escolha", "pergunta": P("O que a diversificação fez com a carteira de Penguin?", "What did diversification do to Penguin's portfolio?"), "opcoes": [
                 op("Acabou com o risco", "It ended the risk", False, "A crise ainda dá −2%: o risco diminuiu, não sumiu.", "The crisis still gives −2%: risk shrank, it didn't vanish."),
                 op("Encolheu muito o pior cenário, perdendo pouco da média", "It shrank the worst case a lot, losing little of the average", True, "Isso: de −20% para uns −2%, com a média indo de 10% para 8,5%.", "Right: from −20% to about −2%, with the average going from 10% to 8.5%."),
-                op("Aumentou o retorno em todos os cenários", "It raised the return in every scenario", False, "Na euforia, tudo no Estaleiro rende mais. Diversificar troca um pouco de ganho por proteção.", "In a boom, all-in Dockyard earns more. Diversifying trades a little gain for protection."),
+                op("Aumentou o retorno em todos os cenários, do pior até o melhor deles", "It raised the return in every single scenario, from the worst to the best", False, "Na euforia, tudo no Estaleiro rende mais. Diversificar troca um pouco de ganho por proteção.", "In a boom, all-in Dockyard earns more. Diversifying trades a little gain for protection."),
             ]},
             "pistas": [P("A soma precisa dar 100%. Comece baixando o Estaleiro.", "The total must be 100%. Start by lowering the Dockyard."),
                        P("O Título não perde na crise; a Pesca perde pouco. Misture os três.", "The Bond doesn't lose in a crisis; Fishing loses little. Mix all three."),
@@ -102,7 +102,7 @@ risco = {
             "quem": "nara",
             "pergunta": [P("O Estaleiro rendeu **10%** na média; o Título, **8%** todo ano. Téo vai precisar do dinheiro para o motor do barco **no ano que vem**.", "The Dockyard averaged **10%**; the Bond, **8%** every year. Téo will need the money for the boat engine **next year**.")],
             "resposta": {"tipo": "escolha", "pergunta": P("Por que, para Téo, o Título pode ser melhor que o Estaleiro?", "Why might the Bond suit Téo better than the Dockyard?"), "opcoes": [
-                op("Porque o Título sempre rende mais", "Because the Bond always earns more", False, "Na média dos 5 anos, rendeu menos.", "Over the 5-year average, it earned less."),
+                op("Porque o Título sempre rende mais, qualquer que seja o prazo ou o ano em que ele precisar", "Because the Bond always earns more, whatever the horizon or the year in which he needs it", False, "Na média dos 5 anos, rendeu menos.", "Over the 5-year average, it earned less."),
                 op("Porque com prazo curto, uma queda de 15% no ano errado não dá tempo de recuperar", "Because with a short horizon, a 15% fall in the wrong year leaves no time to recover", True, "Isso: prazo curto pede estabilidade. A média só aparece com tempo.", "Right: a short horizon needs stability. The average only shows up with time."),
                 op("Porque ações são proibidas para quem tem barco", "Because shares are banned for boat owners", False, "Não há regra assim. A questão é o prazo.", "There's no such rule. The issue is the horizon."),
             ]},
@@ -118,7 +118,7 @@ risco = {
         "resposta": {"tipo": "escolha", "pergunta": P("O que o que você aprendeu sobre risco e retorno diz dessa proposta?", "What does what you've learned about risk and return say about this offer?"), "opcoes": [
             op("Que é ótimo: quase 80% ao ano sem risco", "That it's great: almost 80% a year with no risk", False, "Retorno desses nunca vem sem risco, e garantia dessas é gancho de golpe.", "Returns like that never come without risk, and guarantees like that are a scam hook."),
             op("Que retorno alto garantido e sem risco não existe: é sinal de golpe", "That a guaranteed high return with no risk doesn't exist: it's a scam sign", True, "Isso: e a pressa (\"acaba hoje\") é outro gancho.", "Right: and the rush (\"ends today\") is another hook."),
-            op("Que vale entrar com pouco, para testar", "That it's worth going in with a little, to test", False, "Esquemas costumam pagar os primeiros para atrair mais gente. O teste é a isca.", "Schemes often pay the first ones to attract more people. The test is the bait."),
+            op("Que vale entrar com pouco, para testar, e aumentar se os primeiros meses pagarem", "That it's worth going in with a little, to test, and adding more if it pays at first", False, "Esquemas costumam pagar os primeiros para atrair mais gente. O teste é a isca.", "Schemes often pay the first ones to attract more people. The test is the bait."),
         ]},
         "pistas": [P("Compare 5% ao mês com o Título (7% ao ano) e o Estaleiro (10% ao ano, com risco).", "Compare 5% a month with the Bond (7% a year) and the Dockyard (10% a year, with risk)."),
                    P("Quais ganchos de golpe aparecem?", "Which scam hooks show up?"),
@@ -166,7 +166,7 @@ custos = {
         },
         "confira": {
             "pergunta": P("Um fundo rendeu 20% no ano passado. Isso garante…", "A fund returned 20% last year. That guarantees…"),
-            "opcoes": [op("Que vai render bem este ano", "That it'll do well this year", False, "Retorno passado não garante retorno futuro.", "Past returns don't guarantee future returns."),
+            "opcoes": [op("Que ele vai render bem este ano também, ou quase isso", "That it'll do just as well this year, or very nearly so", False, "Retorno passado não garante retorno futuro.", "Past returns don't guarantee future returns."),
                        op("Nada sobre o futuro: a taxa, sim, é certa", "Nothing about the future: the fee, though, is certain", True, "Isso.", "Right."),
                        op("Que a taxa vale a pena", "That the fee is worth it", False, "Um ano bom pode ser sorte; a taxa é cobrada todos os anos.", "A good year can be luck; the fee is charged every year.")],
         },
@@ -210,7 +210,7 @@ custos = {
             "quem": "nara",
             "pergunta": [P("Penguin me disse: \"Quero o maior retorno, mas no ano passado, quando a carteira caiu 8%, eu quase vendi tudo de madrugada.\"", "Penguin told me: \"I want the highest return, but last year, when the portfolio fell 8%, I nearly sold everything in the middle of the night.\"")],
             "resposta": {"tipo": "escolha", "pergunta": P("O que esse relato diz sobre a carteira de longo prazo de Penguin?", "What does this say about Penguin's long-term portfolio?"), "opcoes": [
-                op("Que ele deve ir para o mais arriscado, para compensar", "That he should go riskier, to make up for it", False, "Se uma queda de 8% quase fez Penguin vender, uma de 20% faria.", "If an 8% drop nearly made Penguin sell, a 20% one would."),
+                op("Que ele deve ir para o mais arriscado, para compensar o que perdeu com a venda", "That he should go for something riskier, to make up for what he lost by selling", False, "Se uma queda de 8% quase fez Penguin vender, uma de 20% faria.", "If an 8% drop nearly made Penguin sell, a 20% one would."),
                 op("Que a carteira precisa oscilar menos, para ele conseguir segui-la", "That the portfolio needs to swing less, so he can stick with it", True, "Isso: vender na baixa transforma queda temporária em perda real. O plano tem de caber no perfil.", "Right: selling at the bottom turns a temporary drop into a real loss. The plan must fit the profile."),
                 op("Que o perfil não importa, só o prazo", "That the profile doesn't matter, only the horizon", False, "Os dois importam: o melhor plano no papel não serve se a pessoa larga no meio.", "Both matter: the best plan on paper is no use if the person quits halfway."),
             ]},
@@ -224,7 +224,7 @@ custos = {
         "quem": "teo",
         "pergunta": [P("Para os meus 30 anos de aposentadoria, estou entre dois fundos de índice que seguem as mesmas empresas: o **Índice Porto**, taxa **0,3%**, e o **Estrela Plus**, taxa **2,5%**, que \"rendeu 20% no ano passado\".", "For my 30-year retirement, I'm choosing between two index funds that track the same companies: **Porto Index**, **0.3%** fee, and **Star Plus**, **2.5%** fee, which \"returned 20% last year\".")],
         "resposta": {"tipo": "escolha", "pergunta": P("O que deve pesar mais na comparação?", "What should weigh most in the comparison?"), "opcoes": [
-            op("Os 20% do ano passado", "Last year's 20%", False, "Retorno passado não garante o futuro, e os dois seguem as mesmas empresas.", "Past returns don't guarantee the future, and both track the same companies."),
+            op("Os 20% do ano passado: uma diferença de rendimento dessas paga qualquer taxa que o fundo cobrar", "Last year's 20%: a gap in returns like that pays for any fee the fund may charge", False, "Retorno passado não garante o futuro, e os dois seguem as mesmas empresas.", "Past returns don't guarantee the future, and both track the same companies."),
             op("A taxa: mesma carteira, custo certo 2,2 pontos menor por ano, por 30 anos", "The fee: same portfolio, a certain cost 2.2 points lower a year, for 30 years", True, "Isso: se o que está dentro é o mesmo, o custo decide.", "Right: if what's inside is the same, cost decides."),
             op("O folheto mais bonito", "The nicer leaflet", False, "Marketing não rende juros.", "Marketing doesn't earn interest."),
         ]},
@@ -432,7 +432,7 @@ fgts = {
             "quem": "nara",
             "pergunta": [P("A prima vai fazer a **declaração simplificada** do imposto de renda. Um vendedor insiste num **PGBL** \"porque desconta do imposto\".", "The cousin will file the **simplified** income tax return. A salesperson insists on a **PGBL** \"because it cuts your tax\".")],
             "resposta": {"tipo": "escolha", "pergunta": P("Na declaração simplificada, a prima aproveita a dedução do PGBL?", "In the simplified return, does the cousin get the PGBL deduction?"), "opcoes": [
-                op("Sim, sempre", "Yes, always", False, "A dedução de até 12% da renda tributável só vale na declaração completa.", "The deduction of up to 12% of taxable income only applies in the full return."),
+                op("Sim, sempre: a dedução do PGBL vale em qualquer declaração", "Yes, always: the PGBL deduction applies in any kind of return", False, "A dedução de até 12% da renda tributável só vale na declaração completa.", "The deduction of up to 12% of taxable income only applies in the full return."),
                 op("Não: a dedução do PGBL só vale na declaração completa", "No: the PGBL deduction only applies in the full return", True, "Isso. E no resgate do PGBL o IR incide sobre o valor total, não só sobre o rendimento.", "Right. And on PGBL withdrawal, tax applies to the total amount, not just the earnings."),
                 op("Sim, mas só no primeiro ano", "Yes, but only in the first year", False, "Não existe essa regra.", "There's no such rule."),
             ]},
@@ -448,7 +448,7 @@ fgts = {
         "resposta": {"tipo": "escolha", "pergunta": P("O que está certo?", "What's right?"), "opcoes": [
             op("Autônomo não tem direito a aposentadoria no Brasil", "Self-employed people have no right to retirement in Brazil", False, "Tem, se contribuir.", "They do, if they contribute."),
             op("Para ter aposentadoria e auxílios, ele precisa recolher a própria contribuição ao INSS", "To get retirement and benefits, he must pay his own INSS contribution", True, "Isso: sem empregador para descontar, o recolhimento é por conta dele.", "Right: with no employer to deduct it, paying in is up to him."),
-            op("O FGTS substitui o INSS para autônomos", "FGTS replaces INSS for the self-employed", False, "FGTS é de quem tem carteira assinada, e não é aposentadoria.", "FGTS is for formal employees, and it isn't a pension."),
+            op("O FGTS substitui o INSS para autônomos: basta depositar 8% da renda todo mês", "FGTS replaces INSS for the self-employed: they deposit 8% of income every month", False, "FGTS é de quem tem carteira assinada, e não é aposentadoria.", "FGTS is for formal employees, and it isn't a pension."),
         ]},
         "pistas": [P("Quem desconta o INSS de quem tem carteira assinada?", "Who deducts INSS for formal employees?"),
                    P("Sem empregador, quem faz esse papel?", "With no employer, who plays that role?"),
@@ -502,7 +502,7 @@ cambio = {
         },
         "confira": {
             "pergunta": P("Um serviço anuncia \"câmbio sem tarifa\". Isso quer dizer que a troca não custa nada?", "A service advertises \"no-fee exchange\". Does that mean the exchange costs nothing?"),
-            "opcoes": [op("Sim: sem tarifa, sem custo", "Yes: no fee, no cost", False, "O custo pode estar no spread, embutido na taxa.", "The cost can be in the spread, built into the rate."),
+            "opcoes": [op("Sim: sem tarifa quer dizer sem custo nenhum", "Yes: no fee means there's no cost whatsoever", False, "O custo pode estar no spread, embutido na taxa.", "The cost can be in the spread, built into the rate."),
                        op("Não: o custo pode estar no spread da taxa", "No: the cost can be in the rate's spread", True, "Isso: compare a taxa aplicada com a de referência.", "Right: compare the rate applied with the reference."),
                        op("Só se for no aeroporto", "Only at the airport", False, "Spread existe em qualquer lugar; muda o tamanho.", "Spreads exist everywhere; their size varies.")],
         },
@@ -536,7 +536,7 @@ cambio = {
             "quem": "teo",
             "pergunta": [P("Penguin resolveu esperar para converter, achando que o boreal ia subir. Três meses depois, **1 boreal = ₳ 2,00**.", "Penguin decided to wait to convert, thinking the boreal would rise. Three months later, **1 boreal = ₳ 2.00**.")],
             "resposta": {"tipo": "escolha", "pergunta": P("O que aconteceu com a temporada de Penguin, em austrais?", "What happened to Penguin's season, in australs?"), "opcoes": [
-                op("Nada: continuam sendo 3.000 boreais", "Nothing: it's still 3,000 boreals", False, "Em boreais sim, mas Penguin paga as contas em austrais.", "In boreals yes, but Penguin pays his bills in australs."),
+                op("Nada: continuam sendo 3.000 boreais, então o valor é o mesmo", "Nothing: it's still 3,000 boreals, so the value is exactly the same", False, "Em boreais sim, mas Penguin paga as contas em austrais.", "In boreals yes, but Penguin pays his bills in australs."),
                 op("Caiu para ₳ 6.000 (na referência): é o risco cambial", "It fell to ₳ 6,000 (at the reference): that's currency risk", True, "Isso: 3.000 × 2,00. Ninguém sabe para onde o câmbio vai.", "Right: 3,000 × 2.00. Nobody knows where the rate will go."),
                 op("Subiu, porque o boreal ficou mais barato", "It rose, because the boreal got cheaper", False, "Boreal mais barato vale menos austrais.", "A cheaper boreal is worth fewer australs."),
             ]},
@@ -600,7 +600,7 @@ outro_pais = {
         },
         "confira": {
             "pergunta": P("Um vídeo estrangeiro recomenda uma \"conta de aposentadoria com benefício fiscal\" do país dele. Ela vale para quem mora em outro país?", "A foreign video recommends a \"tax-advantaged retirement account\" from its country. Does it apply to someone living elsewhere?"),
-            "opcoes": [op("Sim: dica de finanças vale em qualquer lugar", "Yes: money tips apply anywhere", False, "Benefício fiscal é regra do país que o criou.", "A tax benefit is a rule of the country that created it."),
+            "opcoes": [op("Sim: dica de finanças vale em qualquer lugar, porque dinheiro e imposto funcionam igual em todo país", "Yes: money tips apply anywhere, because money and taxes work the same way in every country", False, "Benefício fiscal é regra do país que o criou.", "A tax benefit is a rule of the country that created it."),
                        op("Em geral não: regras e benefícios são do país de origem; confira a regra de onde você mora", "Usually not: rules and benefits belong to the country of origin; check the rules where you live", True, "Isso.", "Right."),
                        op("Só se o vídeo for recente", "Only if the video is recent", False, "Mesmo recente, a regra é de outro país.", "Even if recent, it's another country's rule.")],
         },
@@ -658,7 +658,7 @@ outro_pais = {
         "resposta": {"tipo": "escolha", "pergunta": P("O que Téo deve fazer com essa dica?", "What should Téo do with this tip?"), "opcoes": [
             op("Seguir, porque o blog é famoso", "Follow it, because the blog is famous", False, "Fama não muda as regras do país de Téo.", "Fame doesn't change the rules of Téo's country."),
             op("Entender que é regra de outro país e procurar o equivalente nas fontes oficiais de onde ele mora", "Understand it's another country's rule and look for the equivalent at the official sources where he lives", True, "Isso: benefício fiscal vale para quem está no sistema daquele país.", "Right: a tax benefit applies to those in that country's system."),
-            op("Abrir a conta X pela internet mesmo assim", "Open account X online anyway", False, "Normalmente nem é possível, e pode criar obrigações fiscais em dois países.", "It's usually not even possible, and may create tax obligations in two countries."),
+            op("Abrir a conta X pela internet mesmo assim, porque o benefício fiscal acompanha quem abre a conta", "Open account X online anyway, because the tax benefit goes with whoever opens the account, anywhere", False, "Normalmente nem é possível, e pode criar obrigações fiscais em dois países.", "It's usually not even possible, and may create tax obligations in two countries."),
         ]},
         "pistas": [P("De que país é a regra do blog?", "Which country's rule is the blog's?"),
                    P("Téo paga imposto e se aposenta em que sistema?", "In which system does Téo pay tax and retire?"),
@@ -714,7 +714,7 @@ declaracao = {
         },
         "confira": {
             "pergunta": P("Quem passa para a faixa de 20% paga 20% sobre…", "Someone moving into the 20% bracket pays 20% on…"),
-            "opcoes": [op("toda a renda", "all of their income", False, "Esse é o mito. Cada fatia paga a sua alíquota.", "That's the myth. Each slice pays its own rate."),
+            "opcoes": [op("toda a renda, inclusive a que estava nas faixas de baixo", "all of their income, including the part in the lower brackets", False, "Esse é o mito. Cada fatia paga a sua alíquota.", "That's the myth. Each slice pays its own rate."),
                        op("só a parte da renda que está dentro da faixa de 20%", "only the part of income inside the 20% bracket", True, "Isso.", "Right."),
                        op("só o primeiro austral", "only the first austral", False, "O primeiro austral está na faixa isenta.", "The first austral is in the exempt bracket.")],
         },
@@ -743,7 +743,7 @@ declaracao = {
             "quem": "teo",
             "pergunta": [P("Um colega recusou um aumento de **₳ 48.000** para **₳ 49.000** por ano: \"vou cair na faixa de 20% e ganhar menos\".", "A colleague turned down a raise from **₳ 48,000** to **₳ 49,000** a year: \"I'll fall into the 20% bracket and take home less\".")],
             "resposta": {"tipo": "escolha", "pergunta": P("O que acontece de verdade com o aumento?", "What really happens with the raise?"), "opcoes": [
-                op("Ele ganha menos: passa a pagar 20% sobre tudo", "He takes home less: he pays 20% on everything", False, "Só os ₳ 1.000 novos pagam 20%.", "Only the new ₳ 1,000 pays 20%."),
+                op("Ele ganha menos: passa a pagar 20% de imposto sobre tudo", "He takes home less: he now pays 20% tax on everything", False, "Só os ₳ 1.000 novos pagam 20%.", "Only the new ₳ 1,000 pays 20%."),
                 op("Paga ₳ 200 a mais de imposto e fica com ₳ 800 a mais", "He pays ₳ 200 more tax and keeps ₳ 800 more", True, "Isso: 20% de 1.000 = 200. Aumento nunca faz perder dinheiro nesse sistema.", "Right: 20% of 1,000 = 200. A raise never loses money in this system."),
                 op("Não muda nada", "Nothing changes", False, "A renda e o imposto mudam, os dois para cima.", "Income and tax both change, upwards."),
             ]},
@@ -777,7 +777,7 @@ declaracao = {
     },
     "revisao": [{"quem": "nara", "pergunta": P("Alíquota efetiva é…", "The effective rate is…"),
                  "resposta": {"tipo": "escolha", "opcoes": [
-                     op("a alíquota da faixa mais alta", "the highest bracket's rate", False, "Essa é a marginal.", "That's the marginal rate."),
+                     op("a alíquota da faixa mais alta que você atinge", "the rate of the highest bracket that you reach", False, "Essa é a marginal.", "That's the marginal rate."),
                      op("o imposto total dividido pela renda", "total tax divided by income", True, "Isso.", "Right."),
                      op("sempre 20%", "always 20%", False, "Depende da renda.", "It depends on income.")]}}],
     "diario": P("No imposto por faixas, cada fatia da renda paga a sua alíquota. Marginal é a da última faixa; efetiva é imposto ÷ renda. Subir de faixa nunca diminui a renda depois do imposto. Dedução diminui a base e economiza na alíquota marginal.",
@@ -860,7 +860,7 @@ vigencia = {
             "quem": "nara",
             "pergunta": [P("A notícia de 2025 dizia: \"a partir de 2026, toda a renda fixa pagará 17,5%\". Era sobre a **MP 1.303/2025**, que **não foi votada a tempo** e perdeu a validade em outubro de 2025.", "The 2025 story said: \"from 2026, all fixed income will pay 17.5%\". It was about **MP 1,303/2025**, which **wasn't voted in time** and lapsed in October 2025.")],
             "resposta": {"tipo": "escolha", "pergunta": P("Qual regra vale para o CDB da prima?", "Which rule applies to the cousin's CDB?"), "opcoes": [
-                op("A alíquota única de 17,5% da MP", "The MP's flat 17.5%", False, "A MP perdeu a validade: a mudança não aconteceu.", "The MP lapsed: the change didn't happen."),
+                op("A alíquota única de 17,5% da MP, que foi anunciada", "The MP's flat 17.5% rate, which was announced", False, "A MP perdeu a validade: a mudança não aconteceu.", "The MP lapsed: the change didn't happen."),
                 op("A tabela regressiva, que continuou valendo", "The regressive table, which stayed in force", True, "Isso: proposta que caduca não muda a regra.", "Right: a lapsed proposal doesn't change the rule."),
                 op("Nenhuma: sem MP, o CDB fica isento", "None: without the MP, the CDB is tax-free", False, "A regra anterior continua; não vira isenção.", "The previous rule stays; it doesn't become an exemption."),
             ]},
@@ -897,7 +897,7 @@ vigencia = {
         "resposta": {"tipo": "escolha", "pergunta": P("Pela Lei 15.270/2025 (planalto.gov.br), vigente desde 1º de janeiro de 2026:", "Under Law 15,270/2025 (planalto.gov.br), in force since 1 January 2026:"), "opcoes": [
             op("Ele continua pagando igual a 2025", "He keeps paying the same as in 2025", False, "A lei mudou a partir de 2026 para quem ganha até R$ 5 mil por mês.", "The law changed from 2026 for those earning up to R$ 5k a month."),
             op("Ele fica isento de IR sobre esse salário a partir de 2026", "He's exempt from income tax on that salary from 2026", True, "Isso: a lei reduziu o imposto a zero para rendimentos de até R$ 5 mil por mês. Mesmo salário, regra nova pela data.", "Right: the law cut the tax to zero for earnings up to R$ 5k a month. Same salary, new rule by date."),
-            op("Ele passa a pagar mais", "He starts paying more", False, "Para essa faixa, a mudança foi de redução.", "For this band, the change was a cut."),
+            op("Ele passa a pagar mais, porque a tabela foi corrigida pela inflação", "He starts paying more, because the table was adjusted for inflation", False, "Para essa faixa, a mudança foi de redução.", "For this band, the change was a cut."),
         ]},
         "pistas": [P("A regra depende da data: 2025 ou 2026?", "The rule depends on the date: 2025 or 2026?"),
                    P("R$ 4.800 está abaixo de R$ 5.000?", "Is R$ 4,800 below R$ 5,000?"),

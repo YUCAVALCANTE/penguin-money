@@ -324,8 +324,8 @@
     "opcoes": [
      {
       "texto": {
-       "pt": "Pagar o curso no cartão agora e ver depois",
-       "en": "Put the course on the card now and figure it out later"
+       "pt": "Pagar o curso no cartão agora, em quantas parcelas der, e ver depois como encaixar isso no orçamento do mês",
+       "en": "Put the course on the card now, in as many payments as possible, and figure out the budget later"
       },
       "ok": false,
       "fb": {

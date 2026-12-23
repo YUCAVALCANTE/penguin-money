@@ -116,8 +116,8 @@
    "opcoes": [
     {
      "texto": {
-      "pt": "Fixa, porque chega todo mês",
-      "en": "Fixed expense, because it comes every month"
+      "pt": "Fixa, porque chega todo mês e não dá para ficar sem",
+      "en": "Fixed expense, because it comes every month and you can't go without it"
      },
      "ok": false,
      "fb": {
@@ -252,8 +252,8 @@
     "opcoes": [
      {
       "texto": {
-       "pt": "As fixas: são as maiores",
-       "en": "The fixed ones: they're the biggest"
+       "pt": "As fixas: são as maiores, então o corte rende mais",
+       "en": "The fixed ones: they're the biggest, so cuts go further"
       },
       "ok": false,
       "fb": {
