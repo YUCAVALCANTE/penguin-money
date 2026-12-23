@@ -5,6 +5,7 @@ name: Testes
 # do jogo de ponta a ponta e roda a auditoria de acessibilidade (axe, WCAG 2.2 AA, computador, celular e 320 px).
 on:
   push:
+    branches: [main]  # nas outras branches, os testes rodam no pull request
   pull_request:
 
 permissions:
