@@ -74,3 +74,12 @@ Os mundos viraram icebergs numa trilha pelo mar, as conquistas viraram bandeiras
 - Texto branco e #FFD58A sobre o mar azul-escuro passam no contraste AA; o axe roda nas três larguras com 0 problemas.
 - Ondas, bandeiras, peixes, chama e bússola param com "reduzir movimento". O Penguin companheiro é decorativo e não cobre o conteúdo nem o botão principal.
 - Desafios de explicação: o campo de texto tem rótulo e um contador ligado por `aria-describedby`; a rubrica é um `fieldset` com `legend` e caixas de marcar nativas (alvo de 24 px). Se faltar texto ou item da rubrica, o aviso aparece numa região anunciada e o foco vai para o que falta.
+
+## 23/12/2026: ilustração editorial
+
+As telas passaram a ter pinturas granuladas em `img/cenas/` (uma por mundo, a cidade de Porto Austral e a pesca da revisão), pinguim-rei no lugar do pinguim de gorro e Nara e Téo como albatroz e foca. O que foi cuidado:
+
+- as pinturas são decorativas (`alt=""` ou `aria-hidden`): o texto ao lado diz o mesmo; ícones de emoji viraram SVG escondido do leitor de tela, com o estado sempre em texto;
+- texto fica no papel claro, nunca em cima da pintura; os contrastes seguem AA;
+- foco à vista (WCAG 2.4.11): `scroll-padding` reserva o topo e o rodapé fixos, e `testes/acessibilidade.mjs` agora confere se algum controle em foco fica atrás deles, no computador, no celular e em 320 px;
+- com "reduzir movimento", janelas, bandeira, neve e Penguin ficam parados.

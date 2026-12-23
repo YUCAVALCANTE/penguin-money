@@ -4,7 +4,7 @@
 // Tudo funciona com teclado e leitor de tela (controles nativos: rádio, faixa e botão); cada gráfico tem
 // uma alternativa em texto. Os valores são fictícios, em austrais (₳), a moeda de Porto Austral.
 import { t, tx, L, getLang } from './i18n.js';
-import { h, s, anunciar, limpar, rico, tabelaDados } from './ui.js';
+import { h, s, anunciar, limpar, rico, tabelaDados, icone } from './ui.js';
 import * as M from './logica.js';
 
 const COR = { glacial: '#2F6690', marinho: '#14324A', ambar: '#E8A33D', ambarTx: '#8C5A0B', gelo: '#EEF5F8', mar: '#2E7D5B', alerta: '#B3412E', linha: 'rgba(20,50,74,.22)', nevoa: '#9FC2D9' };
@@ -47,7 +47,7 @@ function condTexto(c) {
 function blocoMeta(conds, stats) {
   return h('ul', { class: 'metas' }, conds.map(c => {
     const ok = M.cumpre(stats, c);
-    return h('li', { class: ok ? 'ok' : '' }, h('span', { 'aria-hidden': 'true' }, ok ? '✓ ' : '○ '), condTexto(c),
+    return h('li', { class: ok ? 'ok' : '' }, icone(ok ? 'visto' : 'aberto'), condTexto(c),
       h('span', { class: 'visualmente-oculto' }, ok ? L(' (cumprida)', ' (met)') : L(' (ainda não)', ' (not yet)')));
   }));
 }

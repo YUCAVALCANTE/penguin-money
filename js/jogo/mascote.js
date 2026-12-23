@@ -9,9 +9,9 @@ import { s } from './ui.js';
 
 import { PINGUIM, VIEWBOX_CORPO, VIEWBOX_ROSTO } from './pinguim.js';
 
-export const COR_P = { costas: '#1D4466', barriga: '#F4F8FA', bico: '#E8A33D', bicoEsc: '#C47F1C', pe: '#E8A33D', cachecol: '#E8A33D', cachecolEsc: '#C47F1C', bochecha: '#F4A3A0', traco: '#0E2A40' };
+export const COR_P = { costas: '#0B2238', barriga: '#F7FBFD', bico: '#F2A33A', bicoEsc: '#D98420', pe: '#F2A33A', cachecol: '#E2614A', cachecolEsc: '#B9402F', bochecha: '#FFD07A', traco: '#0B2238' };
 const vivos = new Set();
-const OLHO = [244, 172]; // centro entre os olhos, para seguir o ponteiro
+const OLHO = [262, 116]; // o olho, para seguir o ponteiro
 const NS = 'http://www.w3.org/2000/svg';
 
 function semMovimento() {
