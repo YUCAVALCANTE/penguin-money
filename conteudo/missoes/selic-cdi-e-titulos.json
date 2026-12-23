@@ -381,7 +381,11 @@
        "pt": "LCI e LCA",
        "en": "LCI and LCA (real estate and agribusiness notes)"
       },
-      "certa": "sim"
+      "certa": "sim",
+      "fb": {
+       "pt": "O FGC cobre LCI e LCA. Garantia e imposto são assuntos diferentes: as emitidas a partir de 1º de janeiro de 2027 pagam 5% de IR sobre o rendimento (Lei 15.588/2026).",
+       "en": "The FGC covers LCI and LCA. Guarantee and tax are separate matters: those issued from 1 January 2027 pay 5% income tax on the return (Law 15,588/2026)."
+      }
      },
      {
       "texto": {
@@ -427,8 +431,8 @@
    },
    "pistas": [
     {
-     "pt": "O FGC cobre depósitos e títulos emitidos por bancos.",
-     "en": "The FGC covers deposits and securities issued by banks."
+     "pt": "O FGC cobre depósitos e alguns títulos bancários (como CDB, LCI e LCA).",
+     "en": "The FGC covers deposits and some bank securities (such as CDB, LCI and LCA)."
     },
     {
      "pt": "Tesouro Direto é dívida do governo; ações e fundos não são depósitos.",
@@ -440,8 +444,8 @@
     }
    ],
    "regra": {
-    "pt": "No Brasil, o FGC cobre depósitos e títulos bancários até R$ 250 mil por CPF por instituição (teto de R$ 1 milhão a cada 4 anos). Confira a regra atual em fgc.org.br.",
-    "en": "In Brazil, the FGC covers deposits and bank securities up to R$ 250k per taxpayer per institution (R$ 1 million cap every 4 years). Check the current rule at fgc.org.br."
+    "pt": "No Brasil, o FGC cobre depósitos e alguns títulos bancários (como CDB, LCI e LCA) até R$ 250 mil por CPF por instituição (teto de R$ 1 milhão a cada 4 anos). Nem todo título de banco entra: a LIG (Letra Imobiliária Garantida), por exemplo, fica de fora. Confira a regra atual em fgc.org.br.",
+    "en": "In Brazil, the FGC covers deposits and some bank securities (such as CDB, LCI and LCA) up to R$ 250k per taxpayer per institution (R$ 1 million cap every 4 years). Not every bank security counts: the LIG (a covered real estate bond), for example, is left out. Check the current rule at fgc.org.br."
    }
   }
  ],
@@ -562,7 +566,7 @@
   }
  ],
  "diario": {
-  "pt": "No Brasil, a Selic é a taxa básica (Copom/Banco Central) e o CDI anda colado nela; \"% do CDI\" = percentual × CDI. Poupança: Selic até 8,5% → 70% da Selic + TR; acima → 0,5% ao mês + TR, isenta de IR para pessoas físicas. FGC: até R$ 250 mil por CPF por instituição (teto de R$ 1 milhão a cada 4 anos); Tesouro Direto é garantido pelo Tesouro Nacional. Compare sempre depois do imposto e com a data da fonte.",
-  "en": "In Brazil, Selic is the base rate (Copom/Central Bank) and CDI tracks it; \"% of CDI\" = percentage × CDI. Savings: Selic up to 8.5% → 70% of Selic + TR; above → 0.5% a month + TR, income-tax free for individuals. FGC: up to R$ 250k per taxpayer per institution (R$ 1 million cap every 4 years); Tesouro Direto is backed by the National Treasury. Always compare after tax and with the source's date."
+  "pt": "No Brasil, a Selic é a taxa básica (Copom/Banco Central) e o CDI anda colado nela; \"% do CDI\" = percentual × CDI. Poupança: Selic até 8,5% → 70% da Selic + TR; acima → 0,5% ao mês + TR, isenta de IR para pessoas físicas. FGC: até R$ 250 mil por CPF por instituição (teto de R$ 1 milhão a cada 4 anos), para depósitos e alguns títulos bancários; Tesouro Direto é garantido pelo Tesouro Nacional. LCI e LCA emitidas a partir de 1/1/2027 pagam 5% de IR sobre o rendimento (Lei 15.588/2026). Compare sempre depois do imposto e com a data da fonte.",
+  "en": "In Brazil, Selic is the base rate (Copom/Central Bank) and CDI tracks it; \"% of CDI\" = percentage × CDI. Savings: Selic up to 8.5% → 70% of Selic + TR; above → 0.5% a month + TR, income-tax free for individuals. FGC: up to R$ 250k per taxpayer per institution (R$ 1 million cap every 4 years), for deposits and some bank securities; Tesouro Direto is backed by the National Treasury. LCI and LCA issued from 1 Jan 2027 pay 5% income tax on the return (Law 15,588/2026). Always compare after tax and with the source's date."
  }
 }

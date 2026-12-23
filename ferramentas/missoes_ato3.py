@@ -325,16 +325,16 @@ selic = {
                         "categorias": [{"id": "sim", "texto": P("Coberto pelo FGC", "FGC-covered")}, {"id": "nao", "texto": P("Não coberto pelo FGC", "Not FGC-covered")}], "itens": [
                 item("Poupança", "Savings account", "sim"),
                 item("CDB", "CDB (bank deposit certificate)", "sim"),
-                item("LCI e LCA", "LCI and LCA (real estate and agribusiness notes)", "sim"),
+                item("LCI e LCA", "LCI and LCA (real estate and agribusiness notes)", "sim", None, "O FGC cobre LCI e LCA. Garantia e imposto são assuntos diferentes: as emitidas a partir de 1º de janeiro de 2027 pagam 5% de IR sobre o rendimento (Lei 15.588/2026).", "The FGC covers LCI and LCA. Guarantee and tax are separate matters: those issued from 1 January 2027 pay 5% income tax on the return (Law 15,588/2026)."),
                 item("Títulos do Tesouro Direto", "Tesouro Direto bonds", "nao", None, "Não é o FGC que garante: o devedor é o próprio governo federal (Tesouro Nacional).", "The FGC doesn't guarantee them: the debtor is the federal government itself (National Treasury)."),
                 item("Ações", "Shares", "nao", None, "Ação é ser sócio de uma empresa: não há garantia de depósito.", "A share is owning part of a company: there's no deposit guarantee."),
                 item("Cotas de fundos de investimento", "Investment fund units", "nao", None, "Fundos não têm cobertura do FGC; o risco é o dos ativos do fundo.", "Funds have no FGC cover; the risk is that of the fund's assets."),
             ], "instrucao": P("Separe e confira.", "Sort them, then check.")},
             "resposta": {"tipo": "meta"},
-            "pistas": [P("O FGC cobre depósitos e títulos emitidos por bancos.", "The FGC covers deposits and securities issued by banks."),
+            "pistas": [P("O FGC cobre depósitos e alguns títulos bancários (como CDB, LCI e LCA).", "The FGC covers deposits and some bank securities (such as CDB, LCI and LCA)."),
                        P("Tesouro Direto é dívida do governo; ações e fundos não são depósitos.", "Tesouro Direto is government debt; shares and funds aren't deposits."),
                        P("Exemplo resolvido: coberto = poupança, CDB, LCI e LCA. Não coberto = Tesouro Direto (garantido pelo Tesouro Nacional), ações e fundos.", "Worked example: covered = savings, CDB, LCI and LCA. Not covered = Tesouro Direto (backed by the National Treasury), shares and funds.")],
-            "regra": P("No Brasil, o FGC cobre depósitos e títulos bancários até R$ 250 mil por CPF por instituição (teto de R$ 1 milhão a cada 4 anos). Confira a regra atual em fgc.org.br.", "In Brazil, the FGC covers deposits and bank securities up to R$ 250k per taxpayer per institution (R$ 1 million cap every 4 years). Check the current rule at fgc.org.br."),
+            "regra": P("No Brasil, o FGC cobre depósitos e alguns títulos bancários (como CDB, LCI e LCA) até R$ 250 mil por CPF por instituição (teto de R$ 1 milhão a cada 4 anos). Nem todo título de banco entra: a LIG (Letra Imobiliária Garantida), por exemplo, fica de fora. Confira a regra atual em fgc.org.br.", "In Brazil, the FGC covers deposits and some bank securities (such as CDB, LCI and LCA) up to R$ 250k per taxpayer per institution (R$ 1 million cap every 4 years). Not every bank security counts: the LIG (a covered real estate bond), for example, is left out. Check the current rule at fgc.org.br."),
         },
     ],
     "transferencia": {
@@ -355,8 +355,8 @@ selic = {
                      op("muito perto da Selic", "very close to Selic", True, "Isso: por isso \"% do CDI\" acompanha a Selic.", "Right: that's why \"% of CDI\" tracks Selic."),
                      op("perto da inflação", "close to inflation", False, "Quem segue a inflação são os títulos IPCA+.", "IPCA+ bonds are the ones that follow inflation."),
                      op("sem relação com juros", "with no link to interest rates", False, "O CDI é uma taxa de juros entre bancos.", "CDI is an interest rate between banks.")]}}],
-    "diario": P("No Brasil, a Selic é a taxa básica (Copom/Banco Central) e o CDI anda colado nela; \"% do CDI\" = percentual × CDI. Poupança: Selic até 8,5% → 70% da Selic + TR; acima → 0,5% ao mês + TR, isenta de IR para pessoas físicas. FGC: até R$ 250 mil por CPF por instituição (teto de R$ 1 milhão a cada 4 anos); Tesouro Direto é garantido pelo Tesouro Nacional. Compare sempre depois do imposto e com a data da fonte.",
-                "In Brazil, Selic is the base rate (Copom/Central Bank) and CDI tracks it; \"% of CDI\" = percentage × CDI. Savings: Selic up to 8.5% → 70% of Selic + TR; above → 0.5% a month + TR, income-tax free for individuals. FGC: up to R$ 250k per taxpayer per institution (R$ 1 million cap every 4 years); Tesouro Direto is backed by the National Treasury. Always compare after tax and with the source's date."),
+    "diario": P("No Brasil, a Selic é a taxa básica (Copom/Banco Central) e o CDI anda colado nela; \"% do CDI\" = percentual × CDI. Poupança: Selic até 8,5% → 70% da Selic + TR; acima → 0,5% ao mês + TR, isenta de IR para pessoas físicas. FGC: até R$ 250 mil por CPF por instituição (teto de R$ 1 milhão a cada 4 anos), para depósitos e alguns títulos bancários; Tesouro Direto é garantido pelo Tesouro Nacional. LCI e LCA emitidas a partir de 1/1/2027 pagam 5% de IR sobre o rendimento (Lei 15.588/2026). Compare sempre depois do imposto e com a data da fonte.",
+                "In Brazil, Selic is the base rate (Copom/Central Bank) and CDI tracks it; \"% of CDI\" = percentage × CDI. Savings: Selic up to 8.5% → 70% of Selic + TR; above → 0.5% a month + TR, income-tax free for individuals. FGC: up to R$ 250k per taxpayer per institution (R$ 1 million cap every 4 years), for deposits and some bank securities; Tesouro Direto is backed by the National Treasury. LCI and LCA issued from 1 Jan 2027 pay 5% income tax on the return (Law 15,588/2026). Always compare after tax and with the source's date."),
 }
 
 fgts = {
@@ -579,13 +579,13 @@ outro_pais = {
                   "In Porto Boreal, Penguin sees ads with acronyms he's never seen: \"APR\", \"index\", retirement accounts named after numbers. Nara warns: **each country has its own rules**, and copying a tip from abroad can go wrong at home."),
     "licao": {
         "ideia": [
-            P("Em vários países, o crédito é anunciado pela **APR** (annual percentage rate): uma taxa **anual** que soma juros e custos, calculada como a taxa do período × número de períodos no ano. O custo real no ano, com juros sobre juros, é um pouco maior: a taxa **efetiva**.",
-              "In several countries, credit is advertised by its **APR** (annual percentage rate): a **yearly** rate including interest and costs, worked out as the period rate × periods per year. The real yearly cost, with compounding, is a bit higher: the **effective** rate."),
+            P("Nos Estados Unidos, o crédito é anunciado pela **APR** (annual percentage rate): uma taxa **anual** que soma juros e custos, calculada como a taxa do período × número de períodos no ano. O custo real no ano, com juros sobre juros, é um pouco maior: a taxa **efetiva**. Na União Europeia, a sigla é a mesma, mas a conta já é efetiva, com juros sobre juros. Confira a definição do país. Porto Boreal usa a conta americana.",
+              "In the United States, credit is advertised by its **APR** (annual percentage rate): a **yearly** rate including interest and costs, worked out as the period rate × periods per year. The real yearly cost, with compounding, is a bit higher: the **effective** rate. In the European Union the acronym is the same, but the figure is already effective, with compounding. Check the country's definition. Porto Boreal uses the US calculation."),
             P("Instrumentos com o mesmo nome podem não existir, ou ter outra regra, em outro país. Nos Estados Unidos, por exemplo, há contas de aposentadoria como a **401(k)** e a **IRA**, e a garantia de depósitos é a **FDIC**. No Brasil, nada disso vale: lá há FGTS, Tesouro Direto e FGC.",
               "Instruments with the same name may not exist, or follow another rule, in another country. In the United States, for example, there are retirement accounts like the **401(k)** and the **IRA**, and the deposit guarantee is the **FDIC**. In Brazil, none of that applies: there it's FGTS, Tesouro Direto and the FGC."),
         ],
         "termos": [
-            termo("APR", "APR", "Taxa anual que inclui juros e custos, usada para anunciar crédito em vários países. É nominal: taxa do mês × 12.", "A yearly rate including interest and costs, used to advertise credit in several countries. It's nominal: monthly rate × 12.",
+            termo("APR", "APR", "Taxa anual que inclui juros e custos, usada para anunciar crédito. Nos Estados Unidos (e em Porto Boreal) é nominal: taxa do mês × 12. Na União Europeia, já é efetiva.", "A yearly rate including interest and costs, used to advertise credit. In the United States (and in Porto Boreal) it's nominal: monthly rate × 12. In the European Union, it's already effective.",
                   "2% ao mês → APR de 24%.", "2% a month → 24% APR."),
             termo("Taxa efetiva anual", "Effective annual rate", "O custo real em um ano, com juros sobre juros: (1 + taxa do mês)¹² − 1.", "The real cost over a year, with compounding: (1 + monthly rate)¹² − 1.",
                   "2% ao mês → 26,8% ao ano.", "2% a month → 26.8% a year."),
@@ -615,7 +615,7 @@ outro_pais = {
             "pistas": [P("APR = taxa do período × períodos no ano.", "APR = period rate × periods per year."),
                        P("2% × 12 = ?", "2% × 12 = ?"),
                        P("Exemplo resolvido: 2 × 12 = 24% de APR.", "Worked example: 2 × 12 = 24% APR.")],
-            "regra": P("APR = taxa do mês × 12 (nominal). Serve para comparar crédito no mesmo país.", "APR = monthly rate × 12 (nominal). It's for comparing credit in the same country."),
+            "regra": P("Pela conta americana, APR = taxa do mês × 12 (nominal). Na União Europeia, a APR já é efetiva. Compare só ofertas do mesmo país.", "By the US calculation, APR = monthly rate × 12 (nominal). In the European Union, APR is already effective. Only compare offers from the same country."),
         },
         {
             "quem": "penguin",
@@ -631,7 +631,7 @@ outro_pais = {
             "pistas": [P("Olhe o saldo final da linha de juros compostos.", "Look at the compound line's final balance."),
                        P("(saldo final ÷ 1.000) − 1.", "(final balance ÷ 1,000) − 1."),
                        P("Exemplo resolvido: 1.268,24 ÷ 1.000 − 1 = 26,8% ao ano.", "Worked example: 1,268.24 ÷ 1,000 − 1 = 26.8% a year.")],
-            "regra": P("Efetiva anual = (1 + taxa do mês)¹² − 1; é sempre maior que a APR quando há juros sobre juros.", "Effective annual = (1 + monthly rate)¹² − 1; it's always above APR when interest compounds."),
+            "regra": P("Efetiva anual = (1 + taxa do mês)¹² − 1; é sempre maior que a APR nominal quando há juros sobre juros.", "Effective annual = (1 + monthly rate)¹² − 1; it's always above a nominal APR when interest compounds."),
         },
         {
             "quem": "nara",
@@ -670,8 +670,8 @@ outro_pais = {
                      op("até US$ 250 mil por depositante, por banco, por categoria de conta", "up to US$ 250k per depositor, per bank, per ownership category", True, "Isso, e é regra dos Estados Unidos, não do Brasil.", "Right, and it's a United States rule, not Brazil's."),
                      op("até R$ 250 mil por CPF", "up to R$ 250k per CPF", False, "Essa é a do FGC, no Brasil.", "That's the FGC's, in Brazil."),
                      op("qualquer valor", "any amount", False, "Há limite.", "There's a limit.")]}}],
-    "diario": P("APR é a taxa anual nominal (taxa do mês × 12) usada para anunciar crédito em vários países; a efetiva, com juros sobre juros, é maior: (1 + taxa do mês)¹² − 1. Cada país tem seus instrumentos e garantias (EUA: 401(k), IRA, FDIC; Brasil: FGTS, Tesouro Direto, FGC). Dica de fora: confira se a regra vale onde você mora.",
-                "APR is the nominal annual rate (monthly rate × 12) used to advertise credit in several countries; the effective rate, with compounding, is higher: (1 + monthly rate)¹² − 1. Each country has its own instruments and guarantees (US: 401(k), IRA, FDIC; Brazil: FGTS, Tesouro Direto, FGC). A tip from abroad: check whether the rule applies where you live."),
+    "diario": P("Nos Estados Unidos, a APR é nominal (taxa do mês × 12); na União Europeia, já é efetiva. Com juros sobre juros, a taxa efetiva é maior que a nominal: (1 + taxa do mês)¹² − 1. Cada país tem seus instrumentos e garantias (EUA: 401(k), IRA, FDIC; Brasil: FGTS, Tesouro Direto, FGC). Dica de fora: confira se a regra vale onde você mora.",
+                "In the United States, APR is nominal (monthly rate × 12); in the European Union, it's already effective. With compounding, the effective rate is higher than the nominal one: (1 + monthly rate)¹² − 1. Each country has its own instruments and guarantees (US: 401(k), IRA, FDIC; Brazil: FGTS, Tesouro Direto, FGC). A tip from abroad: check whether the rule applies where you live."),
 }
 
 # ===================================================================================================
@@ -799,6 +799,8 @@ vigencia = {
               "Tax rules change by **law** and have a start date (**effective date**). A proposal (such as a provisional measure) can change something for a while and lapse if not approved. Before using a rule: **who published it, when, and is it still in force?**"),
             P("No Brasil, a renda fixa (como CDB e Tesouro) segue uma **tabela regressiva**: quanto mais tempo o dinheiro fica, menor a alíquota sobre o ganho: 22,5% até 180 dias, 20% até 360, 17,5% até 720 e 15% acima. Em 2025, a MP 1.303 propôs trocar isso por uma alíquota única de 17,5%, mas **perdeu a validade** em outubro de 2025 sem ser votada: a tabela regressiva continuou.",
               "In Brazil, fixed income (such as CDBs and Treasury bonds) follows a **regressive table**: the longer the money stays, the lower the rate on the gain: 22.5% up to 180 days, 20% up to 360, 17.5% up to 720 and 15% beyond. In 2025, Provisional Measure 1,303 proposed a flat 17.5% instead, but it **lapsed** in October 2025 without a vote: the regressive table stayed."),
+            P("Outra proposta **virou lei**. A **Lei 15.588, de 15 de dezembro de 2026**, criou IR de 5% na fonte sobre os rendimentos de LCI, LCA, CRI, CRA e LIG de pessoas físicas. Ela traz uma **regra de transição**: títulos emitidos e integralizados (já pagos) até 31 de dezembro de 2026 seguem isentos, mesmo se forem revendidos depois; os emitidos a partir de 1º de janeiro de 2027 pagam. Dois títulos iguais, duas regras: o que decide é a data.",
+              "Another proposal **did become law**. **Law 15,588 of 15 December 2026** created a 5% withholding tax on individuals' returns from LCI, LCA, CRI, CRA and LIG. It has a **transition rule**: securities issued and fully paid in by 31 December 2026 stay tax-free, even if resold later; those issued from 1 January 2027 pay. Two identical securities, two rules: the date decides."),
             FONTES_BR,
         ],
         "termos": [
@@ -867,7 +869,7 @@ vigencia = {
             "pistas": [P("O que acontece com uma medida provisória que não é votada no prazo?", "What happens to a provisional measure not voted in time?"),
                        P("Se a mudança não vingou, qual regra continua?", "If the change didn't stick, which rule continues?"),
                        P("Exemplo resolvido: a MP 1.303 caducou; a tabela regressiva (22,5% a 15%) segue valendo. Fonte: Receita Federal.", "Worked example: MP 1,303 lapsed; the regressive table (22.5% to 15%) still applies. Source: Federal Revenue.")],
-            "regra": P("Proposta não é lei: confira se foi aprovada e desde quando vale.", "A proposal isn't law: check whether it was approved and since when it applies."),
+            "regra": P("Proposta não é lei: confira se foi aprovada e desde quando vale. A MP 1.303 caducou; já a Lei 15.588/2026 foi aprovada e põe 5% de IR em LCI e LCA emitidas a partir de 1º de janeiro de 2027.", "A proposal isn't law: check whether it was approved and since when it applies. MP 1,303 lapsed; Law 15,588/2026 was approved and puts 5% income tax on LCI and LCA issued from 1 January 2027."),
         },
         {
             "quem": "nara",
@@ -909,8 +911,8 @@ vigencia = {
                      op("vira lei automaticamente", "becomes law automatically", False, "Não: ela perde a validade.", "No: it lapses."),
                      op("perde a validade, e a regra anterior continua", "lapses, and the previous rule continues", True, "Isso, como a MP 1.303/2025.", "Right, like MP 1,303/2025."),
                      op("vale só para quem gostou", "only applies to those who liked it", False, "Regra vale para todos ou para ninguém.", "A rule applies to everyone or no one.")]}}],
-    "diario": P("Regra de imposto tem vigência: confira fonte oficial, data e se ainda vale. No Brasil, a renda fixa segue a tabela regressiva (22,5%, 20%, 17,5%, 15% conforme o prazo, só sobre o ganho); a MP 1.303/2025, que a mudaria, caducou. Desde 2026, a Lei 15.270/2025 zera o IR sobre rendimentos de até R$ 5 mil por mês. Escolha investimentos por objetivo, comparando risco, custo, imposto e prazo.",
-                "Tax rules have an effective period: check the official source, the date and whether it still applies. In Brazil, fixed income follows the regressive table (22.5%, 20%, 17.5%, 15% by term, only on the gain); MP 1,303/2025, which would have changed it, lapsed. Since 2026, Law 15,270/2025 zeroes income tax on earnings up to R$ 5k a month. Choose investments by goal, comparing risk, cost, tax and term."),
+    "diario": P("Regra de imposto tem vigência: confira fonte oficial, data e se ainda vale. No Brasil, a renda fixa segue a tabela regressiva (22,5%, 20%, 17,5%, 15% conforme o prazo, só sobre o ganho); a MP 1.303/2025, que a mudaria, caducou. A Lei 15.588/2026 põe 5% de IR em LCI, LCA, CRI, CRA e LIG emitidas a partir de 1/1/2027; as emitidas e integralizadas até 31/12/2026 seguem isentas. Desde 2026, a Lei 15.270/2025 zera o IR sobre rendimentos de até R$ 5 mil por mês. Escolha investimentos por objetivo, comparando risco, custo, imposto e prazo.",
+                "Tax rules have an effective period: check the official source, the date and whether it still applies. In Brazil, fixed income follows the regressive table (22.5%, 20%, 17.5%, 15% by term, only on the gain); MP 1,303/2025, which would have changed it, lapsed. Law 15,588/2026 puts 5% income tax on LCI, LCA, CRI, CRA and LIG issued from 1 Jan 2027; those issued and paid in by 31 Dec 2026 stay tax-free. Since 2026, Law 15,270/2025 zeroes income tax on earnings up to R$ 5k a month. Choose investments by goal, comparing risk, cost, tax and term."),
 }
 
 MUNDOS = [
