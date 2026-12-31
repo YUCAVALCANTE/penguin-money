@@ -1135,3 +1135,11 @@ body.em-foco { background: #D5E6EF; }
 .foco-paisagem img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 78%; }
 .foco-companheiro { --oi-fundo: #fff; --oi-cor: #0B2238; --oi-x: 68%; --oi-y: -14px; }
 body.em-foco #app { padding-bottom: 0; }
+
+/* clicar no bicho faz ele falar */
+.mascote-vivo { cursor: pointer; }
+/* o Penguin vai de um mundo para o outro no mapa */
+.jornada-mapa .mundo-atual { z-index: 3; } .jornada-mapa .mundo-cab { position: relative; }
+.jornada-mapa .mundo-atual .mundo-cab { width: fit-content; padding-right: 74px; }
+.marco-anda { position: absolute; z-index: 3; right: 0; bottom: 0; width: 60px; } .marco-anda svg { display: block; width: 100%; height: auto; }
+@media (max-width: 700px) { .jornada-mapa .mundo-atual .mundo-cab { padding-right: 46px; } .marco-anda { width: 44px; } }
