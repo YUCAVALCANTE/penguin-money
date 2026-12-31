@@ -1,6 +1,7 @@
 // Penguin.money: entrada do jogo. Carrega o conteúdo, aplica os ajustes e troca de tela pelo endereço:
 // #/ (início: cena, jornada e os 14 mundos), #/diagnostico, #/diario, #/revisao, #/certificado,
 // #/licao/<missao> e #/missao/<missao> (tela focada). #/mapa e #/antes, de versões antigas, abrem o início.
+import { nomeDoMundo, nomeDoAto } from './nomes.js';
 import { t, tx, L, setLang, getLang } from './i18n.js';
 import { h, s, anunciar, limpar, retrato, rico, retorno, icone } from './ui.js';
 import { cenaPorto, pinturaMundo } from './cena.js';
@@ -164,7 +165,8 @@ function telaInicio() {
   const painel = h('section', { class: 'painel-jornada', 'aria-labelledby': 'jornada-t' },
     h('div', { class: 'jornada-fala' }, ave,
       h('div', { class: 'jornada-balao' },
-        def ? h('p', { class: 'sobre' }, `${t('mundo', { n: mundo.numero })} · `, h('span', { lang: 'en' }, mundo.nome), ` · ${L('uns', 'about')} ${minutos(def)} min`) : h('p', { class: 'sobre' }, L('Jornada concluída', 'Journey complete')),
+        def ? h('p', { class: 'sobre' }, `${t('mundo', { n: mundo.numero })} · `, nomeDoMundo(mundo.nome)) : null,
+        def ? h('p', { class: 'jornada-tempo' }, primeiraVez ? L(`1ª pergunta em 1 min · missão de uns ${minutos(def)} min`, `1st question in 1 min · about ${minutos(def)} min in all`) : L(`Uns ${minutos(def)} minutos`, `About ${minutos(def)} minutes`)) : h('p', { class: 'sobre' }, L('Jornada concluída', 'Journey complete')),
         h('h2', { id: 'jornada-t' }, def ? tx(def.titulo) : L('Os 14 mundos concluídos', 'All 14 worlds completed')),
         h('p', {}, fala))),
     botao,
@@ -196,7 +198,7 @@ function telaInicio() {
       const f = futuros[numero];
       return h('li', { class: 'mundo mundo-futuro' },
         h('div', { class: 'mundo-cab' }, h('span', { class: 'mundo-num' }, numero),
-          h('div', {}, h('h3', {}, h('span', { lang: 'en' }, f.nome), icone('cadeado', 'cadeado')),
+          h('div', {}, h('h3', {}, nomeDoMundo(f.nome), icone('cadeado', 'cadeado')),
             h('p', { class: 'mundo-tema' }, tx(f.tema)), h('p', { class: 'em-breve' }, t('emBreve')))));
     }
     const feitos = m.missoes.filter(x => st.missoes[x]?.concluida).length;
@@ -206,7 +208,7 @@ function telaInicio() {
       h('div', { class: 'mundo-arte' }, pinturaMundo(numero)),
       h('div', { class: 'mundo-texto' }, h('div', { class: 'mundo-cab' },
         h('span', { class: `mundo-num ${completo ? 'completo' : ''}` }, numero),
-        h('div', {}, h('h3', {}, h('span', { lang: 'en' }, m.nome)), h('p', { class: 'mundo-tema' }, `${tx(m.tema)} · ${feitos}/${m.missoes.length}`))),
+        h('div', {}, h('h3', {}, nomeDoMundo(m.nome)), h('p', { class: 'mundo-tema' }, `${tx(m.tema)} · ${feitos}/${m.missoes.length}`))),
       h('ol', { class: 'trilha-missoes' }, m.missoes.map(x => {
         const sm = statusMissao(x);
         const atual = x === id;
@@ -224,7 +226,7 @@ function telaInicio() {
     h('section', { class: 'jornada-mapa mar-mundos', 'aria-labelledby': 'mapa-t' },
       h('h2', { id: 'mapa-t' }, L('Os 14 mundos de Porto Austral', 'Porto Austral\'s 14 worlds')),
       (C.atos || []).map(a => h('section', { class: 'ato' },
-        h('h3', { class: 'ato-tit' }, h('span', { class: 'sobre' }, tx(a.no)), ' ', h('span', { lang: 'en' }, a.nome), h('span', { class: 'ato-sub' }, ` · ${tx(a.sub)}`)),
+        h('h3', { class: 'ato-tit' }, h('span', { class: 'sobre' }, tx(a.no)), ' ', nomeDoAto(a.nome, tx(a.sub)).nome, h('span', { class: 'ato-sub' }, ` · ${nomeDoAto(a.nome, tx(a.sub)).sub}`)),
         h('ol', { class: 'mundos' }, a.mundos.map(blocoMundo))))),
     secaoConquistas(C, st),
     h('details', { class: 'cartao como-funciona' }, h('summary', {}, t('antesComo')),
@@ -326,7 +328,7 @@ function telaDiario() {
     else leitura = L('Ainda poucas previsões para dizer muito. Continue registrando a sua certeza com honestidade.', 'Still too few predictions to say much. Keep recording your confidence honestly.');
   }
   const blocosRegras = C.mundos.map(m => h('section', { class: 'diario-mundo' },
-    h('h2', {}, `${t('mundo', { n: m.numero })} · `, h('span', { lang: 'en' }, m.nome)),
+    h('h2', {}, `${t('mundo', { n: m.numero })} · `, nomeDoMundo(m.nome)),
     m.missoes.map(id => {
       const def = C.missoes[id], r = st.missoes[id];
       const regras = [...def.etapas, def.transferencia].map((et, i) => (r?.etapas?.[i] || (et === def.transferencia && r?.transf)) && et.regra ? et.regra : null).filter(Boolean);

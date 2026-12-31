@@ -1118,3 +1118,20 @@ body.em-foco { background: #D5E6EF; }
   .licao-ideia .fala .fala-balao { padding-top: 22px; }
   .pintura-foco { float: none; display: block; width: 230px; margin: -8px auto 6px; }
 }
+
+
+/* nomes dos mundos: o português em destaque, o original em inglês pequeno ao lado */
+.nome-en { font-size: max(.68em, .75rem); font-weight: 500; margin-left: .3em; letter-spacing: 0; text-transform: none; }
+.jornada-balao .jornada-tempo { margin: 0 0 6px; font-size: .88rem; }
+
+/* o gesto de quem espera (js/jogo/espera.js): um oi curto do bicho, sem som, só para quem está parado */
+.oi { position: absolute; z-index: 3; left: var(--oi-x, 50%); top: var(--oi-y, -12px); padding: 4px 12px; border-radius: 14px 14px 14px 3px; font-weight: 700; font-size: 1rem; line-height: 1.3; background: var(--oi-fundo); color: var(--oi-cor); border: 1.5px solid currentColor; pointer-events: none; animation: oi 2.6s ease both; }
+@keyframes oi { 0%, 100% { opacity: 0; transform: translateY(6px); } 14%, 84% { opacity: 1; transform: none; } }
+
+/* o porto no pé da lição: ocupa só o espaço que sobra, nunca passa por baixo do texto */
+.foco { min-height: calc(100svh - 96px); display: flex; flex-direction: column; }
+.foco > .foco-conteudo { width: 100%; box-sizing: border-box; }
+.foco-paisagem { flex: 1 0 190px; max-height: 360px; margin-top: auto; overflow: hidden; position: relative; -webkit-mask: linear-gradient(transparent, #000 80px); mask: linear-gradient(transparent, #000 80px); }
+.foco-paisagem img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 78%; }
+.foco-companheiro { --oi-fundo: #fff; --oi-cor: #0B2238; --oi-x: 68%; --oi-y: -14px; }
+body.em-foco #app { padding-bottom: 0; }

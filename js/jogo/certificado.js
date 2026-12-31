@@ -1,6 +1,7 @@
 // Penguin.money: certificado do curso completo (os 14 mundos e o projeto final), com código de validação e QR pela base comum do hub
 // (docs/certificados.md da Code Fauna: sigla PMN, emissão só para quem entrou e concluiu, conferida no banco).
 // Sem conta, o certificado aparece sem código, com o aviso de que só o emitido pela conta é validável.
+import { nomeDoMundo } from './nomes.js';
 import { t, tx, L, getLang } from './i18n.js';
 import { h, anunciar, limpar, svgUso } from './ui.js';
 import * as E from './estado.js';
@@ -97,7 +98,7 @@ export function telaCertificado(C, raiz) {
     h('h2', { id: 'cert-h' }, L('Certificado de conclusão', 'Certificate of completion')),
     h('p', { class: 'cert-texto' }, L('Certificamos que', 'This certifies that'), ' ', nomeTxt, ' ',
       L(`concluiu as ${total} missões dos 14 mundos de Penguin.money · Educação financeira, do orçamento e da reserva aos juros, crédito, dívidas, proteção, investimentos, impostos e aposentadoria, e entregou o projeto final: um plano financeiro de 12 meses avaliado por rubrica.`, `completed all ${total} missions across the 14 worlds of Penguin.money · Personal finance, from budgeting and emergency funds to interest, credit, debt, protection, investing, taxes and retirement, and delivered the final project: a 12-month financial plan assessed by a rubric.`)),
-    h('ul', { class: 'cert-labs' }, C.mundos.map(m => h('li', {}, h('b', {}, L(`Mundo ${m.numero}`, `World ${m.numero}`)), ' · ', h('span', { lang: 'en' }, m.nome), ` · ${tx(m.tema)}`))),
+    h('ul', { class: 'cert-labs' }, C.mundos.map(m => h('li', {}, h('b', {}, L(`Mundo ${m.numero}`, `World ${m.numero}`)), ' · ', nomeDoMundo(m.nome), ` · ${tx(m.tema)}`))),
     carga,
     conquistas.length ? h('div', { class: 'cert-selos' }, conquistas.map(c => h('span', { class: 'selo' }, seloSVG(c, true), h('small', {}, L(c.nome.pt, c.nome.en))))) : null,
     h('p', { class: 'cert-data' }, dataLonga(quando)),
