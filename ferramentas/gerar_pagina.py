@@ -25,7 +25,7 @@ CSP_EMENTA = ("default-src 'self'; script-src 'self'; style-src 'self'; img-src 
 
 TIT_JOGO = "Curso de educação financeira grátis, jogando · Penguin.money"
 DESC_JOGO = ("Educação financeira grátis e do zero, jogando: monte o orçamento, planeje metas, veja os juros "
-             "compostos e compare crédito pelo custo total. Sem cadastro.")
+             "compostos e compare crédito pelo custo total. Primeira missão sem conta.")
 TIT_EMENTA = "Educação financeira grátis, do zero: ementa · Penguin.money"
 DESC_EMENTA = ("Curso de educação financeira grátis e do zero, jogando: orçamento, metas, reserva, juros, crédito, "
                "inflação, dívidas e investimentos. 14 mundos.")
@@ -318,7 +318,7 @@ def pagina_ementa():
       <div>
         <p class="rotulo">{T("Para quem é", "Who it is for")}</p>
         <h2 id="publico-tit">{T("Só precisa da conta de padaria", "All you need is everyday arithmetic")}</h2>
-        {T("Para quem vai receber o primeiro salário, quem quer sair do vermelho ou quem nunca entendeu juros compostos. O laboratório faz as contas; você decide e explica. Funciona no celular, sem instalar nada e sem cadastro.", "For anyone about to get their first paycheck, wanting to get out of debt, or who never understood compound interest. The lab does the maths; you decide and explain. Works on your phone, nothing to install, no sign-up.", "p")}
+        {T("Para quem vai receber o primeiro salário, quem quer sair do vermelho ou quem nunca entendeu juros compostos. O laboratório faz as contas; você decide e explica. Funciona no celular, sem instalar nada e com a primeira missão sem conta.", "For anyone about to get their first paycheck, wanting to get out of debt, or who never understood compound interest. The lab does the maths; you decide and explain. Works on your phone, nothing to install, and the first mission needs no account.", "p")}
         {T("Acessível por princípio: teclado, leitor de tela, tabela para todo gráfico, cor nunca como único sinal, animações e sons que podem ser desligados.", "Accessible by principle: keyboard, screen readers, a table for every chart, colour never the only signal, animations and sounds you can turn off.", "p")}
       </div>
       <div>

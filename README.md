@@ -25,7 +25,7 @@ Moeda (austral, ₳) e empresas fictícias. O jogo ensina a decidir; não recome
 
 - HTML, CSS e JavaScript puros (módulos ES), sem build. A raiz (`index.html`) é o jogo; a ementa fica em `ementa/`.
 - Conteúdo gerado por Python: `ferramentas/gerar_missoes.py` (missões em `conteudo/`), `ferramentas/gerar_pagina.py` (raiz e ementa, a partir de `ferramentas/conteudo.py`) e `ferramentas/gerar_aulas.py` (páginas `aulas/<slug>/`, que imprimem as URLs do sitemap). O CI confere se tudo está em dia (`--conferir`).
-- Progresso no `localStorage` (`penguin-money:v1`); conta opcional (Google ou GitHub) pelo Supabase da Code Fauna, tabela `progresso_money` (`supabase/esquema.sql`). Certificado com código de validação emitido só para quem concluiu as 28 missões.
+- Progresso no `localStorage` (`penguin-money:v1`); conta (Google ou GitHub) pelo Supabase da Code Fauna, tabela `progresso_money` (`supabase/esquema.sql`). Certificado com código de validação emitido só para quem concluiu as 28 missões.
 - Sons sintetizados com Web Audio, desligáveis em Ajustes. Animações respeitam "reduzir movimento".
 
 ## Rodar e testar localmente
@@ -43,7 +43,7 @@ node testes/acessibilidade.mjs http://localhost:8765/  # WCAG 2.2 AA, computador
 - Código: [GNU AGPL-3.0](LICENSE).
 - Conteúdo, textos e arte: [CC BY-NC-SA 4.0](LICENSE-CONTEUDO).
 - Fontes (Fraunces, Atkinson Hyperlegible, IBM Plex Mono): SIL OFL, em `fontes/`.
-- supabase-js 2.119.2 (só para a conta opcional): MIT, em `js/vendor/`.
+- supabase-js 2.119.2 (só para a conta): MIT, em `js/vendor/`.
 - Nomes e logos da Code Fauna seguem a [política de marca](https://github.com/YUCAVALCANTE/code-fauna/blob/main/MARCA.md).
 
 Decisões da coleção: [0009 (licenças)](https://github.com/YUCAVALCANTE/code-fauna/blob/main/decisoes/0009-licencas-da-colecao.md) e [0012 (33 jogos)](https://github.com/YUCAVALCANTE/code-fauna/blob/main/decisoes/0012-colecao-planejada-com-31-jogos.md).
