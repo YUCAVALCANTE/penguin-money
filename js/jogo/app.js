@@ -5,7 +5,9 @@ import { nomeDoMundo, nomeDoAto } from './nomes.js';
 import { t, tx, L, setLang, getLang } from './i18n.js';
 import { h, s, anunciar, limpar, retrato, rico, retorno, icone } from './ui.js';
 import { cenaPorto, pinturaMundo } from './cena.js';
-import { mascoteAnimado, retratoVivo } from './mascote.js';
+import { mascoteAnimado, retratoVivo, reagirTodos } from './mascote.js';
+import { vozDoBicho, ligarVoz, vozLigada } from './voz.js';
+import { andarNoMapa } from './caminho.js';
 import { abrirFoco, fecharFoco } from './foco.js';
 import { xpTotal, nivelAtual, sequencia, liberada, proxima, feita } from './jornada.js';
 import * as E from './estado.js';
@@ -30,9 +32,11 @@ async function carregarConteudo() {
   return { mundos: j.mundos, missoes, ordem: ids, atos: j.atos, futuros: j.futuros };
 }
 
+document.addEventListener('click', e => { if (e.target.closest?.('.mascote-vivo')) { reagirTodos('feliz'); vozDoBicho(); } });
 function aplicarAjustes() {
   const a = E.estado().ajustes;
   const reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  ligarVoz(a.somBicho ?? a.sons !== false); // quem já jogava sem som continua sem som
   document.documentElement.classList.toggle('texto-maior', !!a.textoMaior);
   document.documentElement.classList.toggle('alto-contraste', !!a.contraste);
   document.documentElement.classList.toggle('sem-movimento', a.animacoes === false || (a.animacoes == null && reduz));
@@ -91,10 +95,11 @@ function abrirAjustes() {
   const fechar = () => { dlg.close(); dlg.remove(); voltar?.focus?.(); };
   const dlg = h('dialog', { class: 'ajustes', 'aria-labelledby': 'aj-t' },
     h('div', { class: 'aj-cab' }, h('h2', { id: 'aj-t' }, t('ajustes')), h('button', { class: 'botao-icone', type: 'button', 'aria-label': t('fechar'), onclick: () => fechar() }, icone('fechar'))),
+    caixa(L('Sons do jogo', 'Game sounds'), a.sons !== false, v => { E.ajustar('somBicho', vozLigada()); E.ajustar('sons', v); }),
+    caixa(L('Som do bicho', 'Animal sounds'), vozLigada(), v => { E.ajustar('somBicho', v); if (v) { ligarVoz(true); vozDoBicho(); } }),
     caixa(t('textoMaior'), !!a.textoMaior, v => E.ajustar('textoMaior', v)),
     caixa(t('contraste'), !!a.contraste, v => E.ajustar('contraste', v)),
     caixa(t('animacoes'), !document.documentElement.classList.contains('sem-movimento'), v => E.ajustar('animacoes', v)),
-    caixa(t('sons'), a.sons !== false, v => E.ajustar('sons', v)),
     caixa(L('Métricas anônimas', 'Anonymous metrics'), a.metricas !== false, v => E.ajustar('metricas', v)),
     h('p', { class: 'small aj-nota' }, L('Contam, sem nome nem conta, em que etapa as pessoas param e que erro mais confunde, para melhorar as missões. Nada do que você digita é enviado, nem valores do orçamento. Com “Não rastrear” ligado no navegador, nada sai.', 'They count, with no name or account, where people stop and which mistake confuses most, to improve the missions. Nothing you type is sent, not even budget amounts. With “Do Not Track” on in your browser, nothing is sent.')),
     h('hr'), apagar);
@@ -204,11 +209,12 @@ function telaInicio() {
     const feitos = m.missoes.filter(x => st.missoes[x]?.concluida).length;
     const aqui = id && m.missoes.includes(id);
     const completo = feitos === m.missoes.length;
-    return h('li', { class: `mundo${aqui ? ' mundo-atual' : ''}${completo ? ' mundo-feito' : ''}` },
+    return h('li', { 'data-mundo': numero, class: `mundo${aqui ? ' mundo-atual' : ''}${completo ? ' mundo-feito' : ''}` },
       h('div', { class: 'mundo-arte' }, pinturaMundo(numero)),
       h('div', { class: 'mundo-texto' }, h('div', { class: 'mundo-cab' },
         h('span', { class: `mundo-num ${completo ? 'completo' : ''}` }, numero),
-        h('div', {}, h('h3', {}, nomeDoMundo(m.nome)), h('p', { class: 'mundo-tema' }, `${tx(m.tema)} · ${feitos}/${m.missoes.length}`))),
+        h('div', {}, h('h3', {}, nomeDoMundo(m.nome)), h('p', { class: 'mundo-tema' }, `${tx(m.tema)} · ${feitos}/${m.missoes.length}`)),
+        aqui ? h('span', { class: 'marco-anda', 'aria-hidden': 'true' }, mascoteAnimado({ tamanho: 'mapa' }).el) : null),
       h('ol', { class: 'trilha-missoes' }, m.missoes.map(x => {
         const sm = statusMissao(x);
         const atual = x === id;
@@ -237,6 +243,7 @@ function telaInicio() {
       h('a', { href: '/code-fauna/termos/' + L('', '#en') }, L('Termos de uso', 'Terms of use')))));
   const int = raiz.querySelector('.barra-nivel-int');
   int.style.width = `${(fracNivel * 100).toFixed(1)}%`;
+  andarNoMapa(raiz.querySelector('.marco-anda'), [...raiz.querySelectorAll('.mundo[data-mundo]')].map(el => ({ id: el.dataset.mundo, el: el.querySelector('.mundo-cab') })), mundo?.numero);
 }
 
 // Diagnóstico "Já sei um pouco": uma pergunta por missão, em tela focada. Quem acerta libera a missão.
