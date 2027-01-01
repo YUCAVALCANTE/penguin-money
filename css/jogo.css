@@ -1143,3 +1143,11 @@ body.em-foco #app { padding-bottom: 0; }
 .jornada-mapa .mundo-atual .mundo-cab { width: fit-content; padding-right: 74px; }
 .marco-anda { position: absolute; z-index: 3; right: 0; bottom: 0; width: 60px; } .marco-anda svg { display: block; width: 100%; height: auto; }
 @media (max-width: 700px) { .jornada-mapa .mundo-atual .mundo-cab { padding-right: 46px; } .marco-anda { width: 44px; } }
+
+/* conquista nova: o selo vem de barriga no gelo, passa um pouco do ponto e volta; uma vez só */
+.conq-nova-item > :first-child { animation: gelo-desliza 1s cubic-bezier(.2, .7, .3, 1) 0.35s both; }
+.conq-nova-item:nth-child(2) > :first-child { animation-delay: 0.8s; }
+.conq-nova-item:nth-child(3) > :first-child { animation-delay: 1.25s; }
+@keyframes gelo-desliza { 0% { opacity: 0; transform: translateX(-78px) rotate(-14deg); } 15% { opacity: 1; } 62% { opacity: 1; transform: translateX(11px) rotate(5deg); } 100% { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .conq-nova-item > :first-child { animation: none; } }
+.sem-movimento .conq-nova-item > :first-child { animation: none; }
